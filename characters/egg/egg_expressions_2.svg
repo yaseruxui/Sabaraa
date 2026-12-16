@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1400" width="1500" height="1400"><defs>
+  <filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter>
+  <path id="eggP" d="M0,-236 C15,-236 32,-206 32,-180 C32,-160 18,-149 0,-149 C-18,-149 -32,-160 -32,-180 C-32,-206 -15,-236 0,-236Z"/>
+  <clipPath id="eggC"><use href="#eggP"/></clipPath>
+  <g id="shell">
+    <use href="#eggP" fill="#FFF8EC"/>
+    <g clip-path="url(#eggC)"><path d="M18,-225 C28,-205 31,-182 27,-162 C23,-153 14,-148 6,-148 L40,-148 L40,-225Z" fill="#EAD9BC"/><path d="M-24,-200 Q-27,-184 -22,-170" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><ellipse cx="0" cy="-150" rx="30" ry="6" fill="#DCC6A2" opacity="0.6"/></g>
+    <use href="#eggP" fill="none" class="o"/>
+    <path class="ink" d="M15,-224 l-4,4 l3,3 l-3,3" stroke-width="1.3"/>
+    <g fill="#E8D3B0"><circle cx="12" cy="-214" r="1.4"/><circle cx="18" cy="-205" r="1"/><circle cx="-22" cy="-200" r="1.2"/><circle cx="24" cy="-170" r="1.2"/><circle cx="-24" cy="-168" r="1"/><circle cx="6" cy="-224" r="1"/></g>
+  </g>
+  <g id="bow" class="o" stroke-width="1.5"><path d="M-14,-224 Q-28,-232 -27,-218 Q-25,-210 -13,-219Z M-7,-228 Q2,-240 7,-228 Q2,-220 -7,-224Z" fill="#FF7EA8"/><circle cx="-11" cy="-222" r="4" fill="#F35C8E"/></g>
+  <g id="W"><ellipse cx="-10" cy="-189" rx="6.8" ry="8" class="w"/><ellipse cx="10" cy="-189" rx="6.8" ry="8" class="w"/></g>
+  <path id="L" class="ink" d="M-16.5,-193 l-3,-2.5 M-15.5,-195.5 l-2,-3.2 M16.5,-193 l3,-2.5 M15.5,-195.5 l2,-3.2" stroke-width="1.4"/>
+  <path id="LC" class="ink" d="M-16,-188 l-3,-1.8 M-15.5,-189.5 l-2,-2.5 M16,-188 l3,-1.8 M15.5,-189.5 l2,-2.5" stroke-width="1.3"/>
+  <g id="B"><ellipse cx="-20" cy="-174" rx="4.2" ry="2.1" fill="#F7A6A0" opacity="0.85"/><ellipse cx="20" cy="-174" rx="4.2" ry="2.1" fill="#F7A6A0" opacity="0.85"/></g>
+  <path id="drop" d="M0,-6 Q5,2 0,5 Q-5,2 0,-6Z" fill="#9FD8F2" stroke="#2A1810" stroke-width="1.1"/>
+  <path id="heart" d="M0,6 C-9,0 -7,-9 -2,-8 C0,-8 0,-6 0,-5 C0,-6 1,-8 3,-8 C8,-8 9,0 0,6Z" fill="#F0386B" stroke="#2A1810" stroke-width="1.3"/>
+  <path id="star" d="M0,-7 l2.4,5 l5.4,0.6 l-4,3.7 l1.1,5.4 l-4.9,-2.7 l-4.9,2.7 l1.1,-5.4 l-4,-3.7 l5.4,-0.6Z" fill="#FFD23F" stroke="#2A1810" stroke-width="1.2"/>
+</defs>
+<style>
+.ink{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2A1810;stroke-width:1.8;stroke-linejoin:round}
+.w{fill:#fff;stroke:#2A1810;stroke-width:1.5}
+.p{fill:#2A1810}
+.m{fill:#7E2430;stroke:#2A1810;stroke-width:1.6;stroke-linejoin:round}
+.lid{fill:#FFF8EC;stroke:#2A1810;stroke-width:1.5;stroke-linejoin:round}
+.lbl{font-family:Segoe UI,Tahoma,sans-serif;font-size:28px;fill:#5A3A28;text-anchor:middle}
+.ttl{font-family:Segoe UI,Tahoma,sans-serif;font-size:34px;fill:#3A2418;font-weight:bold;text-anchor:middle}
+</style>
+<defs>
+  <clipPath id="botC"><path d="M-40,-212 H-24 l7,-4 l7,4 l7,-4 l6,4 l7,-4 l7,4 l7,-4 H40 L40,-140 L-40,-140Z"/></clipPath>
+  <clipPath id="topC"><path d="M-40,-212 H-24 l7,-4 l7,4 l7,-4 l6,4 l7,-4 l7,4 l7,-4 H40 L40,-260 L-40,-260Z"/></clipPath>
+  <path id="zig" d="M-24,-212 l7,-4 l7,4 l7,-4 l6,4 l7,-4 l7,4 l7,-4" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+</defs>
+<rect width="1500" height="1400" fill="#FBEBD0"/>
+<text class="ttl" x="750" y="52">تعابير البيضة 2: مطقوشة ومكسورة + تعابير زيادة</text>
+<g fill="#F6DDB6">
+<rect x="10" y="80" width="354" height="300" rx="22"/><rect x="385" y="80" width="354" height="300" rx="22"/><rect x="760" y="80" width="354" height="300" rx="22"/><rect x="1135" y="80" width="354" height="300" rx="22"/>
+<rect x="10" y="400" width="354" height="300" rx="22"/><rect x="385" y="400" width="354" height="300" rx="22"/><rect x="760" y="400" width="354" height="300" rx="22"/><rect x="1135" y="400" width="354" height="300" rx="22"/>
+<rect x="10" y="720" width="354" height="300" rx="22"/><rect x="385" y="720" width="354" height="300" rx="22"/><rect x="760" y="720" width="354" height="300" rx="22"/><rect x="1135" y="720" width="354" height="300" rx="22"/>
+<rect x="10" y="1040" width="354" height="300" rx="22"/><rect x="385" y="1040" width="354" height="300" rx="22"/><rect x="760" y="1040" width="354" height="300" rx="22"/><rect x="1135" y="1040" width="354" height="300" rx="22"/>
+</g>
+
+<!-- 1 small crack -->
+<g transform="translate(187,215) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path d="M-5,-231 l4,7 l-5,5 l3,4Z" fill="#EAD9BC"/><path class="ink" d="M-6,-233 l4,7 l-5,5 l4,7 l-3,5 M-2,-226 l7,-2 l3,3" stroke-width="1.5"/>
+<path class="ink" d="M-17,-199 Q-12,-203 -5,-201 M5,-204 Q12,-206 17,-201"/><use href="#W"/><use href="#L"/>
+<circle class="p" cx="-11" cy="-191" r="2.2"/><circle class="p" cx="11" cy="-187" r="2.2"/>
+<path class="ink" d="M-6,-168 q2,-2 4,0 q2,2 4,0 q2,-2 4,0" stroke-width="1.6"/><use href="#B"/>
+<use href="#star" transform="translate(-26,-236) scale(0.55)"/><use href="#star" transform="translate(24,-240) scale(0.45)"/>
+<use href="#bow"/></g>
+
+<!-- 2 badly cracked -->
+<g transform="translate(562,215) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M0,-236 l3,8 l-6,6 l5,9 l-4,7 M3,-228 l9,2 l5,-5 M-3,-222 l-10,1 l-6,6 M2,-213 l9,6 l4,8 M31,-188 l-7,2 l-3,7 l-8,1 M-31,-182 l7,0 l4,6 l7,1" stroke-width="1.5"/>
+<use href="#W"/>
+<path class="ink" d="M-10,-189 a1.5,1.5 0 1 1 1.5,1.5 a3,3 0 1 1 -3,-3 a4.5,4.5 0 1 1 4.5,4.5 M10,-189 a1.5,1.5 0 1 0 -1.5,1.5 a3,3 0 1 0 3,-3 a4.5,4.5 0 1 0 -4.5,4.5" stroke-width="1.3"/>
+<path class="m" d="M-6,-170 q3,-3 6,0 q3,-3 6,0 Q6,-162 0,-162 Q-6,-162 -6,-170Z"/>
+<g fill="#FFF8EC" stroke="#2A1810" stroke-width="1" transform="translate(0,-14)"><path d="M-30,-150 l6,-3 l1,6Z"/><path d="M28,-146 l5,-4 l2,6Z"/><path d="M-36,-136 l5,-2 l0,5Z"/></g>
+<use href="#bow" transform="rotate(-25 -11 -222)"/></g>
+
+<!-- 3 top broken off -->
+<g transform="translate(937,215) scale(2.5) translate(0,192)" filter="url(#wob)">
+<g clip-path="url(#botC)"><use href="#shell"/></g>
+<ellipse cx="0" cy="-213.5" rx="21" ry="4" fill="#fff" stroke="#2A1810" stroke-width="1.2"/><ellipse cx="0" cy="-213.5" rx="10" ry="3.3" fill="#FFB627" stroke="#2A1810" stroke-width="1"/><ellipse cx="-3" cy="-214.5" rx="3" ry="1" fill="#FFE08A"/>
+<use href="#zig"/>
+<g transform="translate(30,0) rotate(38 0 -214)"><g clip-path="url(#topC)"><use href="#shell"/></g><use href="#zig"/><use href="#bow"/></g>
+<path class="ink" d="M-17,-205 Q-11,-210 -5,-207 M5,-207 Q11,-210 17,-205"/>
+<ellipse cx="-10" cy="-189" rx="8" ry="9.5" class="w"/><ellipse cx="10" cy="-189" rx="8" ry="9.5" class="w"/><use href="#L" transform="translate(0,-1.5)"/>
+<circle class="p" cx="-10" cy="-189" r="1.3"/><circle class="p" cx="10" cy="-189" r="1.3"/>
+<ellipse class="m" cx="0" cy="-167" rx="4" ry="5.5"/>
+</g>
+
+<!-- 4 bandaged -->
+<g transform="translate(1312,215) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M8,-226 l4,5 l-3,5 l4,4" stroke-width="1.3"/>
+<g transform="rotate(-35 10 -218)"><rect x="-2" y="-222" width="24" height="8" rx="3.5" fill="#F5C9A0" stroke="#2A1810" stroke-width="1.2"/><rect x="6" y="-221" width="8" height="6" fill="#E8B48A"/></g>
+<g transform="rotate(35 10 -218)"><rect x="-2" y="-222" width="24" height="8" rx="3.5" fill="#F5C9A0" stroke="#2A1810" stroke-width="1.2"/><rect x="6" y="-221" width="8" height="6" fill="#E8B48A"/></g>
+<path class="ink" d="M-17,-198 Q-12,-203 -5,-205 M5,-205 Q12,-203 17,-198"/><use href="#W"/>
+<circle class="p" cx="-10" cy="-185" r="2.4"/><circle class="p" cx="10" cy="-185" r="2.4"/>
+<path class="lid" d="M-16.8,-190 A6.8,8 0 0 1 -3.2,-190 Q-10,-187 -16.8,-190Z M3.2,-190 A6.8,8 0 0 1 16.8,-190 Q10,-187 3.2,-190Z"/><use href="#L" transform="translate(0,2)"/>
+<path class="ink" d="M-5,-166 Q0,-170 5,-166"/><use href="#drop" transform="translate(-17,-178) scale(0.6)"/>
+<use href="#bow"/></g>
+
+<!-- 5 bump on head -->
+<g transform="translate(187,535) scale(2.5) translate(0,192)" filter="url(#wob)">
+<ellipse cx="6" cy="-233" rx="8" ry="6" fill="#FFD3C4" stroke="#2A1810" stroke-width="1.8"/><use href="#shell"/><ellipse cx="6" cy="-232" rx="7" ry="4.5" fill="#FFB9A8"/><path d="M2,-233 q3,-3 7,-1" stroke="#fff" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="0" cy="-244" rx="22" ry="4" fill="none" stroke="#2A1810" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+<use href="#star" transform="translate(-20,-244) scale(0.55)"/><use href="#star" transform="translate(20,-243) scale(0.55)"/>
+<path class="ink" d="M-17,-200 Q-12,-205 -5,-206 M5,-206 Q12,-205 17,-200"/><use href="#W"/><use href="#L"/>
+<circle class="p" cx="-10" cy="-188" r="3.3"/><circle class="p" cx="10" cy="-188" r="3.3"/><circle cx="-8.8" cy="-189.5" r="1.2" fill="#fff"/><circle cx="11.2" cy="-189.5" r="1.2" fill="#fff"/>
+<path d="M-15,-183 Q-10,-181 -5,-183 M5,-183 Q10,-181 15,-183" stroke="#9FD8F2" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path class="ink" d="M-6,-166 q2,-3 4,0 q2,3 4,0 q2,-3 4,0"/><use href="#B"/>
+<use href="#bow"/></g>
+
+<!-- 6 overheated / boiling -->
+<g transform="translate(562,535) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<g clip-path="url(#eggC)"><rect x="-40" y="-240" width="80" height="95" fill="#E4572E" opacity="0.32"/></g>
+<path d="M-14,-238 q-4,-6 0,-10 q4,-6 0,-12 M0,-242 q-4,-6 0,-10 q4,-6 0,-12 M14,-238 q-4,-6 0,-10 q4,-6 0,-12" stroke="#B9A796" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path class="ink" d="M-16,-199 Q-11,-201 -5,-200 M5,-200 Q11,-201 16,-199"/><use href="#W"/>
+<circle class="p" cx="-10" cy="-185" r="2.2"/><circle class="p" cx="10" cy="-185" r="2.2"/>
+<path class="lid" d="M-16.8,-188 A6.8,8 0 0 1 -3.2,-188 Q-10,-186 -16.8,-188Z M3.2,-188 A6.8,8 0 0 1 16.8,-188 Q10,-186 3.2,-188Z"/>
+<path class="m" d="M-6,-173 Q0,-174 6,-173 Q5,-165 0,-165 Q-5,-165 -6,-173Z"/><path d="M-3,-167 Q-3,-157 1,-157 Q4,-157 4,-167Z" fill="#E8706A" stroke="#2A1810" stroke-width="1.1"/>
+<use href="#drop" transform="translate(-33,-196)"/><use href="#drop" transform="translate(33,-200)"/><use href="#drop" transform="translate(-29,-170) scale(0.7)"/><use href="#drop" transform="translate(30,-174) scale(0.7)"/>
+<use href="#bow"/></g>
+
+<!-- 7 frozen -->
+<g transform="translate(937,535) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<g clip-path="url(#eggC)"><rect x="-40" y="-240" width="80" height="95" fill="#9FD8F2" opacity="0.45"/><path d="M-24,-205 l10,-8 M-26,-196 l6,-5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M-14,-151 l2,8 l2,-8Z M1,-149.5 l2,10 l2,-10Z M14,-151 l1.5,6 l1.5,-6Z" fill="#CFEFFB" stroke="#2A1810" stroke-width="1"/>
+<path class="ink" d="M-16,-202 Q-11,-206 -5,-205 M5,-205 Q11,-206 16,-202"/><use href="#W"/><use href="#L"/>
+<circle class="p" cx="-10" cy="-188" r="1.7"/><circle class="p" cx="10" cy="-188" r="1.7"/>
+<rect x="-8" y="-173" width="16" height="7" rx="2.5" fill="#fff" stroke="#2A1810" stroke-width="1.4"/><path class="ink" d="M-8,-169.5 l2,-2 l2,3 l2,-3 l2,3 l2,-3 l2,3 l2,-3" stroke-width="0.9"/>
+<ellipse cx="-20" cy="-174" rx="4.2" ry="2.1" fill="#7FB8E0" opacity="0.8"/><ellipse cx="20" cy="-174" rx="4.2" ry="2.1" fill="#7FB8E0" opacity="0.8"/>
+<path class="ink" d="M-38,-200 l-5,-2 M-38,-190 l-6,0 M38,-200 l5,-2 M38,-190 l6,0" stroke-width="1.4" opacity="0.6"/>
+<g stroke="#7FB8E0" stroke-width="1.4" stroke-linecap="round"><path d="M30,-232 v10 M25,-227 h10 M26.5,-230.5 l7,7 M33.5,-230.5 l-7,7"/></g>
+<use href="#bow"/></g>
+
+<!-- 8 wink -->
+<g transform="translate(1312,535) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-16,-199 Q-11,-201 -5,-199 M5,-205 Q11,-209 17,-204"/>
+<path class="ink" d="M-16,-188 Q-10,-193 -4,-188" stroke-width="2.3"/><path class="ink" d="M-16,-188 l-3,-1.5" stroke-width="1.4"/>
+<ellipse cx="10" cy="-189" rx="6.8" ry="8" class="w"/><circle class="p" cx="10" cy="-188" r="2.4"/><circle cx="10.8" cy="-189" r="0.8" fill="#fff"/><path class="ink" d="M16.5,-193 l3,-2.5 M15.5,-195.5 l2,-3.2" stroke-width="1.4"/>
+<path class="ink" d="M-7,-171 Q0,-164 8,-172" stroke-width="2"/><path d="M4,-168 Q7,-166 6.5,-163 Q4,-162 3.5,-165Z" fill="#E8706A" stroke="#2A1810" stroke-width="1"/>
+<use href="#B"/><use href="#star" transform="translate(28,-216) scale(0.6)"/>
+<use href="#bow"/></g>
+
+<!-- 9 scheming -->
+<g transform="translate(187,855) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<g clip-path="url(#eggC)"><rect x="-40" y="-240" width="80" height="40" fill="#6B4E8A" opacity="0.18"/></g>
+<use href="#W"/><circle class="p" cx="-7" cy="-187" r="2.4"/><circle class="p" cx="13" cy="-187" r="2.4"/>
+<path class="lid" d="M-17,-191 L-3,-188 L-3,-198 L-17,-198Z M17,-191 L3,-188 L3,-198 L17,-198Z" stroke="none"/>
+<path class="ink" d="M-17,-191.5 L-3,-188.5 M17,-191.5 L3,-188.5" stroke-width="1.6"/><path class="ink" d="M-17,-201 L-5,-196 M17,-201 L5,-196" stroke-width="2.4"/>
+<path d="M-11,-174 Q0,-166 11,-176 Q8,-165 0,-165 Q-8,-166 -11,-174Z" fill="#fff" class="o" stroke-width="1.5"/><path class="ink" d="M-5,-171 V-166 M0,-170 V-165 M5,-172 V-166" stroke-width="0.9"/>
+<use href="#bow"/></g>
+
+<!-- 10 confused -->
+<g transform="translate(562,855) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-17,-197 L-5,-198 M5,-204 Q11,-210 17,-205" stroke-width="2"/>
+<ellipse cx="-10" cy="-189" rx="5.8" ry="6.8" class="w"/><ellipse cx="10" cy="-189" rx="7.5" ry="9" class="w"/><use href="#L"/>
+<circle class="p" cx="-9" cy="-190" r="2"/><circle class="p" cx="11" cy="-190" r="2.6"/>
+<path class="ink" d="M-5,-168 q4,-3 9,1" stroke-width="2"/>
+<text x="24" y="-212" font-family="Segoe UI" font-weight="bold" font-size="16" fill="#2A1810">?</text>
+<use href="#bow"/></g>
+
+<!-- 11 screaming -->
+<g transform="translate(937,855) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-17,-202 L-5,-208 M5,-208 L17,-202" stroke-width="2"/>
+<path class="ink" d="M-16,-196 L-6,-191 L-16,-186 M16,-196 L6,-191 L16,-186" stroke-width="2.3"/>
+<path class="m" d="M-13,-180 Q0,-182 13,-180 Q11,-154 0,-152 Q-11,-154 -13,-180Z"/><path d="M-12,-179.4 Q0,-181.2 12,-179.4 L11.6,-176 Q0,-177.4 -11.6,-176Z" fill="#fff"/>
+<path d="M-1,-176 Q0,-171 1,-176Z" fill="#E8706A"/><path d="M-7,-156 Q0,-164 7,-156 Q0,-152.6 -7,-156Z" fill="#E8706A"/>
+<path class="ink" d="M-38,-214 l-7,-5 M-42,-198 l-8,-1 M-38,-182 l-7,3 M38,-214 l7,-5 M42,-198 l8,-1 M38,-182 l7,3" stroke-width="1.8"/>
+<use href="#bow" transform="rotate(-15 -11 -222) translate(-2,-4)"/></g>
+
+<!-- 12 hungry -->
+<g transform="translate(1312,855) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-16,-203 Q-11,-207 -5,-204 M5,-204 Q11,-207 16,-203"/><use href="#W"/><use href="#L"/>
+<circle class="p" cx="-10" cy="-188" r="3.6"/><circle class="p" cx="10" cy="-188" r="3.6"/>
+<use href="#star" transform="translate(-8.5,-190) scale(0.28)" style="fill:#fff;stroke:none"/><use href="#star" transform="translate(11.5,-190) scale(0.28)" style="fill:#fff;stroke:none"/>
+<path class="m" d="M-8,-174 Q0,-173 8,-174 Q6,-164 0,-164 Q-6,-164 -8,-174Z"/><path d="M-3.5,-166 Q0,-170 3.5,-166 Q0,-164.2 -3.5,-166Z" fill="#E8706A"/>
+<path d="M6,-168 Q8,-162 7,-156 Q5,-153 4,-156 Q4,-162 5,-168Z" fill="#CFEFFB" stroke="#2A1810" stroke-width="1"/><use href="#B"/>
+<use href="#bow"/></g>
+
+<!-- 13 disgusted -->
+<g transform="translate(187,1175) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<g clip-path="url(#eggC)"><rect x="-40" y="-185" width="80" height="45" fill="#7DB85A" opacity="0.35"/></g>
+<path class="ink" d="M-17,-200 L-5,-196 M5,-198 Q11,-203 17,-201" stroke-width="2"/>
+<path class="ink" d="M-16,-190 Q-10,-187 -4,-190" stroke-width="2.3"/>
+<ellipse cx="10" cy="-189" rx="6.8" ry="6" class="w"/><circle class="p" cx="11" cy="-188" r="2.2"/><path class="lid" d="M3.2,-191 A6.8,6 0 0 1 16.8,-191 Q10,-189 3.2,-191Z"/>
+<path class="ink" d="M-8,-169 q2,-3 4,0 q2,3 4,0 q2,-3 4,0 q2,3 4,0" stroke-width="1.7"/><path d="M2,-168 Q5,-160 2,-158 Q-1,-160 -0.5,-166Z" fill="#E8706A" stroke="#2A1810" stroke-width="1"/>
+<use href="#bow"/></g>
+
+<!-- 14 bored -->
+<g transform="translate(562,1175) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-16,-199 H-5 M5,-199 H16"/><use href="#W"/>
+<circle class="p" cx="-9" cy="-189" r="2.2"/><circle class="p" cx="11" cy="-189" r="2.2"/>
+<path class="lid" d="M-16.8,-188 A6.8,8 0 0 1 -3.2,-188 Q-10,-188 -16.8,-188Z M3.2,-188 A6.8,8 0 0 1 16.8,-188 Q10,-188 3.2,-188Z"/>
+<path class="ink" d="M-6,-168 H3"/><ellipse cx="9" cy="-169" rx="3" ry="3.4" fill="#FFF8EC" stroke="#2A1810" stroke-width="1.3"/>
+<path d="M18,-166 q6,-2 7,3 q5,0 3,5 q-4,3 -8,0 q-5,-2 -2,-8Z" fill="#fff" stroke="#2A1810" stroke-width="1.1"/>
+<use href="#bow" transform="rotate(-10 -11 -222)"/></g>
+
+<!-- 15 pleading -->
+<g transform="translate(937,1175) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-17,-199 Q-12,-204 -5,-207 M5,-207 Q12,-204 17,-199"/>
+<ellipse cx="-10" cy="-188" rx="7.4" ry="8.6" class="w"/><ellipse cx="10" cy="-188" rx="7.4" ry="8.6" class="w"/><use href="#L"/>
+<circle class="p" cx="-10" cy="-187" r="5"/><circle class="p" cx="10" cy="-187" r="5"/>
+<circle cx="-8" cy="-189.5" r="1.8" fill="#fff"/><circle cx="12" cy="-189.5" r="1.8" fill="#fff"/><circle cx="-11.5" cy="-185" r="0.9" fill="#fff"/><circle cx="8.5" cy="-185" r="0.9" fill="#fff"/>
+<path d="M-16,-180 Q-10,-178 -4,-180 M4,-180 Q10,-178 16,-180" stroke="#9FD8F2" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path class="ink" d="M-5,-167 q2,-2 3.3,0 q1.7,2 3.4,0 q1.6,-2 3.3,0" stroke-width="1.6"/><use href="#B"/>
+<use href="#bow"/></g>
+
+<!-- 16 relieved -->
+<g transform="translate(1312,1175) scale(2.5) translate(0,192)" filter="url(#wob)"><use href="#shell"/>
+<path class="ink" d="M-17,-199 Q-12,-203 -5,-205 M5,-205 Q12,-203 17,-199"/>
+<path class="ink" d="M-16,-189 Q-10,-185 -4,-189 M4,-189 Q10,-185 16,-189" stroke-width="2.3"/><use href="#LC" transform="translate(0,-1)"/>
+<path class="ink" d="M-7,-170 Q0,-165 7,-170" stroke-width="2"/><use href="#B"/>
+<path d="M-26,-168 q-6,-1 -9,2 M-27,-163 q-6,1 -8,4" stroke="#B9A796" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<use href="#drop" transform="translate(30,-206) scale(0.8)"/>
+<use href="#bow"/></g>
+
+<g class="lbl">
+<text x="187" y="365">طقشة خفيفة</text><text x="562" y="365">مطقوشة كتير</text><text x="937" y="365">انكسرت من فوق</text><text x="1312" y="365">مضمّدة</text>
+<text x="187" y="685">خبطة براسها</text><text x="562" y="685">بتسلق من الحر</text><text x="937" y="685">مجمّدة</text><text x="1312" y="685">بتغمز</text>
+<text x="187" y="1005">بتخطط لشي</text><text x="562" y="1005">مستغربة</text><text x="937" y="1005">بتصرّخ</text><text x="1312" y="1005">جوعانة</text>
+<text x="187" y="1325">مقرفة</text><text x="562" y="1325">زهقانة</text><text x="937" y="1325">بتترجّى</text><text x="1312" y="1325">ارتاحت (فيو)</text>
+</g>
+</svg>

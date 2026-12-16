@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1230" width="1200" height="1230">
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter>
+  <path id="cac" d="M-21,-196 C-25,-222 -16,-246 0,-247 C16,-246 25,-222 21,-196Z"/>
+  <path id="pot" d="M-27,-192 L27,-192 L21,-149 Q0,-145 -21,-149Z"/>
+  <clipPath id="cc"><use href="#cac"/></clipPath>
+  <clipPath id="pc"><use href="#pot"/></clipPath>
+  <g id="cactus">
+    <use href="#cac" fill="#6FB25C"/>
+    <g clip-path="url(#cc)">
+      <path d="M9,-250 C20,-232 21,-212 18,-192 L30,-192 L30,-250Z" fill="#4E8F45"/>
+      <path d="M-8,-244 Q-12,-220 -11,-196 M0,-247 V-196 M8,-244 Q12,-220 11,-196" fill="none" stroke="#4E8F45" stroke-width="2.2"/>
+      <path d="M-15,-234 Q-18,-220 -17,-204" fill="none" stroke="#A9DE8E" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <use href="#cac" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <g fill="#FFF4D6"><circle cx="-11" cy="-236" r="1.1"/><circle cx="-12" cy="-214" r="1.1"/><circle cx="0" cy="-228" r="1.1"/><circle cx="0" cy="-206" r="1.1"/><circle cx="11" cy="-236" r="1.1"/><circle cx="12" cy="-214" r="1.1"/></g>
+  </g>
+  <g id="spines" fill="none" stroke="#2A1810" stroke-width="0.85" stroke-linecap="round"><path d="M-11,-236 l-3,-3 M-11,-236 l2,-4 M-12,-214 l-4,-1 M-12,-214 l-2,3 M0,-228 l-2,-4 M0,-228 l2,-4 M0,-206 l-3,-2 M0,-206 l3,-2 M11,-236 l3,-3 M11,-236 l-2,-4 M12,-214 l4,-1 M12,-214 l2,3 M-20,-222 l-4,-1 M20,-222 l4,-1"/></g>
+  <g id="spinesUp" fill="none" stroke="#2A1810" stroke-width="1.1" stroke-linecap="round"><path d="M-22,-226 l-9,-4 M-22,-208 l-10,0 M-17,-238 l-6,-8 M-6,-246 l-2,-9 M6,-246 l2,-9 M17,-238 l6,-8 M22,-226 l9,-4 M22,-208 l10,0 M-11,-236 l-4,-6 M11,-236 l4,-6 M0,-228 l0,-7"/></g>
+  <g id="flower" stroke="#2A1810" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M6,-250 q-7,-8 0,-12 q6,-2 7,7Z" fill="#FF7EA8"/>
+    <path d="M12,-254 q3,-10 10,-6 q4,6 -6,9Z" fill="#FF7EA8"/>
+    <path d="M16,-248 q10,0 8,8 q-3,5 -10,-1Z" fill="#F35C8E"/>
+    <path d="M11,-244 q0,9 -8,7 q-5,-3 1,-9Z" fill="#F35C8E"/>
+    <path d="M6,-246 q-9,0 -8,-7 q3,-5 9,0Z" fill="#FF7EA8"/>
+    <circle cx="11" cy="-248" r="3.4" fill="#FFD23F"/>
+  </g>
+  <g id="potG">
+    <use href="#pot" fill="#D9703F"/>
+    <g clip-path="url(#pc)">
+      <path d="M14,-195 L30,-195 L30,-140 L10,-140Z" fill="#B5552C"/>
+      <path d="M-24,-188 Q-25,-170 -20,-154" fill="none" stroke="#F2A06E" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <use href="#pot" fill="none" stroke="#2A1810" stroke-width="1.9" stroke-linejoin="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="#E58252"/>
+    <path d="M16,-202 H31 V-191 H16Z" fill="#C2643A"/>
+    <path d="M-27,-198 H0" stroke="#F7B48A" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/>
+    <path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  </g>
+</defs>
+<defs><g id="eyesN">
+  <ellipse cx="-10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><ellipse cx="10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
+  <circle cx="-9" cy="-173" r="3" fill="#2A1810"/><circle cx="11" cy="-173" r="3" fill="#2A1810"/>
+  <circle cx="-8" cy="-174.3" r="1" fill="#fff"/><circle cx="12" cy="-174.3" r="1" fill="#fff"/>
+  <path d="M-17,-185 Q-11,-188 -5,-185 M5,-185 Q11,-188 17,-185" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="-17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/><ellipse cx="17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/>
+</g></defs>
+<rect width="1200" height="1230" fill="#FBEBD0"/>
+<g fill="#F6DDB6">
+<rect x="20" y="20" width="373" height="385" rx="22"/><rect x="413" y="20" width="373" height="385" rx="22"/><rect x="806" y="20" width="373" height="385" rx="22"/>
+<rect x="20" y="420" width="373" height="385" rx="22"/><rect x="413" y="420" width="373" height="385" rx="22"/><rect x="806" y="420" width="373" height="385" rx="22"/>
+<rect x="20" y="820" width="373" height="385" rx="22"/><rect x="413" y="820" width="373" height="385" rx="22"/><rect x="806" y="820" width="373" height="385" rx="22"/>
+</g>
+<g font-family="Segoe UI, Tahoma, sans-serif" font-size="26" fill="#5A3A28" text-anchor="middle">
+<text x="206" y="390">صمت (Rest)</text><text x="600" y="390">آ  ا  ح  ع (A / I)</text><text x="993" y="390">إ  ي (E)</text>
+<text x="206" y="790">أو (O)</text><text x="600" y="790">و  ُ (U / W)</text><text x="993" y="790">م  ب (M / B / P)</text>
+<text x="206" y="1190">ف (F / V)</text><text x="600" y="1190">ل  ث  ذ (L / Th)</text><text x="993" y="1190">س  ز  ت  د (S / T)</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" stroke="#2A1810">
+
+<g transform="translate(206,190) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-6,-159 Q0,-156 6,-159" fill="none" stroke-width="1.9"/>
+</g>
+
+<g transform="translate(600,190) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-9,-164 Q0,-166 9,-164 Q9,-149 0,-148 Q-9,-149 -9,-164Z" fill="#7E2430" stroke-width="1.6"/>
+  <path d="M-7.5,-164.5 H7.5 V-162 Q0,-161 -7.5,-162Z" fill="#fff" stroke="none"/>
+  <path d="M-5,-151 Q0,-155 5,-151 Q0,-148.5 -5,-151Z" fill="#E8706A" stroke="none"/>
+</g>
+
+<g transform="translate(993,190) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-11,-162 Q0,-165 11,-162 Q9,-153 0,-152 Q-9,-153 -11,-162Z" fill="#7E2430" stroke-width="1.6"/>
+  <path d="M-9,-162.5 Q0,-164.5 9,-162.5 L8.5,-159.5 Q0,-161 -8.5,-159.5Z" fill="#fff" stroke="none"/>
+  <path d="M-7,-154 Q0,-155.5 7,-154 L6.5,-155.8 Q0,-157 -6.5,-155.8Z" fill="#fff" stroke="none"/>
+</g>
+
+<g transform="translate(206,590) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <ellipse cx="0" cy="-157" rx="5.5" ry="7" fill="#7E2430" stroke-width="1.6"/>
+  <path d="M-3,-152 Q0,-154.5 3,-152 Q0,-150.5 -3,-152Z" fill="#E8706A" stroke="none"/>
+</g>
+
+<g transform="translate(600,590) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <ellipse cx="0" cy="-157" rx="4.2" ry="4" fill="#D9703F" stroke-width="1.8"/>
+  <ellipse cx="0" cy="-157" rx="1.8" ry="1.7" fill="#7E2430" stroke="none"/>
+  <path d="M-5,-157 l-1.5,0 M5,-157 l1.5,0" stroke-width="1.2"/>
+</g>
+
+<g transform="translate(993,590) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-7,-158 Q0,-155.5 7,-158" fill="none" stroke-width="2.4"/>
+  <path d="M-6,-156 Q0,-154 6,-156" fill="none" stroke-width="1" opacity="0.5"/>
+  <path d="M-7,-158 l-1.5,-1 M7,-158 l1.5,-1" stroke-width="1.2"/>
+</g>
+
+<g transform="translate(206,990) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-8,-161 Q0,-163 8,-161 Q7,-154 0,-153.5 Q-7,-154 -8,-161Z" fill="#7E2430" stroke-width="1.6"/>
+  <path d="M-6.5,-161.5 H6.5 V-157.5 Q0,-156.5 -6.5,-157.5Z" fill="#fff" stroke-width="0.9"/>
+  <path d="M-7,-156.5 Q0,-154 7,-156.5" fill="none" stroke="#C44C5A" stroke-width="2"/>
+</g>
+
+<g transform="translate(600,990) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-8,-163 Q0,-165 8,-163 Q8,-150 0,-149.5 Q-8,-150 -8,-163Z" fill="#7E2430" stroke-width="1.6"/>
+  <path d="M-6.5,-163.5 H6.5 V-161 Q0,-160 -6.5,-161Z" fill="#fff" stroke="none"/>
+  <path d="M-3.5,-151 Q-4,-158 0,-160.5 Q4,-158 3.5,-151Z" fill="#E8706A" stroke-width="1"/>
+</g>
+
+<g transform="translate(993,990) scale(2.6) translate(0,200)" filter="url(#wob)">
+  <g stroke="none"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/><use href="#eyesN"/></g>
+  <path d="M-10,-161 Q0,-163.5 10,-161 Q8,-153.5 0,-153 Q-8,-153.5 -10,-161Z" fill="#fff" stroke-width="1.6"/>
+  <path d="M-9,-157.3 Q0,-158.5 9,-157.3" fill="none" stroke-width="1"/>
+  <path d="M-4,-161.8 V-153.5 M4,-161.8 V-153.5" stroke-width="0.8"/>
+</g>
+</g>
+</svg>

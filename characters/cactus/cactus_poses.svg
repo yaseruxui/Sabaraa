@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1380" width="1500" height="1380">
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter>
+  <path id="cac" d="M-21,-196 C-25,-222 -16,-246 0,-247 C16,-246 25,-222 21,-196Z"/>
+  <path id="pot" d="M-27,-192 L27,-192 L21,-149 Q0,-145 -21,-149Z"/>
+  <clipPath id="cc"><use href="#cac"/></clipPath>
+  <clipPath id="pc"><use href="#pot"/></clipPath>
+  <g id="cactus">
+    <use href="#cac" fill="#6FB25C"/>
+    <g clip-path="url(#cc)">
+      <path d="M9,-250 C20,-232 21,-212 18,-192 L30,-192 L30,-250Z" fill="#4E8F45"/>
+      <path d="M-8,-244 Q-12,-220 -11,-196 M0,-247 V-196 M8,-244 Q12,-220 11,-196" fill="none" stroke="#4E8F45" stroke-width="2.2"/>
+      <path d="M-15,-234 Q-18,-220 -17,-204" fill="none" stroke="#A9DE8E" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <use href="#cac" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <g fill="#FFF4D6"><circle cx="-11" cy="-236" r="1.1"/><circle cx="-12" cy="-214" r="1.1"/><circle cx="0" cy="-228" r="1.1"/><circle cx="0" cy="-206" r="1.1"/><circle cx="11" cy="-236" r="1.1"/><circle cx="12" cy="-214" r="1.1"/></g>
+  </g>
+  <g id="spines" fill="none" stroke="#2A1810" stroke-width="0.85" stroke-linecap="round"><path d="M-11,-236 l-3,-3 M-11,-236 l2,-4 M-12,-214 l-4,-1 M-12,-214 l-2,3 M0,-228 l-2,-4 M0,-228 l2,-4 M0,-206 l-3,-2 M0,-206 l3,-2 M11,-236 l3,-3 M11,-236 l-2,-4 M12,-214 l4,-1 M12,-214 l2,3 M-20,-222 l-4,-1 M20,-222 l4,-1"/></g>
+  <g id="spinesUp" fill="none" stroke="#2A1810" stroke-width="1.1" stroke-linecap="round"><path d="M-22,-226 l-9,-4 M-22,-208 l-10,0 M-17,-238 l-6,-8 M-6,-246 l-2,-9 M6,-246 l2,-9 M17,-238 l6,-8 M22,-226 l9,-4 M22,-208 l10,0 M-11,-236 l-4,-6 M11,-236 l4,-6 M0,-228 l0,-7"/></g>
+  <g id="flower" stroke="#2A1810" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M6,-250 q-7,-8 0,-12 q6,-2 7,7Z" fill="#FF7EA8"/>
+    <path d="M12,-254 q3,-10 10,-6 q4,6 -6,9Z" fill="#FF7EA8"/>
+    <path d="M16,-248 q10,0 8,8 q-3,5 -10,-1Z" fill="#F35C8E"/>
+    <path d="M11,-244 q0,9 -8,7 q-5,-3 1,-9Z" fill="#F35C8E"/>
+    <path d="M6,-246 q-9,0 -8,-7 q3,-5 9,0Z" fill="#FF7EA8"/>
+    <circle cx="11" cy="-248" r="3.4" fill="#FFD23F"/>
+  </g>
+  <g id="potG">
+    <use href="#pot" fill="#D9703F"/>
+    <g clip-path="url(#pc)">
+      <path d="M14,-195 L30,-195 L30,-140 L10,-140Z" fill="#B5552C"/>
+      <path d="M-24,-188 Q-25,-170 -20,-154" fill="none" stroke="#F2A06E" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <use href="#pot" fill="none" stroke="#2A1810" stroke-width="1.9" stroke-linejoin="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="#E58252"/>
+    <path d="M16,-202 H31 V-191 H16Z" fill="#C2643A"/>
+    <path d="M-27,-198 H0" stroke="#F7B48A" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/>
+    <path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  </g>
+</defs>
+<defs>
+  <path id="tor" d="M-12,-142 C-16,-118 -15,-96 -13,-82 C-12,-72 12,-72 13,-82 C15,-96 16,-118 12,-142Z"/>
+  <clipPath id="tc"><use href="#tor"/></clipPath>
+  <g id="torsoG">
+    <use href="#tor" fill="#F07E74"/>
+    <g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#D45F5C"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#FFA79C" stroke-width="2.4" stroke-linecap="round"/></g>
+    <use href="#tor" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+  </g>
+  <g id="legL"><path d="M-6,-74 Q-8,-38 -10,-9" fill="none" stroke="#2A1810" stroke-width="12.5" stroke-linecap="round"/><path d="M-6,-74 Q-8,-38 -10,-9" fill="none" stroke="#F07E74" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="legR"><path d="M6,-74 Q8,-38 10,-9" fill="none" stroke="#2A1810" stroke-width="12.5" stroke-linecap="round"/><path d="M6,-74 Q8,-38 10,-9" fill="none" stroke="#F07E74" stroke-width="8" stroke-linecap="round"/><path d="M9,-68 Q11,-38 13,-12" fill="none" stroke="#D45F5C" stroke-width="2.4" stroke-linecap="round"/></g>
+  <path id="shoeL" d="M0,-1 Q1,-10 -9,-11 Q-20,-11 -21,-4 Q-21,-1 -18,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <path id="shoeR" d="M0,-1 Q-1,-10 9,-11 Q20,-11 21,-4 Q21,-1 18,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <path id="shoeSide" d="M-9,-1 Q-10,-12 2,-12 Q14,-12 18,-4 Q18,-1 14,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <g id="armL"><path d="M-11,-130 Q-24,-112 -23,-92" fill="none" stroke="#2A1810" stroke-width="11.5" stroke-linecap="round"/><path d="M-11,-130 Q-24,-112 -23,-92" fill="none" stroke="#F07E74" stroke-width="7" stroke-linecap="round"/><circle cx="-23" cy="-88" r="5.2" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/></g>
+  <g id="armR"><path d="M11,-130 Q24,-112 23,-92" fill="none" stroke="#2A1810" stroke-width="11.5" stroke-linecap="round"/><path d="M11,-130 Q24,-112 23,-92" fill="none" stroke="#F07E74" stroke-width="7" stroke-linecap="round"/><path d="M16,-124 Q22,-110 21,-96" fill="none" stroke="#D45F5C" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="-88" r="5.2" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/></g>
+</defs>
+<style>
+.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}
+.li{fill:none;stroke:#F07E74;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}
+.ai{fill:none;stroke:#F07E74;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.hd{fill:#F07E74;stroke:#2A1810;stroke-width:1.7}
+.ink{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lbl{font-family:Segoe UI,Tahoma,sans-serif;font-size:28px;fill:#5A3A28;text-anchor:middle}
+</style>
+<defs>
+<g id="neck"><rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/><path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/></g>
+<g id="head"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/></g>
+<g id="eyes">
+  <ellipse cx="-10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><ellipse cx="10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
+  <circle cx="-9" cy="-173" r="3" fill="#2A1810"/><circle cx="11" cy="-173" r="3" fill="#2A1810"/><circle cx="-8" cy="-174.3" r="1" fill="#fff"/><circle cx="12" cy="-174.3" r="1" fill="#fff"/>
+  <ellipse cx="-17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/><ellipse cx="17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/>
+</g>
+<g id="fSmug"><use href="#eyes"/><path d="M-17,-176 Q-10,-178.5 -3,-176 L-3,-181.2 L-17,-181.2Z M3,-176 Q10,-178.5 17,-176 L17,-181.2 L3,-181.2Z" fill="#D9703F"/><path class="ink" d="M-16.5,-176 Q-10,-178.5 -3.5,-176 M3.5,-176 Q10,-178.5 16.5,-176" stroke-width="2.2"/><path class="ink" d="M-17,-185 Q-11,-186 -5,-184 M4,-187 Q10,-191 17,-187 M-6,-160 Q2,-157 9,-162"/></g>
+<g id="fHappy"><use href="#eyes"/><path class="ink" d="M-17,-186 Q-11,-189 -5,-186 M5,-186 Q11,-189 17,-186"/><path d="M-9,-164 Q0,-166 9,-164 Q9,-150 0,-149 Q-9,-150 -9,-164Z" fill="#7E2430" stroke="#2A1810" stroke-width="1.6"/><path d="M-7.5,-164.5 H7.5 V-162 Q0,-161 -7.5,-162Z" fill="#fff"/><path d="M-5,-152 Q0,-156 5,-152 Q0,-149.5 -5,-152Z" fill="#E8706A"/></g>
+<g id="fLaugh"><path class="ink" d="M-16,-173 Q-10,-181 -4,-173 M4,-173 Q10,-181 16,-173" stroke-width="2.4"/><path d="M-11,-166 Q0,-167 11,-166 Q10,-151 0,-150 Q-10,-151 -11,-166Z" fill="#7E2430" stroke="#2A1810" stroke-width="1.6"/><path d="M-9,-166 H9 V-163.5 Q0,-162.5 -9,-163.5Z" fill="#fff"/><ellipse cx="-18" cy="-162" rx="4.5" ry="2.3" fill="#F07E74" opacity="0.85"/><ellipse cx="18" cy="-162" rx="4.5" ry="2.3" fill="#F07E74" opacity="0.85"/></g>
+<g id="fDet"><path class="ink" d="M-18,-183 L-4,-180 M18,-183 L4,-180" stroke-width="3"/><path d="M-16,-176 Q-10,-178 -4,-176 Q-4,-170 -10,-169 Q-16,-170 -16,-176Z M4,-176 Q10,-178 16,-176 Q16,-170 10,-169 Q4,-170 4,-176Z" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle cx="-9" cy="-173" r="2.6" fill="#2A1810"/><circle cx="11" cy="-173" r="2.6" fill="#2A1810"/><path class="ink" d="M-7,-159 Q0,-161 7,-159" stroke-width="2.2"/></g>
+<g id="fAnn"><use href="#eyes"/><path d="M-16.5,-174 L-3.5,-172 V-181 H-16.5Z M3.5,-172 L16.5,-174 V-181 H3.5Z" fill="#D9703F"/><path class="ink" d="M-16.5,-174 L-3.5,-172 M3.5,-172 L16.5,-174 M-17,-183 L-4,-180 M4,-180 L17,-183 M-7,-159 Q0,-162 7,-159" stroke-width="2"/></g>
+<g id="fShock"><ellipse cx="-10" cy="-175" rx="7.5" ry="9" fill="#fff" stroke="#2A1810" stroke-width="1.6"/><ellipse cx="10" cy="-175" rx="7.5" ry="9" fill="#fff" stroke="#2A1810" stroke-width="1.6"/><circle cx="-10" cy="-175" r="1.8" fill="#2A1810"/><circle cx="10" cy="-175" r="1.8" fill="#2A1810"/><path class="ink" d="M-17,-189 Q-11,-193 -5,-190 M5,-190 Q11,-193 17,-189"/><ellipse cx="0" cy="-157" rx="4.5" ry="6" fill="#7E2430" stroke="#2A1810" stroke-width="1.6"/></g>
+<g id="fThink"><use href="#eyes"/><circle cx="-8" cy="-177" r="3" fill="#2A1810"/><circle cx="12" cy="-177" r="3" fill="#2A1810"/><path class="ink" d="M-16,-184 Q-10,-187 -5,-185 M5,-187 Q11,-191 17,-186 M-6,-159 Q0,-157 6,-160"/></g>
+<g id="fSkep"><use href="#eyes"/><path class="ink" d="M-17,-188 Q-11,-192 -5,-189 M5,-189 Q11,-192 17,-188 M-6,-159 H7"/></g>
+<g id="fDroop"><path class="ink" d="M-16,-172 Q-10,-169 -4,-172 M4,-172 Q10,-169 16,-172 M-16,-181 Q-11,-178 -5,-181 M5,-181 Q11,-178 16,-181 M-6,-157 Q0,-160 6,-157" stroke-width="2"/></g>
+<g id="fWink"><ellipse cx="-10" cy="-174" rx="6.2" ry="7.4" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle cx="-9" cy="-173" r="3.1" fill="#2A1810"/><path class="ink" d="M4,-174 Q10,-179 16,-174 M-17,-186 Q-11,-189 -5,-186 M4,-183 Q10,-186 16,-182 M-8,-162 Q1,-154 9,-163" stroke-width="2"/><ellipse cx="-17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.75"/></g>
+</defs>
+
+<rect width="1500" height="1380" fill="#FBEBD0"/>
+<g fill="#F6DDB6">
+<rect x="15" y="15" width="355" height="440" rx="22"/><rect x="390" y="15" width="355" height="440" rx="22"/><rect x="765" y="15" width="355" height="440" rx="22"/><rect x="1140" y="15" width="345" height="440" rx="22"/>
+<rect x="15" y="470" width="355" height="440" rx="22"/><rect x="390" y="470" width="355" height="440" rx="22"/><rect x="765" y="470" width="355" height="440" rx="22"/><rect x="1140" y="470" width="345" height="440" rx="22"/>
+<rect x="15" y="925" width="355" height="440" rx="22"/><rect x="390" y="925" width="355" height="440" rx="22"/><rect x="765" y="925" width="355" height="440" rx="22"/><rect x="1140" y="925" width="345" height="440" rx="22"/>
+</g>
+<text class="lbl" x="192" y="440">واقفة بثقة</text><text class="lbl" x="567" y="440">ماشية</text><text class="lbl" x="942" y="440">بتركض</text><text class="lbl" x="1312" y="440">بتنط من الفرحة</text>
+<text class="lbl" x="192" y="895">قاعدة</text><text class="lbl" x="567" y="895">بتأشّر</text><text class="lbl" x="942" y="895">مكتّفة إيديها</text><text class="lbl" x="1312" y="895">"وأنا شو دخلني"</text>
+<text class="lbl" x="192" y="1350">بتفكّر</text><text class="lbl" x="567" y="1350">facepalm</text><text class="lbl" x="942" y="1350">بتتعثّر</text><text class="lbl" x="1312" y="1350">بترقص</text>
+
+<!-- 1 confident -->
+<g transform="translate(192,405) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="32" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-10,-38 -14,-9"/><path class="li" d="M-6,-74 Q-10,-38 -14,-9"/>
+  <path class="lo" d="M6,-74 Q10,-38 14,-9"/><path class="li" d="M6,-74 Q10,-38 14,-9"/>
+  <use href="#shoeL" transform="translate(-4,0)"/><use href="#shoeR" transform="translate(4,0)"/>
+  <path class="ao" d="M-11,-130 Q-32,-122 -26,-106 Q-21,-98 -14,-100"/><path class="ai" d="M-11,-130 Q-32,-122 -26,-106 Q-21,-98 -14,-100"/>
+  <path class="ao" d="M11,-130 Q32,-122 26,-106 Q21,-98 14,-100"/><path class="ai" d="M11,-130 Q32,-122 26,-106 Q21,-98 14,-100"/>
+  <use href="#torsoG"/><use href="#neck"/><use href="#head"/><use href="#fSmug"/>
+</g>
+
+<!-- 2 walking -->
+<g transform="translate(567,405) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="34" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="ao" d="M0,-130 Q-2,-110 8,-96"/><path class="ai" d="M0,-130 Q-2,-110 8,-96"/><circle class="hd" cx="9" cy="-93" r="5.2"/>
+  <path class="lo" d="M4,-74 Q14,-44 16,-12"/><path class="li" d="M4,-74 Q14,-44 16,-12"/>
+  <use href="#shoeSide" transform="translate(10,-2) rotate(-12)"/>
+  <g transform="scale(0.68,1)"><use href="#torsoG"/></g>
+  <path class="lo" d="M-4,-74 Q-8,-40 -22,-9"/><path class="li" d="M-4,-74 Q-8,-40 -22,-9"/>
+  <use href="#shoeSide" transform="translate(-24,0)"/>
+  <path class="ao" d="M0,-130 Q8,-110 -6,-98"/><path class="ai" d="M0,-130 Q8,-110 -6,-98"/><circle class="hd" cx="-8" cy="-96" r="5.2"/>
+  <use href="#neck"/><use href="#head"/><path d="M25,-181 Q17,-181 17,-174 Q17,-167 24,-167" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle cx="21.5" cy="-173" r="2.6" fill="#2A1810"/><path d="M14,-186 Q19,-189 24,-187 M16,-161 Q21,-156 25,-161" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+
+<!-- 3 running -->
+<g transform="translate(942,395) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="8" rx="26" ry="4" fill="#7A4A2A" opacity="0.25"/>
+  <path class="lo" d="M-2,-74 Q-6,-46 -24,-42"/><path d="M-2,-74 Q-6,-46 -24,-42" fill="none" stroke="#D45F5C" stroke-width="8" stroke-linecap="round"/>
+  <use href="#shoeSide" transform="translate(-26,-38) rotate(40)" opacity="0.9"/>
+  <g transform="rotate(14 0 -74)">
+    <path class="ao" d="M0,-130 Q16,-122 20,-104"/><path d="M0,-130 Q16,-122 20,-104" fill="none" stroke="#D45F5C" stroke-width="7" stroke-linecap="round"/><circle cx="21" cy="-100" r="5.2" fill="#D45F5C" stroke="#2A1810" stroke-width="1.7"/>
+    <g transform="scale(0.68,1)"><use href="#torsoG"/></g>
+    <rect x="-5" y="-150" width="10" height="9" fill="#F07E74"/><path d="M-5,-150 V-141 M5,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+    <use href="#head"/>
+    <path d="M25,-181 Q17,-181 17,-174 Q17,-167 24,-167" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle cx="22" cy="-173.5" r="2.6" fill="#2A1810"/>
+    <path d="M14,-189 L24,-184 M18,-160 L24,-161" fill="none" stroke="#2A1810" stroke-width="2" stroke-linecap="round"/>
+    <path class="ao" d="M0,-130 Q-16,-118 -22,-100"/><path class="ai" d="M0,-130 Q-16,-118 -22,-100"/><circle class="hd" cx="-23" cy="-96" r="5.2"/>
+  </g>
+  <path class="lo" d="M2,-74 Q26,-58 18,-30"/><path class="li" d="M2,-74 Q26,-58 18,-30"/>
+  <use href="#shoeSide" transform="translate(20,-24) rotate(8)"/>
+  <path class="ink" d="M-70,-150 H-44 M-74,-120 H-50 M-68,-90 H-48" stroke-width="2.2" opacity="0.5"/>
+</g>
+
+<!-- 4 jump -->
+<g transform="translate(1312,410) scale(1.3)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="22" ry="4" fill="#7A4A2A" opacity="0.2"/>
+  <g transform="translate(0,-22)">
+  <path class="lo" d="M-6,-74 Q-28,-50 -14,-30"/><path class="li" d="M-6,-74 Q-28,-50 -14,-30"/>
+  <path class="lo" d="M6,-74 Q28,-50 14,-30"/><path class="li" d="M6,-74 Q28,-50 14,-30"/>
+  <use href="#shoeL" transform="translate(-2,-24)"/><use href="#shoeR" transform="translate(2,-24)"/>
+  <path class="ao" d="M-11,-130 Q-38,-150 -34,-180"/><path class="ai" d="M-11,-130 Q-38,-150 -34,-180"/><circle class="hd" cx="-34" cy="-184" r="5.2"/>
+  <path class="ao" d="M11,-130 Q38,-150 34,-180"/><path class="ai" d="M11,-130 Q38,-150 34,-180"/><circle class="hd" cx="34" cy="-184" r="5.2"/>
+  <use href="#torsoG"/><use href="#neck"/><use href="#head"/><use href="#fLaugh"/>
+  </g>
+  <path class="ink" d="M-12,-26 V-12 M0,-30 V-10 M12,-26 V-12" stroke-width="2.2" opacity="0.45"/>
+</g>
+
+<!-- 5 sitting -->
+<g transform="translate(192,860) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="40" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <g transform="translate(0,62)">
+    <use href="#torsoG"/>
+    <path class="lo" d="M-6,-74 Q-34,-66 6,-64"/><path class="li" d="M-6,-74 Q-34,-66 6,-64"/>
+    <path class="lo" d="M6,-74 Q34,-66 -6,-62"/><path class="li" d="M6,-74 Q34,-66 -6,-62"/>
+    <use href="#shoeSide" transform="translate(-4,-60)"/><use href="#shoeSide" transform="translate(4,-58) scale(-1,1)"/>
+    <path class="ao" d="M-11,-130 Q-26,-108 -22,-84"/><path class="ai" d="M-11,-130 Q-26,-108 -22,-84"/><circle class="hd" cx="-22" cy="-80" r="5.2"/>
+    <path class="ao" d="M11,-130 Q26,-108 22,-84"/><path class="ai" d="M11,-130 Q26,-108 22,-84"/><circle class="hd" cx="22" cy="-80" r="5.2"/>
+    <use href="#neck"/><use href="#head"/><use href="#fSmug"/>
+  </g>
+</g>
+
+<!-- 6 pointing -->
+<g transform="translate(560,860) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="32" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-10,-38 -14,-9"/><path class="li" d="M-6,-74 Q-10,-38 -14,-9"/>
+  <path class="lo" d="M6,-74 Q10,-38 14,-9"/><path class="li" d="M6,-74 Q10,-38 14,-9"/>
+  <use href="#shoeL" transform="translate(-4,0)"/><use href="#shoeR" transform="translate(4,0)"/>
+  <path class="ao" d="M-11,-130 Q-32,-122 -26,-106 Q-21,-98 -14,-100"/><path class="ai" d="M-11,-130 Q-32,-122 -26,-106 Q-21,-98 -14,-100"/>
+  <use href="#torsoG"/>
+  <path class="ao" d="M11,-130 Q34,-136 50,-142"/><path class="ai" d="M11,-130 Q34,-136 50,-142"/>
+  <path class="hd" d="M48,-146 q4,-3 8,-1 l10,-2 q3,0 3,2.5 q0,2 -3,2.5 l-8,1.5 q2,2 0,5 q-4,3 -9,0 q-3,-3 -1,-8.5Z"/>
+  <path class="ink" d="M76,-152 l6,-3 M77,-144 l7,0 M76,-136 l6,3" stroke-width="1.8"/>
+  <use href="#neck"/><use href="#head"/><use href="#fHappy"/>
+</g>
+
+<!-- 7 arms crossed -->
+<g transform="translate(942,860) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="32" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-8,-38 -10,-9"/><path class="li" d="M-6,-74 Q-8,-38 -10,-9"/>
+  <path class="lo" d="M6,-74 Q10,-40 16,-9"/><path class="li" d="M6,-74 Q10,-40 16,-9"/>
+  <use href="#shoeL"/><use href="#shoeR" transform="translate(6,0)"/>
+  <use href="#torsoG"/>
+  <path class="ao" d="M-11,-130 Q-26,-112 -6,-108 L14,-114"/><path class="ai" d="M-11,-130 Q-26,-112 -6,-108 L14,-114"/>
+  <path class="ao" d="M11,-130 Q26,-104 6,-104 L-14,-108"/><path class="ai" d="M11,-130 Q26,-104 6,-104 L-14,-108"/>
+  <circle class="hd" cx="-15" cy="-108" r="4.6"/><circle class="hd" cx="15" cy="-115" r="4.6"/>
+  <use href="#neck"/><use href="#head"/><use href="#fAnn"/>
+</g>
+
+<!-- 8 shrug -->
+<g transform="translate(1312,860) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="32" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-8,-38 -10,-9"/><path class="li" d="M-6,-74 Q-8,-38 -10,-9"/>
+  <path class="lo" d="M6,-74 Q8,-38 10,-9"/><path class="li" d="M6,-74 Q8,-38 10,-9"/>
+  <use href="#shoeL"/><use href="#shoeR"/>
+  <path class="ao" d="M-11,-132 Q-34,-108 -40,-130"/><path class="ai" d="M-11,-132 Q-34,-108 -40,-130"/>
+  <path class="ao" d="M11,-132 Q34,-108 40,-130"/><path class="ai" d="M11,-132 Q34,-108 40,-130"/>
+  <path class="hd" d="M-46,-136 q0,-6 6,-6 q6,0 7,5 q-1,5 -7,5 q-6,0 -6,-4Z"/><path class="hd" d="M46,-136 q0,-6 -6,-6 q-6,0 -7,5 q1,5 7,5 q6,0 6,-4Z"/>
+  <use href="#torsoG"/><g transform="translate(0,4)"><use href="#neck"/><use href="#head"/><use href="#fSkep"/></g>
+</g>
+
+<!-- 9 thinking -->
+<g transform="translate(192,1315) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="30" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-6,-40 8,-9"/><path class="li" d="M-6,-74 Q-6,-40 8,-9"/>
+  <path class="lo" d="M6,-74 Q8,-38 -6,-9"/><path class="li" d="M6,-74 Q8,-38 -6,-9"/>
+  <use href="#shoeL" transform="translate(4,0)"/><use href="#shoeR" transform="translate(-2,0)"/>
+  <use href="#torsoG"/>
+  <path class="ao" d="M-11,-128 Q-6,-104 12,-112"/><path class="ai" d="M-11,-128 Q-6,-104 12,-112"/><circle class="hd" cx="13" cy="-113" r="5"/>
+  <use href="#neck"/><use href="#head"/><use href="#fThink"/>
+  <path class="ao" d="M11,-130 Q34,-122 18,-148"/><path class="ai" d="M11,-130 Q34,-122 18,-148"/><circle class="hd" cx="16" cy="-150" r="5.2"/>
+  <ellipse cx="-34" cy="-234" rx="16" ry="12" fill="#fff" stroke="#2A1810" stroke-width="1.6"/><circle cx="-24" cy="-212" r="3.5" fill="#fff" stroke="#2A1810" stroke-width="1.3"/>
+  <path class="ink" d="M-38,-238 q0,-5 4,-5 q4,0 4,4 q0,3 -4,4 v2 M-34,-228 v0.4" stroke-width="2"/>
+</g>
+
+<!-- 10 facepalm -->
+<g transform="translate(567,1315) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="30" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-8,-38 -10,-9"/><path class="li" d="M-6,-74 Q-8,-38 -10,-9"/>
+  <path class="lo" d="M6,-74 Q8,-38 10,-9"/><path class="li" d="M6,-74 Q8,-38 10,-9"/>
+  <use href="#shoeL"/><use href="#shoeR"/>
+  <path class="ao" d="M-11,-130 Q-22,-110 -22,-92"/><path class="ai" d="M-11,-130 Q-22,-110 -22,-92"/><circle class="hd" cx="-22" cy="-88" r="5.2"/>
+  <use href="#torsoG"/>
+  <g transform="rotate(10 0 -145)"><use href="#neck"/><use href="#head"/><use href="#fDroop"/></g>
+  <path class="ao" d="M11,-130 Q34,-140 12,-168"/><path class="ai" d="M11,-130 Q34,-140 12,-168"/>
+  <path class="hd" d="M2,-178 q-2,-6 3,-7 l12,-1 q4,1 3,5 l-2,10 q-3,5 -9,3 q-6,-2 -7,-10Z"/>
+  <path class="ink" d="M8,-184 v-6 M13,-184 v-6" stroke-width="1.3"/>
+  <path d="M-12,-152 q3,5 0,8" fill="none" stroke="#8ED3F0" stroke-width="1.8"/>
+</g>
+
+<!-- 11 tripping -->
+<g transform="translate(942,1315) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="4" cy="0" rx="40" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-2,-66 Q-2,-34 -26,-9"/><path class="li" d="M-2,-66 Q-2,-34 -26,-9"/>
+  <use href="#shoeSide" transform="translate(-28,0)"/>
+  <path class="lo" d="M4,-66 Q-14,-80 -32,-86"/><path class="li" d="M4,-66 Q-14,-80 -32,-86"/>
+  <use href="#shoeSide" transform="translate(-34,-86) rotate(200)"/>
+  <g transform="translate(4,8) rotate(32 0 -74)">
+    <path class="ao" d="M-11,-130 Q-30,-150 -24,-172"/><path class="ai" d="M-11,-130 Q-30,-150 -24,-172"/><circle class="hd" cx="-23" cy="-176" r="5.2"/>
+    <use href="#torsoG"/><use href="#neck"/><use href="#head"/><use href="#fShock"/>
+    <path class="ao" d="M11,-130 Q36,-146 42,-126"/><path class="ai" d="M11,-130 Q36,-146 42,-126"/><circle class="hd" cx="42" cy="-122" r="5.2"/>
+  </g>
+  <path class="ink" d="M-48,-20 l-6,-6 M-44,-8 l-8,0" stroke-width="2"/>
+  <path d="M60,-180 l2,4 l4,1 l-3,3 l1,4 l-4,-2 l-4,2 l1,-4 l-3,-3 l4,-1Z" fill="#FFD23F" stroke="#2A1810" stroke-width="1"/>
+</g>
+
+<!-- 12 dancing -->
+<g transform="translate(1312,1315) scale(1.42)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="30" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-12,-40 -12,-9"/><path class="li" d="M-6,-74 Q-12,-40 -12,-9"/>
+  <use href="#shoeL" transform="translate(2,0)"/>
+  <path class="lo" d="M6,-74 Q30,-72 26,-50"/><path class="li" d="M6,-74 Q30,-72 26,-50"/><use href="#shoeR" transform="translate(16,-44)"/>
+  <g transform="rotate(-8 0 -74)">
+    <path class="ao" d="M-11,-130 Q-36,-140 -32,-170"/><path class="ai" d="M-11,-130 Q-36,-140 -32,-170"/><circle class="hd" cx="-32" cy="-174" r="5.2"/>
+    <use href="#torsoG"/><use href="#neck"/><g transform="rotate(-8 0 -150)"><use href="#head"/><use href="#fWink"/></g>
+    <path class="ao" d="M11,-130 Q36,-118 40,-100"/><path class="ai" d="M11,-130 Q36,-118 40,-100"/><circle class="hd" cx="41" cy="-96" r="5.2"/>
+  </g>
+  <path d="M30,-200 V-214 L40,-216 V-202" fill="none" stroke="#2A1810" stroke-width="1.6"/><ellipse cx="28" cy="-200" rx="3" ry="2.3" fill="#2A1810"/><ellipse cx="38" cy="-202" rx="3" ry="2.3" fill="#2A1810"/>
+  <path class="ink" d="M-40,-60 q-5,-5 0,-10 M44,-140 q5,-5 0,-10" stroke-width="1.8"/>
+</g>
+</svg>

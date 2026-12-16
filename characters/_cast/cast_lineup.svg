@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1120" width="2000" height="1120">
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter>
+  <path id="tor" d="M-12,-142 C-16,-118 -15,-96 -13,-82 C-12,-72 12,-72 13,-82 C15,-96 16,-118 12,-142Z"/>
+  <clipPath id="tc"><use href="#tor"/></clipPath>
+  <path id="shoeL" d="M0,-1 Q1,-10 -9,-11 Q-20,-11 -21,-4 Q-21,-1 -18,-1Z"/>
+  <path id="shoeR" d="M0,-1 Q-1,-10 9,-11 Q20,-11 21,-4 Q21,-1 18,-1Z"/>
+  <!-- EGG head -->
+  <path id="eggP" d="M0,-236 C15,-236 32,-206 32,-180 C32,-160 18,-149 0,-149 C-18,-149 -32,-160 -32,-180 C-32,-206 -15,-236 0,-236Z"/>
+  <clipPath id="eggC"><use href="#eggP"/></clipPath>
+  <!-- FALAFEL head -->
+  <circle id="falP" cx="0" cy="-186" r="34"/>
+  <clipPath id="falC"><use href="#falP"/></clipPath>
+  <!-- ICE head -->
+  <path id="iceP" d="M-29,-206 Q-29,-214 -21,-214 L21,-214 Q29,-214 29,-206 L29,-160 Q29,-152 21,-152 L-21,-152 Q-29,-152 -29,-160Z"/>
+  <clipPath id="iceC"><use href="#iceP"/></clipPath>
+  <!-- CAN head -->
+  <path id="canP" d="M-24,-228 L24,-228 L24,-158 Q24,-151 0,-150 Q-24,-151 -24,-158Z"/>
+  <clipPath id="canC"><use href="#canP"/></clipPath>
+</defs>
+<style>
+.ink{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.o{stroke:#2A1810;stroke-width:1.9;stroke-linejoin:round}
+.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}
+.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}
+.lbl{font-family:Segoe UI,Tahoma,sans-serif;font-size:44px;fill:#3A2418;text-anchor:middle;font-weight:bold}
+.sub{font-family:Segoe UI,Tahoma,sans-serif;font-size:26px;fill:#7A5A44;text-anchor:middle}
+</style>
+<rect width="2000" height="1120" fill="#FBEBD0"/>
+<g fill="#F6DDB6"><rect x="20" y="20" width="470" height="1080" rx="30"/><rect x="520" y="20" width="470" height="1080" rx="30"/><rect x="1020" y="20" width="470" height="1080" rx="30"/><rect x="1520" y="20" width="460" height="1080" rx="30"/></g>
+<path d="M40,930 H1960" stroke="#E3C79A" stroke-width="3" stroke-dasharray="10 10"/>
+<text class="lbl" x="255" y="1010">بيضة</text><text class="sub" x="255" y="1055">الصاحبة المتوترة</text>
+<text class="lbl" x="755" y="1010">فلافل</text><text class="sub" x="755" y="1055">الصاحب الرايق</text>
+<text class="lbl" x="1255" y="1010">تلج</text><text class="sub" x="1255" y="1055">الحسّاس اللي بيدوب</text>
+<text class="lbl" x="1750" y="1010">بخّاخ</text><text class="sub" x="1750" y="1055">الجار الشرير</text>
+
+<!-- ================= EGG ================= -->
+<g transform="translate(255,930) scale(3.1)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="28" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q4,-40 -10,-9"/><path d="M-6,-74 Q4,-40 -10,-9" fill="none" stroke="#6EC3E8" stroke-width="8" stroke-linecap="round"/>
+  <path class="lo" d="M6,-74 Q-4,-40 10,-9"/><path d="M6,-74 Q-4,-40 10,-9" fill="none" stroke="#6EC3E8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M8,-68 Q-1,-40 12,-12" fill="none" stroke="#4A9CC4" stroke-width="2.4" stroke-linecap="round"/>
+  <use href="#shoeL" fill="#E4572E" class="o"/>
+  <use href="#shoeR" fill="#E4572E" class="o"/>
+  <use href="#tor" fill="#6EC3E8"/>
+  <g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#4A9CC4"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#A8DDF3" stroke-width="2.4" stroke-linecap="round"/></g>
+  <use href="#tor" fill="none" class="o"/>
+  <path class="ao" d="M-11,-130 Q-24,-112 -3,-110"/><path d="M-11,-130 Q-24,-112 -3,-110" fill="none" stroke="#6EC3E8" stroke-width="7" stroke-linecap="round"/>
+  <path class="ao" d="M11,-130 Q24,-112 3,-110"/><path d="M11,-130 Q24,-112 3,-110" fill="none" stroke="#6EC3E8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="-3" cy="-110" r="5" fill="#6EC3E8" class="o"/><circle cx="3" cy="-111" r="5" fill="#6EC3E8" class="o"/>
+  <rect x="-6" y="-152" width="12" height="11" fill="#6EC3E8"/><path d="M-6,-152 V-141 M6,-152 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <!-- egg head --><g transform="translate(0,-150) scale(1.15) translate(0,150)">
+
+
+  <use href="#eggP" fill="#FFF8EC"/>
+  <g clip-path="url(#eggC)"><path d="M18,-215 C28,-200 30,-180 26,-160 C22,-152 14,-148 6,-148 L40,-148 L40,-215Z" fill="#EAD9BC"/><path d="M-24,-196 Q-26,-182 -21,-170" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><ellipse cx="0" cy="-150" rx="30" ry="6" fill="#DCC6A2" opacity="0.6"/></g>
+  <use href="#eggP" fill="none" class="o"/>
+  <path class="ink" d="M15,-224 l-4,4 l3,3 l-3,3" stroke-width="1.3"/>
+  <g class="o" stroke-width="1.5"><path d="M-14,-224 Q-28,-232 -27,-218 Q-25,-210 -13,-219Z M-7,-228 Q2,-240 7,-228 Q2,-220 -7,-224Z" fill="#FF7EA8"/><circle cx="-11" cy="-222" r="4" fill="#F35C8E"/></g><g fill="#E8D3B0"><circle cx="12" cy="-214" r="1.4"/><circle cx="18" cy="-205" r="1"/><circle cx="-22" cy="-200" r="1.2"/><circle cx="24" cy="-170" r="1.2"/><circle cx="-24" cy="-168" r="1"/><circle cx="6" cy="-224" r="1"/></g>
+  <!-- worried face -->
+  <path class="ink" d="M-17,-200 Q-12,-205 -5,-204 M5,-204 Q12,-205 17,-200"/>
+  <ellipse cx="-10" cy="-189" rx="6.8" ry="8" fill="#fff" class="o" stroke-width="1.5"/><ellipse cx="10" cy="-189" rx="6.8" ry="8" fill="#fff" class="o" stroke-width="1.5"/><path class="ink" d="M-16.5,-193 l-3,-2.5 M-15.5,-195.5 l-2,-3.2 M16.5,-193 l3,-2.5 M15.5,-195.5 l2,-3.2" stroke-width="1.4"/>
+  <circle cx="-10" cy="-188" r="2.2" fill="#2A1810"/><circle cx="10" cy="-188" r="2.2" fill="#2A1810"/><circle cx="-9.3" cy="-189" r="0.8" fill="#fff"/><circle cx="10.7" cy="-189" r="0.8" fill="#fff"/>
+  <path class="ink" d="M-7,-169 q2,-3 4,0 q2,3 4,0 q2,-3 4,0" stroke-width="1.7"/>
+  <ellipse cx="-19" cy="-174" rx="4" ry="2" fill="#F7A6A0" opacity="0.8"/><ellipse cx="19" cy="-174" rx="4" ry="2" fill="#F7A6A0" opacity="0.8"/>
+  <path d="M32,-200 Q37,-192 32,-188 Q27,-192 32,-200Z" fill="#9FD8F2" class="o" stroke-width="1.1"/>
+  <path class="ink" d="M-40,-150 l-5,-2 M-40,-140 l-6,0 M40,-150 l5,-2 M40,-140 l6,0" stroke-width="1.5" opacity="0.6"/></g>
+</g>
+
+<!-- ================= FALAFEL ================= -->
+<g transform="translate(755,930) scale(3.1)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="36" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-7,-74 Q-14,-38 -18,-9"/><path d="M-7,-74 Q-14,-38 -18,-9" fill="none" stroke="#F2B84B" stroke-width="8" stroke-linecap="round"/>
+  <path class="lo" d="M7,-74 Q14,-38 18,-9"/><path d="M7,-74 Q14,-38 18,-9" fill="none" stroke="#F2B84B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M10,-68 Q17,-38 21,-12" fill="none" stroke="#D99A2B" stroke-width="2.4" stroke-linecap="round"/>
+  <use href="#shoeL" transform="translate(-8,0)" fill="#3E7CB1" class="o"/><use href="#shoeR" transform="translate(8,0)" fill="#3E7CB1" class="o"/>
+  <path class="ao" d="M11,-130 Q34,-136 32,-160"/><path d="M11,-130 Q34,-136 32,-160" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M27,-166 q-1,-7 4,-8 l3,-1 q3,0 3,3 l-1,6 q-2,5 -6,4 q-3,-1 -3,-4Z" fill="#F2B84B" class="o" stroke-width="1.6"/>
+  <g transform="scale(1.4,1)"><use href="#tor" fill="#F2B84B"/><g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#D99A2B"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#FFD98A" stroke-width="2" stroke-linecap="round"/></g><use href="#tor" fill="none" class="o" stroke-width="1.5"/></g>
+  <path class="ink" d="M-14,-96 Q0,-90 14,-96" stroke-width="1.2" opacity="0.5"/>
+  <path class="ao" d="M-11,-130 Q-28,-100 -6,-96"/><path d="M-11,-130 Q-28,-100 -6,-96" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="-5" cy="-96" r="5.2" fill="#F2B84B" class="o" stroke-width="1.7"/>
+  <rect x="-6" y="-154" width="12" height="13" fill="#F2B84B"/><path d="M-6,-154 V-141 M6,-154 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <!-- falafel head --><g transform="translate(0,-150) scale(1.38) translate(0,150)">
+  <use href="#falP" fill="#9C5A2C"/>
+  <g clip-path="url(#falC)">
+    <circle cx="14" cy="-176" r="32" fill="#7A4220"/>
+    <circle cx="-6" cy="-196" r="26" fill="#A8652F"/>
+    <g fill="#5E3216"><circle cx="-18" cy="-204" r="2.2"/><circle cx="-6" cy="-212" r="1.8"/><circle cx="10" cy="-208" r="2.4"/><circle cx="22" cy="-196" r="2"/><circle cx="-26" cy="-180" r="2.3"/><circle cx="26" cy="-176" r="2"/><circle cx="-20" cy="-162" r="1.8"/><circle cx="18" cy="-160" r="2.2"/><circle cx="2" cy="-156" r="1.6"/><circle cx="-12" cy="-216" r="1.4"/><circle cx="28" cy="-188" r="1.5"/></g>
+    <g fill="#C27A3E"><circle cx="-14" cy="-208" r="1.6"/><circle cx="4" cy="-214" r="1.4"/><circle cx="-24" cy="-190" r="1.5"/><circle cx="16" cy="-202" r="1.3"/></g>
+    <g fill="#5FA346" stroke="#2A1810" stroke-width="0.6"><circle cx="-22" cy="-170" r="1.5"/><circle cx="24" cy="-168" r="1.3"/><circle cx="12" cy="-214" r="1.2"/></g>
+    <path d="M-26,-200 Q-24,-212 -14,-217" fill="none" stroke="#D99A5C" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <use href="#falP" fill="none" class="o"/>
+  <g fill="#FFF4D6" stroke="#2A1810" stroke-width="0.7"><ellipse cx="-8" cy="-217" rx="2.2" ry="1.2" transform="rotate(-20 -8 -217)"/><ellipse cx="6" cy="-219" rx="2.2" ry="1.2" transform="rotate(15 6 -219)"/><ellipse cx="18" cy="-213" rx="2.2" ry="1.2" transform="rotate(35 18 -213)"/><ellipse cx="-20" cy="-210" rx="2.2" ry="1.2" transform="rotate(-40 -20 -210)"/></g>
+  <!-- relaxed face -->
+  <path d="M-17,-190 Q-10,-192 -3,-190 Q-3,-184 -10,-183 Q-17,-184 -17,-190Z M3,-190 Q10,-192 17,-190 Q17,-184 10,-183 Q3,-184 3,-190Z" fill="#fff" class="o" stroke-width="1.5"/>
+  <circle cx="-9" cy="-186.5" r="2.6" fill="#2A1810"/><circle cx="11" cy="-186.5" r="2.6" fill="#2A1810"/>
+  <path class="ink" d="M-17,-190 Q-10,-192 -3,-190 M3,-190 Q10,-192 17,-190" stroke-width="2.2"/>
+  <path class="ink" d="M-17,-198 Q-11,-200 -5,-198 M5,-198 Q11,-200 17,-198"/>
+  <path d="M-12,-176 Q0,-174 12,-177 Q10,-163 0,-162 Q-10,-163 -12,-176Z" fill="#7E2430" class="o" stroke-width="1.6"/>
+  <path d="M-10,-176 Q0,-174.5 10,-177 L10,-174 Q0,-172 -10,-173.5Z" fill="#fff"/>
+  <path d="M-5,-165 Q0,-169 5,-165 Q0,-162.5 -5,-165Z" fill="#E8706A"/></g>
+</g>
+
+<!-- ================= ICE ================= -->
+<g transform="translate(1255,930) scale(3.1)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="28" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <ellipse cx="14" cy="-1" rx="10" ry="2.5" fill="#BFE8F7" class="o" stroke-width="1.2"/>
+  <path class="lo" d="M-6,-74 Q-8,-38 -10,-9"/><path d="M-6,-74 Q-8,-38 -10,-9" fill="none" stroke="#7B8FD6" stroke-width="8" stroke-linecap="round"/>
+  <path class="lo" d="M6,-74 Q6,-40 -1,-13"/><path d="M6,-74 Q6,-40 -1,-13" fill="none" stroke="#7B8FD6" stroke-width="8" stroke-linecap="round"/>
+  <use href="#shoeL" transform="translate(0,0)" fill="#F2F2F2" class="o"/>
+  <use href="#shoeR" transform="translate(-5,-2) rotate(-14 5 -6)" fill="#F2F2F2" class="o"/>
+  <path class="ao" d="M-11,-130 Q-22,-110 -21,-92"/><path d="M-11,-130 Q-22,-110 -21,-92" fill="none" stroke="#7B8FD6" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="-21" cy="-88" r="5" fill="#7B8FD6" class="o" stroke-width="1.7"/>
+  <use href="#tor" fill="#7B8FD6"/><g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#5E70B8"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#A9B7EC" stroke-width="2.4" stroke-linecap="round"/></g><use href="#tor" fill="none" class="o"/>
+  <rect x="-6" y="-153" width="12" height="12" fill="#7B8FD6"/><path d="M-6,-153 V-141 M6,-153 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <!-- ice head --><g transform="translate(0,-150) scale(1.2) translate(0,150)">
+  <path d="M-26,-214 L-18,-224 L26,-224 L29,-214Z" fill="#E6F7FD" class="o" stroke-width="1.6"/>
+  <use href="#iceP" fill="#BFE8F7"/>
+  <g clip-path="url(#iceC)">
+    <path d="M14,-216 L32,-216 L32,-150 L20,-150 Q16,-180 14,-216Z" fill="#94D2EC"/>
+    <path d="M-24,-208 L-16,-208 L-24,-196Z" fill="#fff" opacity="0.85"/>
+    <path d="M-25,-190 V-170" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M-10,-212 l6,6 M6,-160 l8,-6" stroke="#E6F7FD" stroke-width="1.4"/>
+  </g>
+  <use href="#iceP" fill="none" class="o"/>
+  <path d="M-18,-152 Q-18,-144 -15,-142 Q-12,-144 -12,-152Z M8,-152 Q8,-140 11,-138 Q14,-140 14,-152Z M22,-153 Q22,-147 24,-146 Q26,-147 26,-154Z" fill="#BFE8F7" class="o" stroke-width="1.2"/>
+  <circle cx="11" cy="-133" r="1.6" fill="#BFE8F7" class="o" stroke-width="0.9"/>
+  <!-- shy face -->
+  <ellipse cx="-10" cy="-185" rx="5.8" ry="6.6" fill="#fff" class="o" stroke-width="1.5"/><ellipse cx="10" cy="-185" rx="5.8" ry="6.6" fill="#fff" class="o" stroke-width="1.5"/>
+  <circle cx="-12" cy="-182" r="2.7" fill="#2A1810"/><circle cx="8" cy="-182" r="2.7" fill="#2A1810"/><circle cx="-11" cy="-183.3" r="0.9" fill="#fff"/><circle cx="9" cy="-183.3" r="0.9" fill="#fff"/>
+  <path class="ink" d="M-16,-195 Q-10,-198 -5,-194 M5,-194 Q10,-198 16,-195"/>
+  <path class="ink" d="M-5,-170 q2,-2 4,0 q2,2 4,0" stroke-width="1.6"/>
+  <ellipse cx="-17" cy="-174" rx="5.5" ry="2.8" fill="#F0386B" opacity="0.45"/><ellipse cx="17" cy="-174" rx="5.5" ry="2.8" fill="#F0386B" opacity="0.45"/>
+
+  </g><path class="ao" d="M11,-130 Q28,-116 6,-116"/><path d="M11,-130 Q28,-116 6,-116" fill="none" stroke="#7B8FD6" stroke-width="7" stroke-linecap="round"/><circle cx="5" cy="-116" r="5" fill="#7B8FD6" stroke="#2A1810" stroke-width="1.7"/>
+</g>
+
+<!-- ================= SPRAY CAN ================= -->
+<g transform="translate(1750,930) scale(3.1)" filter="url(#wob)">
+  <ellipse cx="0" cy="0" rx="32" ry="5" fill="#7A4A2A" opacity="0.3"/>
+  <path class="lo" d="M-6,-74 Q-20,-44 -14,-9"/><path d="M-6,-74 Q-20,-44 -14,-9" fill="none" stroke="#4A4A58" stroke-width="8" stroke-linecap="round"/>
+  <path class="lo" d="M6,-74 Q20,-46 18,-9"/><path d="M6,-74 Q20,-46 18,-9" fill="none" stroke="#4A4A58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M30,-1 Q32,-14 14,-13 Q4,-12 3,-4 Q3,-1 7,-1Z" fill="#1E1E24" class="o"/><path d="M-32,-1 Q-34,-14 -16,-13 Q-6,-12 -5,-4 Q-5,-1 -9,-1Z" fill="#1E1E24" class="o"/>
+  <g transform="rotate(8 0 -74)">
+  <g transform="scale(0.9,1)"><use href="#tor" fill="#4A4A58"/><g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#35353F"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#6E6E7E" stroke-width="2.4" stroke-linecap="round"/></g><use href="#tor" fill="none" class="o"/></g>
+  <rect x="-6" y="-152" width="12" height="11" fill="#4A4A58"/><path d="M-6,-152 V-141 M6,-152 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <!-- can head --><g transform="translate(0,-150) scale(1.15) translate(0,150)">
+  <path d="M-10,-246 L10,-246 L12,-236 L-12,-236Z" fill="#E8E8EE" class="o" stroke-width="1.5"/>
+  <rect x="-4" y="-253" width="9" height="7" rx="1.5" fill="#2A2A30" class="o" stroke-width="1.3"/>
+  <path d="M5,-250 h5" stroke="#2A1810" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M-24,-228 Q-24,-236 0,-237 Q24,-236 24,-228Z" fill="#D4D6DE" class="o" stroke-width="1.6"/>
+  <use href="#canP" fill="#C8323C"/>
+  <g clip-path="url(#canC)">
+    <rect x="-30" y="-214" width="60" height="44" fill="#F4E9D0"/>
+    <path d="M10,-230 L30,-230 L30,-148 L12,-148Z" fill="#000" opacity="0.22"/>
+    <path d="M-19,-226 V-158" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <path d="M-30,-214 H30 M-30,-170 H30" stroke="#2A1810" stroke-width="1.4"/>
+  </g>
+  <use href="#canP" fill="none" class="o"/>
+  <!-- evil face on label -->
+  <path class="ink" d="M-18,-206 L-5,-199 M18,-206 L5,-199" stroke-width="2.8"/>
+  <path d="M-16,-196 Q-10,-198 -4,-195 Q-10,-191 -16,-193Z M16,-196 Q10,-198 4,-195 Q10,-191 16,-193Z" fill="#FFF7C2" class="o" stroke-width="1.4"/>
+  <circle cx="-9" cy="-194.5" r="1.7" fill="#2A1810"/><circle cx="9" cy="-194.5" r="1.7" fill="#2A1810"/>
+  <path d="M-14,-184 Q0,-178 14,-184 Q11,-174 0,-173 Q-11,-174 -14,-184Z" fill="#fff" class="o" stroke-width="1.5"/>
+  <path class="ink" d="M-13,-181 Q0,-177 13,-181 M-7,-183 V-174 M-2,-182 V-173 M3,-182 V-173 M8,-183 V-174" stroke-width="0.9"/>
+  <path class="ink" d="M-14,-162 l3,-3 3,3 3,-3 3,3 3,-3 3,3 3,-3 3,3" stroke="#F4E9D0" stroke-width="1.4"/>
+  </g><path class="ao" d="M-11,-130 Q-24,-106 -2,-104"/><path d="M-11,-130 Q-24,-106 -2,-104" fill="none" stroke="#4A4A58" stroke-width="7" stroke-linecap="round"/>
+  <path class="ao" d="M11,-130 Q24,-104 2,-100"/><path d="M11,-130 Q24,-104 2,-100" fill="none" stroke="#4A4A58" stroke-width="7" stroke-linecap="round"/>
+  <path d="M-8,-108 q4,-5 10,-2 q4,3 0,8 q-6,3 -10,-1Z" fill="#4A4A58" class="o" stroke-width="1.6"/>
+  <path d="M-2,-104 q5,-4 9,0 q2,5 -3,7 q-6,1 -6,-7Z" fill="#4A4A58" class="o" stroke-width="1.6"/>
+  </g>
+  <g transform="translate(6,-6)"><path d="M26,-268 q8,-2 12,4 q6,-2 9,4" fill="none" stroke="#9FD07A" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <g fill="#9FD07A" opacity="0.7"><circle cx="34" cy="-258" r="2"/><circle cx="42" cy="-250" r="1.5"/><circle cx="30" cy="-248" r="1.3"/></g></g>
+</g>
+</svg>

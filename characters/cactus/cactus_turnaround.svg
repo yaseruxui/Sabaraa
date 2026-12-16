@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 900" width="1500" height="900">
+<defs>
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter>
+  <path id="cac" d="M-21,-196 C-25,-222 -16,-246 0,-247 C16,-246 25,-222 21,-196Z"/>
+  <path id="pot" d="M-27,-192 L27,-192 L21,-149 Q0,-145 -21,-149Z"/>
+  <clipPath id="cc"><use href="#cac"/></clipPath>
+  <clipPath id="pc"><use href="#pot"/></clipPath>
+  <g id="cactus">
+    <use href="#cac" fill="#6FB25C"/>
+    <g clip-path="url(#cc)">
+      <path d="M9,-250 C20,-232 21,-212 18,-192 L30,-192 L30,-250Z" fill="#4E8F45"/>
+      <path d="M-8,-244 Q-12,-220 -11,-196 M0,-247 V-196 M8,-244 Q12,-220 11,-196" fill="none" stroke="#4E8F45" stroke-width="2.2"/>
+      <path d="M-15,-234 Q-18,-220 -17,-204" fill="none" stroke="#A9DE8E" stroke-width="3.2" stroke-linecap="round"/>
+    </g>
+    <use href="#cac" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <g fill="#FFF4D6"><circle cx="-11" cy="-236" r="1.1"/><circle cx="-12" cy="-214" r="1.1"/><circle cx="0" cy="-228" r="1.1"/><circle cx="0" cy="-206" r="1.1"/><circle cx="11" cy="-236" r="1.1"/><circle cx="12" cy="-214" r="1.1"/></g>
+  </g>
+  <g id="spines" fill="none" stroke="#2A1810" stroke-width="0.85" stroke-linecap="round"><path d="M-11,-236 l-3,-3 M-11,-236 l2,-4 M-12,-214 l-4,-1 M-12,-214 l-2,3 M0,-228 l-2,-4 M0,-228 l2,-4 M0,-206 l-3,-2 M0,-206 l3,-2 M11,-236 l3,-3 M11,-236 l-2,-4 M12,-214 l4,-1 M12,-214 l2,3 M-20,-222 l-4,-1 M20,-222 l4,-1"/></g>
+  <g id="spinesUp" fill="none" stroke="#2A1810" stroke-width="1.1" stroke-linecap="round"><path d="M-22,-226 l-9,-4 M-22,-208 l-10,0 M-17,-238 l-6,-8 M-6,-246 l-2,-9 M6,-246 l2,-9 M17,-238 l6,-8 M22,-226 l9,-4 M22,-208 l10,0 M-11,-236 l-4,-6 M11,-236 l4,-6 M0,-228 l0,-7"/></g>
+  <g id="flower" stroke="#2A1810" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M6,-250 q-7,-8 0,-12 q6,-2 7,7Z" fill="#FF7EA8"/>
+    <path d="M12,-254 q3,-10 10,-6 q4,6 -6,9Z" fill="#FF7EA8"/>
+    <path d="M16,-248 q10,0 8,8 q-3,5 -10,-1Z" fill="#F35C8E"/>
+    <path d="M11,-244 q0,9 -8,7 q-5,-3 1,-9Z" fill="#F35C8E"/>
+    <path d="M6,-246 q-9,0 -8,-7 q3,-5 9,0Z" fill="#FF7EA8"/>
+    <circle cx="11" cy="-248" r="3.4" fill="#FFD23F"/>
+  </g>
+  <g id="potG">
+    <use href="#pot" fill="#D9703F"/>
+    <g clip-path="url(#pc)">
+      <path d="M14,-195 L30,-195 L30,-140 L10,-140Z" fill="#B5552C"/>
+      <path d="M-24,-188 Q-25,-170 -20,-154" fill="none" stroke="#F2A06E" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <use href="#pot" fill="none" stroke="#2A1810" stroke-width="1.9" stroke-linejoin="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="#E58252"/>
+    <path d="M16,-202 H31 V-191 H16Z" fill="#C2643A"/>
+    <path d="M-27,-198 H0" stroke="#F7B48A" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="-32" y="-203" width="64" height="13" rx="3.5" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+    <rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/>
+    <path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  </g>
+</defs>
+<defs>
+  <path id="tor" d="M-12,-142 C-16,-118 -15,-96 -13,-82 C-12,-72 12,-72 13,-82 C15,-96 16,-118 12,-142Z"/>
+  <clipPath id="tc"><use href="#tor"/></clipPath>
+  <g id="torsoG">
+    <use href="#tor" fill="#F07E74"/>
+    <g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#D45F5C"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#FFA79C" stroke-width="2.4" stroke-linecap="round"/></g>
+    <use href="#tor" fill="none" stroke="#2A1810" stroke-width="1.9"/>
+  </g>
+  <g id="legL"><path d="M-6,-74 Q-8,-38 -10,-9" fill="none" stroke="#2A1810" stroke-width="12.5" stroke-linecap="round"/><path d="M-6,-74 Q-8,-38 -10,-9" fill="none" stroke="#F07E74" stroke-width="8" stroke-linecap="round"/></g>
+  <g id="legR"><path d="M6,-74 Q8,-38 10,-9" fill="none" stroke="#2A1810" stroke-width="12.5" stroke-linecap="round"/><path d="M6,-74 Q8,-38 10,-9" fill="none" stroke="#F07E74" stroke-width="8" stroke-linecap="round"/><path d="M9,-68 Q11,-38 13,-12" fill="none" stroke="#D45F5C" stroke-width="2.4" stroke-linecap="round"/></g>
+  <path id="shoeL" d="M0,-1 Q1,-10 -9,-11 Q-20,-11 -21,-4 Q-21,-1 -18,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <path id="shoeR" d="M0,-1 Q-1,-10 9,-11 Q20,-11 21,-4 Q21,-1 18,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <path id="shoeSide" d="M-9,-1 Q-10,-12 2,-12 Q14,-12 18,-4 Q18,-1 14,-1Z" fill="#F07E74" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  <g id="armL"><path d="M-11,-130 Q-24,-112 -23,-92" fill="none" stroke="#2A1810" stroke-width="11.5" stroke-linecap="round"/><path d="M-11,-130 Q-24,-112 -23,-92" fill="none" stroke="#F07E74" stroke-width="7" stroke-linecap="round"/><circle cx="-23" cy="-88" r="5.2" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/></g>
+  <g id="armR"><path d="M11,-130 Q24,-112 23,-92" fill="none" stroke="#2A1810" stroke-width="11.5" stroke-linecap="round"/><path d="M11,-130 Q24,-112 23,-92" fill="none" stroke="#F07E74" stroke-width="7" stroke-linecap="round"/><path d="M16,-124 Q22,-110 21,-96" fill="none" stroke="#D45F5C" stroke-width="2" stroke-linecap="round"/><circle cx="23" cy="-88" r="5.2" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/></g>
+</defs>
+<rect width="1500" height="900" fill="#FBEBD0"/>
+<path d="M60,800 H1440" stroke="#D9BE8C" stroke-width="4" stroke-dasharray="14 10"/>
+<g stroke="#E3C79A" stroke-width="2" stroke-dasharray="6 8"><path d="M60,120 H1440 M60,330 H1440 M60,610 H1440"/></g>
+<g font-family="Segoe UI, Tahoma, sans-serif" font-size="30" fill="#5A3A28" text-anchor="middle">
+<text x="160" y="860">أمام</text><text x="450" y="860">ثلاث أرباع</text><text x="750" y="860">جنب</text><text x="1050" y="860">ثلاث أرباع ورا</text><text x="1340" y="860">ورا</text>
+</g>
+
+<!-- FRONT -->
+<g transform="translate(160,800) scale(2.6)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="0" cy="0" rx="30" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <use href="#legL"/><use href="#legR"/><use href="#shoeL"/><use href="#shoeR"/>
+  <use href="#armL"/><use href="#armR"/><use href="#torsoG"/>
+  <rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/><path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/>
+  <ellipse cx="-10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><ellipse cx="10" cy="-174" rx="6.2" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
+  <circle cx="-9" cy="-173" r="3" fill="#2A1810"/><circle cx="11" cy="-173" r="3" fill="#2A1810"/><circle cx="-8" cy="-174.3" r="1" fill="#fff"/><circle cx="12" cy="-174.3" r="1" fill="#fff"/>
+  <path d="M-17,-185 Q-11,-188 -5,-185 M5,-185 Q11,-188 17,-185 M-6,-159 Q0,-155 6,-159" fill="none" stroke="#2A1810" stroke-width="1.8"/>
+  <ellipse cx="-17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/><ellipse cx="17" cy="-163" rx="4" ry="2" fill="#F07E74" opacity="0.7"/>
+</g>
+
+<!-- THREE-QUARTER -->
+<g transform="translate(450,800) scale(2.6)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="2" cy="0" rx="30" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <g transform="translate(-4,0)"><use href="#armL"/></g>
+  <g transform="translate(-3,0)"><use href="#legL"/></g><use href="#legR"/>
+  <use href="#shoeSide" transform="translate(-14,0)"/><use href="#shoeSide" transform="translate(9,0)"/>
+  <g transform="translate(1,0) scale(0.88,1)"><use href="#torsoG"/></g>
+  <g transform="translate(-2,0)"><use href="#armR"/></g>
+  <rect x="-5" y="-150" width="11" height="9" fill="#F07E74"/><path d="M-5,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/>
+  <ellipse cx="-2" cy="-174" rx="4.6" ry="6.6" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><ellipse cx="15" cy="-174" rx="6" ry="7" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
+  <circle cx="0" cy="-173" r="2.7" fill="#2A1810"/><circle cx="17" cy="-173" r="3" fill="#2A1810"/><circle cx="0.8" cy="-174.3" r="0.9" fill="#fff"/><circle cx="18" cy="-174.3" r="1" fill="#fff"/>
+  <path d="M-7,-185 Q-2,-187 2,-185 M10,-185 Q16,-188 21,-185 M3,-159 Q9,-155 14,-159" fill="none" stroke="#2A1810" stroke-width="1.8"/>
+  <ellipse cx="21" cy="-163" rx="3" ry="2" fill="#F07E74" opacity="0.7"/>
+</g>
+
+<!-- SIDE -->
+<g transform="translate(750,800) scale(2.6)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="3" cy="0" rx="28" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <g transform="translate(5,0)"><use href="#legL"/></g>
+  <use href="#shoeSide" transform="translate(-6,0)"/>
+  <g transform="scale(0.68,1)"><use href="#torsoG"/></g>
+  <g transform="translate(-6,0)"><use href="#legR"/></g>
+  <use href="#shoeSide" transform="translate(0,0)"/>
+  <path d="M0,-130 Q6,-110 5,-92" fill="none" stroke="#2A1810" stroke-width="11.5"/><path d="M0,-130 Q6,-110 5,-92" fill="none" stroke="#F07E74" stroke-width="7"/>
+  <circle cx="5" cy="-88" r="5.2" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
+  <rect x="-5" y="-150" width="10" height="9" fill="#F07E74"/><path d="M-5,-150 V-141 M5,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/>
+  <path d="M25,-181 Q17,-181 17,-174 Q17,-167 24,-167" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
+  <circle cx="21.5" cy="-173" r="2.6" fill="#2A1810"/>
+  <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8"/>
+  <ellipse cx="13" cy="-163" rx="3.5" ry="2" fill="#F07E74" opacity="0.7"/>
+</g>
+
+<!-- THREE-QUARTER BACK -->
+<g transform="translate(1050,800) scale(2.6)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="0" cy="0" rx="30" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <g transform="translate(2,0)"><use href="#armR"/></g>
+  <use href="#legL"/><g transform="translate(-2,0)"><use href="#legR"/></g>
+  <use href="#shoeSide" transform="translate(-14,0) scale(-1,1) translate(-4,0)"/><use href="#shoeSide" transform="translate(4,0) scale(-1,1)"/>
+  <g transform="scale(-0.88,1)"><use href="#torsoG"/></g>
+  <g transform="translate(3,0)"><use href="#armL"/></g>
+  <rect x="-6" y="-150" width="11" height="9" fill="#F07E74"/><path d="M-6,-150 V-141 M5,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <g transform="scale(-1,1)"><use href="#cactus"/><use href="#spines"/><use href="#potG"/></g>
+  <g transform="translate(-14,6)"><use href="#flower"/></g>
+  <path d="M-25,-174 Q-26,-168 -24,-164" fill="none" stroke="#2A1810" stroke-width="1.5"/>
+  <ellipse cx="-24" cy="-163" rx="2" ry="1.8" fill="#F07E74" opacity="0.6"/>
+</g>
+
+<!-- BACK -->
+<g transform="translate(1340,800) scale(2.6)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="0" cy="0" rx="30" ry="4.5" fill="#7A4A2A" opacity="0.3"/>
+  <use href="#legL"/><use href="#legR"/><use href="#shoeL"/><use href="#shoeR"/>
+  <g transform="scale(-1,1)"><use href="#armL"/><use href="#armR"/><use href="#torsoG"/></g>
+  <path d="M0,-138 V-80" stroke="#D45F5C" stroke-width="1.4" opacity="0.6"/>
+  <rect x="-6" y="-150" width="12" height="9" fill="#F07E74"/><path d="M-6,-150 V-141 M6,-150 V-141" stroke="#2A1810" stroke-width="1.8"/>
+  <g transform="scale(-1,1)"><use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/></g>
+  <ellipse cx="0" cy="-168" rx="4" ry="2.5" fill="#B5552C" opacity="0.6"/>
+</g>
+</svg>

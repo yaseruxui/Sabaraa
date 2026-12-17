@@ -84,7 +84,7 @@
   
   <use href="#spinesUp"/><use href="#flower"/><use href="#potG"/>
   <path d="M-26,-186 L26,-186 L21,-149 Q0,-145 -21,-149Z" fill="#E04A3F" opacity="0.4"/>
-  <path d="M-6,-258 q-5,-6 0,-12 q5,-6 0,-12 M-16,-252 q-4,-5 0,-10 M18,-258 q5,-6 0,-12" fill="none" stroke="#B5A48E" stroke-width="2"/>
+  <path d="M-38,-236 q-4,-5 0,-9 q4,-5 0,-9 M38,-236 q4,-5 0,-9 q-4,-5 0,-9" fill="none" stroke="#B5A48E" stroke-width="2"/>
   <path d="M-18,-185 L-4,-179 M18,-185 L4,-179" stroke="#2A1810" stroke-width="3.2"/>
   <path d="M-16,-176 Q-10,-178 -4,-175 Q-10,-169 -16,-172Z M16,-176 Q10,-178 4,-175 Q10,-169 16,-172Z" fill="#fff" stroke="#2A1810" stroke-width="1.5"/>
   <circle cx="-9" cy="-174" r="2.2" fill="#2A1810"/><circle cx="9" cy="-174" r="2.2" fill="#2A1810"/>

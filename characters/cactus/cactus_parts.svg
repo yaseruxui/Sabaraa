@@ -104,7 +104,7 @@
 <g transform="translate(990,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spines"/></g>
 <g transform="translate(1190,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spinesUp"/></g>
 <g transform="translate(1390,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><g fill="none" stroke="#2A1810" stroke-width="0.85" stroke-linecap="round"><path d="M-11,-236 l-3,1 M-12,-214 l-4,1 M0,-228 l-3,1 M0,-206 l-3,1 M11,-236 l3,1 M12,-214 l4,1"/></g></g>
-<text class="lbl" x="130" y="1510">عادية</text><text class="lbl" x="330" y="1510">متفتّحة (فرح)</text><text class="lbl" x="530" y="1510">ذبلانة (حزن)</text><text class="lbl" x="730" y="1510">بتتساقط (مرض)</text><text class="lbl" x="990" y="1510">شوك عادي</text><text class="lbl" x="1190" y="1510">شوك واقف (خوف/غضب)</text><text class="lbl" x="1390" y="1510">شوك نايم (راحة)</text>
+<text class="lbl" x="130" y="1510">عادية</text><text class="lbl" x="330" y="1510">متفتّحة (فرح)</text><text class="lbl" x="530" y="1510">ذبلانة (حزن)</text><text class="lbl" x="730" y="1510">بتتساقط (مرض)</text><text class="lbl" x="990" y="1510" style="font-size:19px">شوك عادي</text><text class="lbl" x="1190" y="1510" style="font-size:19px">شوك واقف (خوف/غضب)</text><text class="lbl" x="1390" y="1510" style="font-size:19px">شوك نايم (راحة)</text>
 
 <!-- PALETTE -->
 <text class="ttl" x="1460" y="1597">الألوان</text>

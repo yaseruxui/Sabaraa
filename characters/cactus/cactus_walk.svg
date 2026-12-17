@@ -188,5 +188,5 @@
   <path class="ao" d="M0,-130 Q-5,-110 -10,-94"/><path class="ai" d="M0,-130 Q-5,-110 -10,-94"/><circle cx="-10" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
 <text class="lbl" x="1395" y="600">8 طلوع</text>
-<text class="lbl" x="750" y="40" style="font-size:24px">دورة المشي: 8 فريمات · 12fps = خطوتين بالثانية · الرجل الغامقة = البعيدة</text>
+<text class="lbl" x="750" y="40" style="font-size:24px">دورة المشي: 8 فريمات · 12 فريم بالثانية = خطوتين بالثانية · الرجل الغامقة = البعيدة</text>
 </svg>

@@ -177,15 +177,15 @@
 </g>
 
 <!-- dizzy -->
-<g transform="translate(746,910) scale(2.4) translate(0,200)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(746,914) scale(2.4) translate(0,200)" filter="url(#wob)" stroke-linecap="round" stroke-linejoin="round">
   <g transform="rotate(8 0 -150)">
   <use href="#cactus"/><use href="#spines"/><use href="#flower"/><use href="#potG"/>
   <path d="M-10,-174 m0,0 a1.5,1.5 0 1 1 1.5,1.5 a3,3 0 1 1 -3,-3 a4.5,4.5 0 1 1 4.5,4.5 a6,6 0 0 1 -6,-6" fill="none" stroke="#2A1810" stroke-width="1.5"/>
   <path d="M10,-174 m0,0 a1.5,1.5 0 1 1 1.5,1.5 a3,3 0 1 1 -3,-3 a4.5,4.5 0 1 1 4.5,4.5 a6,6 0 0 1 -6,-6" fill="none" stroke="#2A1810" stroke-width="1.5"/>
   <path d="M-8,-158 q2,-3 4,0 q2,3 4,0 q2,-3 4,0 q2,3 4,0" fill="none" stroke="#2A1810" stroke-width="1.7"/>
   </g>
-  <ellipse cx="0" cy="-262" rx="30" ry="7" fill="none" stroke="#2A1810" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.6"/>
-  <path d="M-28,-264 l2,4 l4,1 l-3,3 l1,4 l-4,-2 l-4,2 l1,-4 l-3,-3 l4,-1Z M24,-258 l1.5,3 l3,1 l-2,2 l0.5,3 l-3,-1.5 l-3,1.5 l0.5,-3 l-2,-2 l3,-1Z" fill="#FFD23F" stroke="#2A1810" stroke-width="0.9"/>
+  <ellipse cx="0" cy="-257" rx="30" ry="7" fill="none" stroke="#2A1810" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.6"/>
+  <path d="M-28,-259 l2,4 l4,1 l-3,3 l1,4 l-4,-2 l-4,2 l1,-4 l-3,-3 l4,-1Z M24,-253 l1.5,3 l3,1 l-2,2 l0.5,3 l-3,-1.5 l-3,1.5 l0.5,-3 l-2,-2 l3,-1Z" fill="#FFD23F" stroke="#2A1810" stroke-width="0.9"/>
 </g>
 
 <!-- cool -->

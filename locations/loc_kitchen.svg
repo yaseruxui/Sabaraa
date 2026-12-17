@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <filter id="wob" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.06  0 0 0 0.07 0"/></filter>
+  <radialGradient id="vig" cx="50%" cy="48%" r="75%"><stop offset="60%" stop-color="#2A1810" stop-opacity="0"/><stop offset="100%" stop-color="#2A1810" stop-opacity="0.28"/></radialGradient>
+  <style>
+    .o{stroke:#2A1810;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .l{fill:none;stroke:#2A1810;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .t{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;opacity:.35}
+    .s{fill:#2A1810;opacity:.16}
+  </style>
+  <pattern id="tile" width="64" height="64" patternUnits="userSpaceOnUse"><rect width="64" height="64" fill="#DCE9DF"/><path d="M0,0 H64 M0,0 V64" stroke="#B9CFC2" stroke-width="3"/><path d="M10,12 q10,-4 18,2" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/></pattern>
+  <pattern id="chk" width="140" height="140" patternUnits="userSpaceOnUse"><rect width="140" height="140" fill="#E9DCC0"/><rect width="70" height="70" fill="#CDB993"/><rect x="70" y="70" width="70" height="70" fill="#CDB993"/></pattern>
+  <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE2EA"/><stop offset="1" stop-color="#F6EBCF"/></linearGradient>
+</defs>
+<g filter="url(#wob)">
+  <rect width="1920" height="860" fill="#ECE0C2"/>
+  <rect x="0" y="330" width="1920" height="250" fill="url(#tile)"/><path class="l" d="M0,330 H1920"/>
+  <!-- window -->
+  <rect x="790" y="70" width="380" height="250" fill="url(#sky2)" class="o"/>
+  <path d="M790,260 q60,-50 120,-10 q50,-40 110,0 q60,-30 150,10 V320 H790Z" fill="#A9C79A"/><path d="M790,290 q100,-30 380,0 V320 H790Z" fill="#8DB27A"/>
+  <path d="M830,130 q18,-16 40,-4 q16,-14 36,0 q14,2 12,12 h-88Z" fill="#fff"/>
+  <rect x="790" y="70" width="380" height="250" fill="none" stroke="#FFF7E6" stroke-width="14"/><path d="M980,70 V320" stroke="#FFF7E6" stroke-width="12"/><rect x="790" y="70" width="380" height="250" class="l"/>
+  <path d="M780,70 h400 v40 q-50,30 -100,0 q-50,30 -100,0 q-50,30 -100,0 q-50,30 -100,0Z" fill="#E4572E" class="o"/>
+  <path d="M780,70 h400 v40 q-50,30 -100,0 q-50,30 -100,0 q-50,30 -100,0 q-50,30 -100,0Z" fill="#fff" opacity=".25" transform="translate(0,6)"/>
+  <!-- upper cabinets -->
+  <g fill="#6F9A86" class="o"><rect x="80" y="60" width="300" height="230" rx="8"/><rect x="380" y="60" width="300" height="230" rx="8"/></g>
+  <g fill="none" class="t" opacity=".5"><rect x="104" y="84" width="252" height="182" rx="6"/><rect x="404" y="84" width="252" height="182" rx="6"/></g>
+  <g fill="#C9963F" class="o" stroke-width="2"><circle cx="350" cy="250" r="9"/><circle cx="410" cy="250" r="9"/></g>
+  <!-- utensil rail -->
+  <path class="l" d="M120,320 H640" stroke-width="5"/>
+  <g class="o" stroke-width="2.5"><path d="M180,320 v70" fill="none"/><ellipse cx="180" cy="400" rx="20" ry="14" fill="#BFC6C8"/><path d="M260,320 v80" fill="none"/><rect x="246" y="398" width="28" height="36" rx="4" fill="#A8643A"/><path d="M360,320 v60" fill="none"/><circle cx="360" cy="400" r="22" fill="#7E8C5A"/><path d="M460,320 v74" fill="none"/><path d="M448,394 h24 l-4,40 h-16Z" fill="#BFC6C8"/></g>
+  <!-- range hood -->
+  <path d="M1220,60 H1500 V200 L1560,300 H1160 L1220,200Z" fill="#BFC6C8" class="o"/><path class="t" d="M1180,280 H1540"/>
+  <!-- counter -->
+  <rect x="0" y="580" width="1560" height="40" fill="#D9C3A0" class="o"/>
+  <rect x="0" y="620" width="1180" height="240" fill="#6F9A86" class="o"/>
+  <g fill="none" class="t" opacity=".55"><rect x="30" y="640" width="250" height="200" rx="6"/><rect x="310" y="640" width="250" height="200" rx="6"/><rect x="590" y="640" width="250" height="200" rx="6"/><rect x="870" y="640" width="280" height="200" rx="6"/></g>
+  <g fill="#C9963F" class="o" stroke-width="2"><rect x="250" y="670" width="12" height="40" rx="5"/><rect x="330" y="670" width="12" height="40" rx="5"/><rect x="810" y="670" width="12" height="40" rx="5"/><rect x="890" y="670" width="12" height="40" rx="5"/></g>
+  <!-- cutting board + veg -->
+  <rect x="200" y="555" width="230" height="28" rx="12" fill="#C58A55" class="o"/><circle cx="270" cy="545" r="22" fill="#E4572E" class="o"/><path class="l" d="M262,524 l8,6 8,-6" stroke="#5FA346"/><ellipse cx="360" cy="550" rx="24" ry="20" fill="#E8D3B0" class="o"/><path class="t" d="M350,534 q10,16 0,32 M368,534 q-6,16 4,32"/>
+  <!-- jars -->
+  <g class="o"><rect x="600" y="490" width="60" height="90" rx="10" fill="#F4E9D0"/><rect x="600" y="476" width="60" height="18" rx="4" fill="#A8643A"/><rect x="680" y="510" width="50" height="70" rx="10" fill="#F4E9D0"/><rect x="680" y="498" width="50" height="16" rx="4" fill="#5B8584"/></g>
+  <path d="M612,560 h36 M690,560 h30" stroke="#E7C07F" stroke-width="18"/>
+  <!-- stove -->
+  <rect x="1180" y="580" width="380" height="280" fill="#F4F1E8" class="o"/>
+  <rect x="1215" y="660" width="310" height="160" rx="10" fill="#4A4A58" class="o"/><rect x="1240" y="684" width="260" height="70" rx="6" fill="#6E6E7E"/><path class="l" d="M1240,640 H1500" stroke-width="7"/>
+  <g fill="#BFC6C8" class="o" stroke-width="2"><circle cx="1240" cy="606" r="9"/><circle cx="1290" cy="606" r="9"/><circle cx="1450" cy="606" r="9"/><circle cx="1500" cy="606" r="9"/></g>
+  <!-- pot -->
+  <path d="M1300,580 v-80 q0,-14 14,-14 h112 q14,0 14,14 v80Z" fill="#4F7CA8" class="o"/><rect x="1290" y="478" width="160" height="18" rx="8" fill="#6B93BB" class="o"/><path class="l" d="M1290,520 h-24 M1450,520 h24" stroke-width="6"/>
+  <path d="M1340,470 q-16,-30 0,-60 q16,-30 0,-60 M1400,470 q-16,-30 0,-60 q16,-30 0,-60" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>
+  <!-- fridge -->
+  <ellipse cx="1730" cy="862" rx="170" ry="16" class="s"/>
+  <rect x="1580" y="110" width="300" height="750" rx="30" fill="#F4F1E8" class="o"/><path class="l" d="M1580,360 H1880"/>
+  <path class="l" d="M1610,200 V300 M1610,400 V560" stroke-width="9"/>
+  <path d="M1850,130 V840" stroke="#DCD5C2" stroke-width="16"/>
+  <g class="o" stroke-width="2"><circle cx="1720" cy="220" r="16" fill="#FF7EA8"/><rect x="1770" y="250" width="40" height="30" rx="4" fill="#F2B84B"/><path d="M1680,440 h120 v150 h-120Z" fill="#fff"/></g>
+  <path class="t" d="M1696,470 h60 M1696,500 h80 M1696,530 h50" opacity=".6"/>
+  <path d="M1716,560 q8,10 20,0" class="l" stroke-width="2"/>
+  <!-- floor -->
+  <rect x="0" y="860" width="1920" height="220" fill="url(#chk)"/><path class="l" d="M0,860 H1920"/>
+  <rect x="0" y="860" width="1920" height="26" class="s"/>
+  <ellipse cx="900" cy="1000" rx="420" ry="40" fill="#fff" opacity=".12"/>
+</g>
+<rect width="1920" height="1080" filter="url(#grain)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/>
+</svg>

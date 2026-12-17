@@ -116,7 +116,7 @@
   <use href="#tor" fill="#7B8FD6"/><g clip-path="url(#tc)"><path d="M6,-145 C12,-120 11,-96 8,-76 L30,-70 L30,-145Z" fill="#5E70B8"/><path d="M-10,-132 Q-13,-114 -10,-98" fill="none" stroke="#A9B7EC" stroke-width="2.4" stroke-linecap="round"/></g><use href="#tor" fill="none" class="o"/>
   <rect x="-6" y="-153" width="12" height="12" fill="#7B8FD6"/><path d="M-6,-153 V-141 M6,-153 V-141" stroke="#2A1810" stroke-width="1.8"/>
   <!-- ice head --><g transform="translate(0,-150) scale(1.2) translate(0,150)">
-  <path d="M-26,-214 L-18,-224 L26,-224 L29,-214Z" fill="#E6F7FD" class="o" stroke-width="1.6"/>
+  <path d="M-28,-210 Q-26,-222 -16,-222 L16,-222 Q26,-222 28,-210Z" fill="#E6F7FD" class="o" stroke-width="1.6"/>
   <use href="#iceP" fill="#BFE8F7"/>
   <g clip-path="url(#iceC)">
     <path d="M14,-216 L32,-216 L32,-150 L20,-150 Q16,-180 14,-216Z" fill="#94D2EC"/>

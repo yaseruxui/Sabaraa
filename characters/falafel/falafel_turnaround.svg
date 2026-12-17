@@ -32,8 +32,8 @@
   <g id="fLove"><path class="ink" d="M-16,-203 Q-11,-207 -5,-204 M5,-204 Q11,-207 16,-203"/><use href="#heart" transform="translate(-10,-189) scale(1.15)"/><use href="#heart" transform="translate(10,-189) scale(1.15)"/><path class="ink" d="M-8,-171 Q0,-163 8,-171" stroke-width="2"/><use href="#B"/></g>
   <g id="fProud"><path class="ink" d="M-17,-203 Q-11,-208 -5,-204 M5,-204 Q11,-208 17,-203"/><path class="ink" d="M-16,-188 Q-10,-193 -4,-188 M4,-188 Q10,-193 16,-188" stroke-width="2.3"/><use href="#LC"/><path class="ink" d="M-7,-170 Q1,-164 8,-173" stroke-width="2"/><use href="#B"/></g>
   <!-- 3/4 and side faces (looking right) -->
-  <g id="f34"><path class="ink" d="M-10,-200 Q-6,-204 -1,-203 M9,-204 Q15,-205 20,-200"/><ellipse cx="-4" cy="-189" rx="5.2" ry="8" class="w"/><ellipse cx="14" cy="-189" rx="6.8" ry="8" class="w"/><circle class="p" cx="-2.5" cy="-188" r="2.2"/><circle class="p" cx="15.5" cy="-188" r="2.3"/><path class="ink" d="M1,-169 q2,-3 4,0 q2,3 4,0 q2,-3 4,0" stroke-width="1.7"/><ellipse cx="-12" cy="-175" rx="3" ry="2" fill="#F7A6A0" opacity="0.85"/><ellipse cx="25" cy="-174" rx="3.6" ry="2.1" fill="#F7A6A0" opacity="0.85"/></g>
-  <g id="fSide"><path class="ink" d="M13,-203 Q19,-206 25,-201"/><path d="M27,-197 Q20,-197 20,-189 Q20,-181 27,-181" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle class="p" cx="25" cy="-188" r="2.3"/><path class="ink" d="M24,-169 q2,-2.5 4,0 q1.5,2 3,0.5" stroke-width="1.7"/><ellipse cx="22" cy="-175" rx="3.5" ry="2" fill="#F7A6A0" opacity="0.85"/></g>
+<g id="f34"><path class="ink" d="M-10,-200 Q-6,-202 -1,-201 M9,-202 Q15,-203 20,-200"/><ellipse cx="-4" cy="-189" rx="5.2" ry="8" class="w"/><ellipse cx="14" cy="-189" rx="6.8" ry="8" class="w"/><circle class="p" cx="-2.5" cy="-186" r="2.2"/><circle class="p" cx="15.5" cy="-186" r="2.4"/><path class="lid" d="M-9.2,-189 A5.2,8 0 0 1 1.2,-189 Q-4,-187 -9.2,-189Z M7.2,-189 A6.8,8 0 0 1 20.8,-189 Q14,-187 7.2,-189Z"/><path class="m" d="M-2,-176 Q8,-174 20,-178 Q17,-164 8,-163 Q0,-164 -2,-176Z"/><path d="M0,-175.5 Q8,-174 18,-177.3 L17.6,-174.5 Q8,-171.8 0.4,-173.3Z" fill="#fff"/><path d="M4,-166 Q9,-170 14,-166 Q9,-163.6 4,-166Z" fill="#E8706A"/></g>
+<g id="fSide"><path class="ink" d="M13,-201 Q19,-203 25,-200"/><path d="M27,-197 Q20,-197 20,-189 Q20,-181 27,-181" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><circle class="p" cx="25" cy="-186" r="2.3"/><path class="lid" d="M27,-197 Q20,-197 20,-189 L27,-189Z" stroke="#2A1810" stroke-width="1.2"/><path class="ink" d="M16,-172 Q24,-166 31,-174" stroke-width="2"/></g>
   <!-- ===== head assemblies (local: neck at y -150) ===== -->
   <g id="hBack"><use href="#shell"/></g>
   <!-- ===== body ===== -->
@@ -74,7 +74,7 @@
 <path class="ao" d="M-11,-130 Q-19,-112 -17,-94"/><path d="M-11,-130 Q-19,-112 -17,-94" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-17" cy="-90" r="5" fill="#F2B84B" stroke="#2A1810" stroke-width="1.7"/>
 <path class="ao" d="M11,-130 Q19,-112 17,-94"/><path d="M11,-130 Q19,-112 17,-94" fill="none" stroke="#F2B84B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="-90" r="5" fill="#F2B84B" stroke="#2A1810" stroke-width="1.7"/>
 <g transform="rotate(0 0 -146)"><use href="#neck"/><g transform="translate(0,-150) scale(1.3) translate(0,150)">
-<use href="#shell"/><use href="#fRest"/><use href="#bow"/>
+<use href="#shell"/><use href="#fNerv"/><use href="#bow"/>
 </g></g>
 </g>
 <g transform="translate(590,800) scale(2.35)" filter="url(#wob)">

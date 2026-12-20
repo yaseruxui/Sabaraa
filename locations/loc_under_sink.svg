@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <filter id="wob" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.06  0 0 0 0.07 0"/></filter>
+  <radialGradient id="vig" cx="50%" cy="48%" r="75%"><stop offset="60%" stop-color="#2A1810" stop-opacity="0"/><stop offset="100%" stop-color="#2A1810" stop-opacity="0.28"/></radialGradient>
+  <style>
+    .o{stroke:#2A1810;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .l{fill:none;stroke:#2A1810;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .t{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;opacity:.35}
+    .s{fill:#2A1810;opacity:.16}
+  </style>
+  <pattern id="chk" width="140" height="140" patternUnits="userSpaceOnUse"><rect width="140" height="140" fill="#E9DCC0"/><rect width="70" height="70" fill="#CDB993"/><rect x="70" y="70" width="70" height="70" fill="#CDB993"/></pattern>
+  <radialGradient id="glow" cx="50%" cy="70%" r="70%"><stop offset="0" stop-color="#9A7454"/><stop offset="1" stop-color="#4E3424"/></radialGradient>
+  <linearGradient id="sideL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7E5A3E"/><stop offset="1" stop-color="#5A3C28"/></linearGradient>
+  <linearGradient id="sideR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#7E5A3E"/><stop offset="1" stop-color="#5A3C28"/></linearGradient>
+</defs>
+<g filter="url(#wob)">
+  <!-- kitchen floor outside the cabinet -->
+  <rect x="0" y="900" width="1920" height="180" fill="url(#chk)"/><path class="l" d="M0,900 H1920"/>
+  <!-- cabinet outer frame (same green as kitchen) -->
+  <rect x="150" y="0" width="1620" height="900" fill="#6E9883" class="o"/>
+  <!-- counter underside -->
+  <rect x="120" y="0" width="1680" height="70" fill="#D8C29E" class="o"/>
+  <rect x="120" y="58" width="1680" height="12" class="s"/>
+  <!-- interior -->
+  <rect x="240" y="110" width="1440" height="750" fill="#3E2A1E" class="o"/>
+  <rect x="380" y="200" width="1160" height="560" fill="url(#glow)" class="o"/>
+  <path d="M240,110 L380,200 L380,760 L240,860Z" fill="url(#sideL)" class="o"/>
+  <path d="M1680,110 L1540,200 L1540,760 L1680,860Z" fill="url(#sideR)" class="o"/>
+  <path d="M240,110 L380,200 H1540 L1680,110Z" fill="#2F2016" class="o"/>
+  <!-- cabinet floor (where characters stand) -->
+  <path d="M240,860 L380,760 H1540 L1680,860Z" fill="#A98058" class="o"/>
+  <path class="t" d="M330,800 H1590 M290,830 H1630" opacity=".25"/>
+  <!-- back-wall plank lines -->
+  <path class="t" d="M380,340 H1540 M380,480 H1540 M380,620 H1540" opacity=".2"/>
+  <!-- light falling in from the open doors -->
+  <path d="M240,860 L560,200 H1360 L1680,860Z" fill="#FFF3D6" opacity=".08"/>
+  <!-- sink bowl bottom and drain pipe (P-trap) -->
+  <path d="M740,110 Q740,190 860,196 H1060 Q1180,190 1180,110Z" fill="#C9CDD4" class="o"/>
+  <path d="M780,126 Q790,170 870,176 H1050" fill="none" stroke="#fff" stroke-width="5" opacity=".5" stroke-linecap="round"/>
+  <path d="M960,196 V430 Q960,520 1040,520 Q1120,520 1120,430 V380 H1540" fill="none" stroke="#2A1810" stroke-width="41" stroke-linecap="round" stroke-linejoin="round"/><path d="M960,196 V430 Q960,520 1040,520 Q1120,520 1120,430 V380 H1540" fill="none" stroke="#A9AEB8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="938" y="232" width="44" height="22" rx="5" fill="#8A909B" class="o"/>
+  <rect x="1098" y="372" width="44" height="22" rx="5" fill="#8A909B" class="o"/>
+  <path d="M930,380 V300" stroke="#fff" stroke-width="5" opacity=".45" stroke-linecap="round"/>
+  <!-- drip -->
+  <path d="M1120,398 Q1128,412 1120,420 Q1112,412 1120,398Z" fill="#9FD8F2" class="o" stroke-width="2"/>
+  <path d="M1120,470 Q1127,482 1120,489 Q1113,482 1120,470Z" fill="#9FD8F2" class="o" stroke-width="2"/>
+  <!-- small bowl catching drips -->
+  <path d="M1060,760 Q1062,730 1080,728 H1160 Q1178,730 1180,760Z" fill="#E4805E" class="o"/>
+  <ellipse cx="1120" cy="732" rx="50" ry="8" fill="#9FD8F2" opacity=".8"/>
+  <!-- cold/hot water valves -->
+  <path d="M500,330 H600" stroke="#2A1810" stroke-width="16" stroke-linecap="round"/><path d="M500,330 H600" stroke="#B8BCC4" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="610" cy="330" r="20" fill="#4F86C6" class="o"/><path d="M598,330 H622 M610,318 V342" stroke="#2A1810" stroke-width="3"/>
+  <path d="M1360,330 H1460" stroke="#2A1810" stroke-width="16" stroke-linecap="round"/><path d="M1360,330 H1460" stroke="#B8BCC4" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="1350" cy="330" r="20" fill="#D9544C" class="o"/><path d="M1338,330 H1362 M1350,318 V342" stroke="#2A1810" stroke-width="3"/>
+  <!-- cleaning stuff, left -->
+  <g class="o">
+    <path d="M430,760 V620 Q430,600 450,596 L456,560 H490 L496,596 Q516,600 516,620 V760Z" fill="#5BB5C9"/>
+    <rect x="452" y="540" width="42" height="22" rx="4" fill="#F0F0F0"/>
+    <path d="M494,548 h26 l-6,10 h-20" fill="#F0F0F0"/>
+    <rect x="448" y="640" width="50" height="60" rx="6" fill="#fff"/>
+    <path d="M540,760 V650 Q540,630 560,630 H600 Q620,630 620,650 V760Z" fill="#F2C94C"/>
+    <rect x="566" y="606" width="28" height="26" rx="4" fill="#E0662F"/>
+    <rect x="636" y="726" width="80" height="34" rx="8" fill="#F2D94C"/><rect x="636" y="726" width="80" height="12" rx="5" fill="#6FB25C"/>
+  </g>
+  <path d="M468,560 l8,-30 M476,600 v150" stroke="#fff" stroke-width="5" opacity=".4" stroke-linecap="round"/>
+  <!-- bucket and brush, right -->
+  <g class="o">
+    <path d="M1290,760 L1270,620 H1450 L1430,760Z" fill="#E07A5F"/>
+    <ellipse cx="1360" cy="620" rx="90" ry="14" fill="#B95E48"/>
+    <path d="M1272,630 Q1360,540 1448,630" fill="none" stroke="#2A1810" stroke-width="4"/>
+    <rect x="1470" y="700" width="60" height="60" rx="4" fill="#C4A27A"/>
+  </g>
+  <path class="t" d="M1478,712 h44 M1478,726 h44" opacity=".4"/>
+  <!-- the dark corner + cobweb (the spray can's future hideout) -->
+  <path d="M1540,200 L1680,110 V260 L1540,320Z" fill="#000" opacity=".25"/>
+  <path d="M1540,200 l70,0 M1540,200 l60,45 M1540,200 l10,70 M1565,200 q-5,20 -18,22 M1590,200 q-8,40 -42,48 M1594,215 q-25,26 -38,46" fill="none" stroke="#E8E2D6" stroke-width="2" opacity=".55" stroke-linecap="round"/>
+  <!-- open doors -->
+  <path d="M150,110 L0,40 V1000 L150,900Z" fill="#6E9883" class="o"/>
+  <path d="M130,150 L22,100 V930 L130,860Z" fill="none" stroke="#2A1810" stroke-width="2" opacity=".35"/>
+  <rect x="96" y="470" width="12" height="60" rx="5" fill="#D09A3C" class="o" stroke-width="2"/>
+  <path d="M1770,110 L1920,40 V1000 L1770,900Z" fill="#6E9883" class="o"/>
+  <path d="M1790,150 L1898,100 V930 L1790,860Z" fill="none" stroke="#2A1810" stroke-width="2" opacity=".35"/>
+  <rect x="1812" y="470" width="12" height="60" rx="5" fill="#D09A3C" class="o" stroke-width="2"/>
+  <path d="M150,110 V900" class="l"/><path d="M1770,110 V900" class="l"/>
+  <rect x="0" y="900" width="1920" height="22" class="s"/>
+</g>
+<rect width="1920" height="1080" filter="url(#grain)"/>
+<rect width="1920" height="1080" fill="url(#vig)"/>
+</svg>

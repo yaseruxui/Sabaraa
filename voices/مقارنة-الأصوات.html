@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مقارنة أصوات صبّارة</title>
+<meta name="claude:search" content="A page for comparing about twenty female Egyptian Arabic voice samples side by side to choose a narrator for an animated cactus character. Each card has a play button, a short description of the voice and a button to mark it as the pick. Green and terracotta colours with the cactus character drawn at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FBF4E6,#1C2418);--ink:light-dark(#2A1810,#F3EBDD);--mute:light-dark(#6B5444,#B9AE9C);
+--card:light-dark(#fff,#26301F);--line:light-dark(#2A1810,#0E120B);
+--green:#5E9A4E;--pot:#D9703F;--pink:#F0568B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+header{background:var(--green);color:#FFF8EC;border-bottom:4px solid var(--line)}
+.hd{max-width:1180px;margin:auto;padding:24px 20px 0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:end}
+h1{font:400 clamp(36px,6vw,56px)/1.05 Lalezar,"IBM Plex Sans Arabic",sans-serif;margin:0 0 12px}
+.hd p{margin:0 0 10px;font-size:17px;max-width:34em}
+.hd img{width:100%;max-height:340px;object-fit:cover;object-position:50% 20%;border:4px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;display:block}
+.pick{background:var(--pot);color:#fff;border-bottom:4px solid var(--line)}
+.pick div{max-width:1180px;margin:auto;padding:12px 20px;font-weight:600;font-size:17px}
+main{max-width:1180px;margin:auto;padding:24px 20px 48px}
+h2{font:400 30px/1.1 Lalezar,"IBM Plex Sans Arabic",sans-serif;margin:28px 0 6px}
+.sub{color:var(--mute);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.v{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.v.on{outline:5px solid var(--pink);outline-offset:-1px}
+.top{display:flex;align-items:center;gap:12px}
+.play{flex:none;width:56px;height:56px;border-radius:50%;border:3px solid var(--line);background:var(--green);color:#fff;font-size:22px;cursor:pointer}
+.play.p{background:var(--pot)}.play:disabled{background:#B9AE9C;cursor:default}
+.play:focus-visible,.choose:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.nm{font-weight:600;font-size:19px;line-height:1.2}
+.src{font-size:13px;color:var(--mute)}
+.d{margin:0;font-size:15px}
+.tag{align-self:flex-start;font-size:13px;background:var(--pink);color:#fff;border-radius:99px;padding:2px 10px}
+.bar{height:6px;background:light-dark(#EADFCB,#3A4630);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--pot)}
+.choose{min-height:44px;border:3px solid var(--line);border-radius:12px;background:transparent;color:var(--ink);font:600 16px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.v.on .choose{background:var(--pink);color:#fff}
+.note{margin-top:32px;color:var(--mute);font-size:14px}
+@media(max-width:700px){.hd{grid-template-columns:1fr}.hd img{max-height:220px}}
+</style>
+</head>
+<body>
+<header><div class="hd">
+<div><h1>مين يكون صوت صبّارة؟</h1>
+<p>22 صوت بنت بالمصري: 20 من ElevenLabs و2 من جوجل. اسمعهم ورا بعض، واضغط "هي دي" على اللي عجبك.</p></div>
+<img src="hero.jpg" alt="صبّارة واقفة بالصالة">
+</div></header>
+<div class="pick"><div id="pk">لسا ما اخترت.</div></div>
+<main>
+<h2>تجارب على سكربتنا: الفيديو الترحيبي</h2>
+<p class="sub">نفس السكربت بالضبط، فهون بتقارن الصوت على كلامنا إحنا. كل نسخة حوالي 83 ثانية.</p>
+<div class="grid" id="tst"></div>
+<h2>مرشّحاتي لصبّارة</h2>
+<p class="sub">أصوات معبّرة وفيها روح، وبتنفع لحكي فيه نكت وشخصية. اخترتهم من الوصف بس، لأني ما بقدر أسمع.</p>
+<div class="grid" id="top"></div>
+<h2>كل البنات المصريات على ElevenLabs</h2>
+<p class="sub">عيّنات مجانية من مكتبة الأصوات. التوليد الحقيقي بيصرف من رصيدك، ورح أستأذنك قبل.</p>
+<div class="grid" id="el"></div>
+<h2>Google AI Studio</h2>
+<p class="sub">أصوات ولّدناها من AI Studio. ركّز على اللهجة المصرية، لأنه هاد الصوت مش متخصص بالمصري.</p>
+<div class="grid" id="gg"></div>
+<p class="note">كل عيّنة بتقرا نص مختلف، فقارن خامة الصوت وطريقة الحكي، مش الكلام نفسه. بعد ما تختار، بولّد أول سطور الفيديو الترحيبي بالصوت اللي اخترته عشان تسمعه بكلامنا إحنا.</p>
+</main>
+<script>
+{
+const V=[{"id":"T1","g":"tst","n":"سهام: النسخة 1","d":"الفيديو الترحيبي كامل بصوت سهام.","f":"tests/ترحيبي_سهام_1.mp3"},{"id":"T2","g":"tst","n":"سهام: النسخة 2","d":"نفس السكربت، تاني نسخة من التوليد.","f":"tests/ترحيبي_سهام_2.mp3"},{"id": "meAbY2VpJkt1q46qk56T", "g": "top", "n": "Hoda", "d": "معبّرة ومميزة، للحكي والشخصيات.", "f": "elevenlabs_egyptian_female/Hoda.mp3"}, {"id": "UAemOXnchXgppLMPEdEe", "g": "top", "n": "Walaa Sarhan", "d": "حكّاءة دافية ومعبّرة وطبيعية.", "f": "elevenlabs_egyptian_female/Walaa_Sarhan.mp3"}, {"id": "I3u6waC588j43py1kDN2", "g": "top", "n": "Fatima - Expressive Egyptian Voice", "d": "عفوية وفيها ردود فعل حقيقية، كأنها مش بتقرا.", "f": "elevenlabs_egyptian_female/Fatima_Expressive_Egyptian_Voice.wav"}, {"id": "80le32Uz2DfWFo4Foz0p", "g": "top", "n": "Nadia - Sweet and Melodic", "d": "شابة، ناعمة وحلوة وفيها لحن.", "f": "elevenlabs_egyptian_female/Nadia_Sweet_and_Melodic.mp3"}, {"id": "7tYlydnhbYm2mbNNKJYT", "g": "el", "n": "Nesma - Fresh and Upbeat", "d": "شابة، طاقة عالية ومنطلقة. معمولة للإعلانات.", "f": "elevenlabs_egyptian_female/Nesma_Fresh_and_Upbeat.mp3"}, {"id": "hixIjIkB0U2VoVaFJJI1", "g": "el", "n": "Dalia - Sleek and Persuasive", "d": "ناعمة ومقنعة، وفيها نفَس. معمولة للإعلانات.", "f": "elevenlabs_egyptian_female/Dalia_Sleek_and_Persuasive.mp3"}, {"id": "oua9NqBQkGutJTPyaTFT", "g": "el", "n": "Laila - Calm and Heartfelt", "d": "هادية ودافية، وإيقاعها ثابت. للحكايات والكتب الصوتية.", "f": "elevenlabs_egyptian_female/Laila_Calm_and_Heartfelt.mp3"}, {"id": "KtHC522NQs3BSaoerGyP", "g": "el", "n": "Fardous Nashaat - Mature Friendly", "d": "ناضجة وهادية، فيها حكمة.", "f": "elevenlabs_egyptian_female/Fardous_Nashaat_Mature_Friendly.mp3"}, {"id": "NwMzeQCEU9Ecy3zXYTkV", "g": "el", "n": "Asmaa - Natural & Engaging Egyptian", "d": "طبيعية وهادية ودافية.", "f": "elevenlabs_egyptian_female/Asmaa_Natural_Engaging_Egyptian.mp3"}, {"id": "Vu9gRjkR23ZG8EWrSmnj", "g": "el", "n": "Fatima - Loud & Engaging Influencer", "d": "جريئة وطاقتها عالية، ستايل إنفلونسر.", "f": "elevenlabs_egyptian_female/Fatima_Loud_Engaging_Influencer.wav"}, {"id": "Fzd3U2Lg11XFN32IEcQV", "g": "el", "n": "Ghozlan - Calm Lifestyle Vlogger", "d": "ناعمة ومش مستعجلة، ستايل فلوجر.", "f": "elevenlabs_egyptian_female/Ghozlan_Calm_Lifestyle_Vlogger.wav"}, {"id": "YwQu4f7UeJh7h0uWMnEn", "g": "el", "n": "Seham-Egyptian Women", "d": "طبيعية ومعبّرة وودودة.", "f": "elevenlabs_egyptian_female/Seham_Egyptian_Women.mp3"}, {"id": "xPcC3nehhziQaOrIeAwv", "g": "el", "n": "Ghozlan - Soft Clear Conversational", "d": "ناعمة وفيها بحّة، نبرة دردشة.", "f": "elevenlabs_egyptian_female/Ghozlan_Soft_Clear_Conversational.wav"}, {"id": "vWDp3PLsTWjIhBxxUKh9", "g": "el", "n": "Fatima - Smooth Audiobook Narrator", "d": "ناعمة وبتشدّ، راوية كتب صوتية.", "f": "elevenlabs_egyptian_female/Fatima_Smooth_Audiobook_Narrator.wav"}, {"id": "mS4cERRqrNy5Kmlx8Udf", "g": "el", "n": "Sawsan - Dignified and Warm", "d": "ناضجة وصوتها مخملي وهادي.", "f": "elevenlabs_egyptian_female/Sawsan_Dignified_and_Warm.mp3"}, {"id": "JHdGl5PsEzushIzzVSd1", "g": "el", "n": "Heba - Soothing and Gracious", "d": "دافية ومريحة، عمر متوسط.", "f": "elevenlabs_egyptian_female/Heba_Soothing_and_Gracious.mp3"}, {"id": "L10lEremDiJfPicq5CPh", "g": "el", "n": "Yasmine - Human-Like Banking Agent", "d": "طبيعية جدًا، نبرة محادثة.", "f": "elevenlabs_egyptian_female/Yasmine_Human_Like_Banking_Agent.mp3"}, {"id": "LjKPkQHpXCsWoy7Pjq4U", "g": "el", "n": "Alice", "d": "شابة ودافية، للحكايات.", "f": "elevenlabs_egyptian_female/Alice.wav"}, {"id": "kQ2VDreF7XEea8InkZmA", "g": "el", "n": "Ghozlan - Professional Support Agent", "d": "واضحة وودودة، ستايل خدمة عملاء.", "f": null}, {"id": "6aXW46RTUz6Y2lkBGQ1a", "g": "el", "n": "Farida - Lively and Radiant", "d": "شابة، حيوية ومشرقة.", "f": null}, {"id": "Cleo", "g": "gg", "n": "Cleo", "d": "صوت بنت من جوجل.", "f": "01_Cleo_female.wav"}, {"id": "Veda", "g": "gg", "n": "Veda", "d": "صوت بنت من جوجل.", "f": "02_Veda_female.wav"}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card=v=>`<div class="v" id="c-${v.id}">${v.t?`<span class="tag">${esc(v.t)}</span>`:''}
+<div class="top"><button class="play" data-id="${v.id}" aria-label="شغّل ${esc(v.n)}"${v.f?'':' disabled'}>${v.f?'▶':'–'}</button>
+<div><div class="nm">${esc(v.n)}</div><div class="src">${v.g==='gg'?'Google':'ElevenLabs'}</div></div></div>
+<p class="d">${esc(v.d)}${v.f?'':' <b>العيّنة مش متاحة من هون، اسمعها على موقع ElevenLabs.</b>'}</p><div class="bar"><i id="b-${v.id}"></i></div>
+${v.g==='tst'?'':`<button class="choose" data-id="${v.id}">هي دي</button>`}</div>`;
+for(const g of['tst','top','el','gg'])document.getElementById(g).innerHTML=V.filter(v=>v.g===g).map(card).join('');
+const au={};let cur=null;
+const btn=id=>document.querySelector(`.play[data-id="${id}"]`);
+const stop=()=>{if(!cur)return;au[cur].pause();btn(cur).textContent='▶';btn(cur).classList.remove('p');cur=null};
+document.addEventListener('click',e=>{
+const p=e.target.closest('.play');
+if(p){const id=p.dataset.id;if(cur===id){stop();return}stop();
+const v=V.find(x=>x.id===id);
+if(!au[id]){au[id]=new Audio(v.f);au[id].addEventListener('timeupdate',()=>{const a=au[id];if(a.duration)document.getElementById('b-'+id).style.width=(a.currentTime/a.duration*100)+'%'});au[id].addEventListener('ended',()=>{if(cur===id)stop()})}
+au[id].play().then(()=>{cur=id;p.textContent='❚❚';p.classList.add('p')}).catch(()=>{p.textContent='!'});return}
+const c=e.target.closest('.choose');
+if(c){setPick(c.dataset.id);try{localStorage.setItem('sabbara-voice',c.dataset.id)}catch(_){}}
+});
+function setPick(id){const v=V.find(x=>x.id===id);if(!v)return;
+document.querySelectorAll('.v').forEach(x=>x.classList.toggle('on',x.id==='c-'+id));
+document.getElementById('pk').textContent=`اخترت: ${v.n} (${v.g==='gg'?'Google':'ElevenLabs'}). قلّي اسمها بالشات وبكمّل.`}
+try{const s=localStorage.getItem('sabbara-voice');if(s)setPick(s)}catch(_){}
+}
+</script>
+</body>
+</html>

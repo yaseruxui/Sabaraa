@@ -47,9 +47,9 @@
 <rect x="15" y="750" width="275" height="350" rx="22"/><rect x="312" y="750" width="275" height="350" rx="22"/><rect x="609" y="750" width="275" height="350" rx="22"/><rect x="906" y="750" width="275" height="350" rx="22"/>
 </g>
 <g font-family="Segoe UI, Tahoma, sans-serif" font-size="26" fill="#5A3A28" text-anchor="middle">
-<text x="152" y="358">نعسانة</text><text x="449" y="358">شاكّة</text><text x="746" y="358">شريرة</text><text x="1043" y="358">بتبكي</text>
-<text x="152" y="723">محرجة</text><text x="449" y="723">مقرفة</text><text x="746" y="723">زهقانة</text><text x="1043" y="723">بتغمز</text>
-<text x="152" y="1088">فخورة</text><text x="449" y="1088">مريضة</text><text x="746" y="1088">دايخة</text><text x="1043" y="1088">كول</text>
+<text x="152" y="358">&#x202B;نعسانة&#x202C;</text><text x="449" y="358">&#x202B;شاكّة&#x202C;</text><text x="746" y="358">&#x202B;شريرة&#x202C;</text><text x="1043" y="358">&#x202B;بتبكي&#x202C;</text>
+<text x="152" y="723">&#x202B;محرجة&#x202C;</text><text x="449" y="723">&#x202B;مقرفة&#x202C;</text><text x="746" y="723">&#x202B;زهقانة&#x202C;</text><text x="1043" y="723">&#x202B;بتغمز&#x202C;</text>
+<text x="152" y="1088">&#x202B;فخورة&#x202C;</text><text x="449" y="1088">&#x202B;مريضة&#x202C;</text><text x="746" y="1088">&#x202B;دايخة&#x202C;</text><text x="1043" y="1088">&#x202B;كول&#x202C;</text>
 </g>
 
 <!-- sleepy -->

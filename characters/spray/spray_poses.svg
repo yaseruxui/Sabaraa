@@ -52,7 +52,7 @@
 <style>.lid{fill:#8E1E26}</style>
 <style>.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect width="1500" height="1120" fill="#FBEBD0"/>
-<text class="ttl" x="750" y="46">أوضاع البخّاخ</text>
+<text class="ttl" x="750" y="46">&#x202B;أوضاع البخّاخ&#x202C;</text>
 <rect x="15" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
 <rect x="385" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
 <rect x="755" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
@@ -113,7 +113,7 @@
 <g transform="rotate(-8 0 -146)"><use href="#neck"/><g transform="translate(0,-150) scale(1.15) translate(0,150)">
 <use href="#shell"/><use href="#fLaugh"/><use href="#bow"/>
 </g></g>
-<text x="34" y="-246" font-family="Segoe UI" font-weight="bold" font-size="16" fill="#2A1810">ها ها</text></g></g>
+<text x="34" y="-246" font-family="Segoe UI" font-weight="bold" font-size="16" fill="#2A1810">&#x202B;ها ها&#x202C;</text></g></g>
 <g transform="translate(192,1035) scale(1.45)" filter="url(#wob)">
 <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
 <path class="lo" d="M-6,-74 Q-8,-40 -10,-9"/><path d="M-6,-74 Q-8,-40 -10,-9" fill="none" stroke="#4A4A58" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -169,12 +169,12 @@
 <use href="#shoeS" transform="translate(18,-22) rotate(8)" />
 <path class="ao" d="M13,-128 Q34,-140 38,-164"/><path d="M13,-128 Q34,-140 38,-164" fill="none" stroke="#4A4A58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="-168" r="5" fill="#4A4A58" stroke="#2A1810" stroke-width="1.7"/>
 </g></g>
-<text class="lbl" x="192" y="560">واقف شرير (بيفرك إيديه)</text>
-<text class="lbl" x="562" y="560">بيتسلّل على رؤوس أصابعه</text>
-<text class="lbl" x="932" y="560">عم يرشّ</text>
-<text class="lbl" x="1302" y="560">ضحكة شريرة</text>
-<text class="lbl" x="192" y="1085">بيخطط</text>
-<text class="lbl" x="562" y="1085">متكبّر ومكتّف</text>
-<text class="lbl" x="932" y="1085">مهزوم على ركبه</text>
-<text class="lbl" x="1302" y="1085">بيهرب بعد ما فشل</text>
+<text class="lbl" x="192" y="560">&#x202B;واقف شرير (بيفرك إيديه)&#x202C;</text>
+<text class="lbl" x="562" y="560">&#x202B;بيتسلّل على رؤوس أصابعه&#x202C;</text>
+<text class="lbl" x="932" y="560">&#x202B;عم يرشّ&#x202C;</text>
+<text class="lbl" x="1302" y="560">&#x202B;ضحكة شريرة&#x202C;</text>
+<text class="lbl" x="192" y="1085">&#x202B;بيخطط&#x202C;</text>
+<text class="lbl" x="562" y="1085">&#x202B;متكبّر ومكتّف&#x202C;</text>
+<text class="lbl" x="932" y="1085">&#x202B;مهزوم على ركبه&#x202C;</text>
+<text class="lbl" x="1302" y="1085">&#x202B;بيهرب بعد ما فشل&#x202C;</text>
 </svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 760" width="1500" height="760"><defs><radialGradient id="pp20_scr" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#3D6BB5" stop-opacity=".9"/><stop offset="1" stop-color="#13233F" stop-opacity="0"/></radialGradient><radialGradient id="pp60_scr" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#3D6BB5" stop-opacity=".9"/><stop offset="1" stop-color="#13233F" stop-opacity="0"/></radialGradient><radialGradient id="pp100_scr" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#3D6BB5" stop-opacity=".9"/><stop offset="1" stop-color="#13233F" stop-opacity="0"/></radialGradient></defs><rect width="1500" height="760" fill="#FBEBD0"/><text x="750" y="54" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="36" font-weight="bold" fill="#3A2418">&#x202B;أغراض الجزء 2: القانون العلمي&#x202C;</text><rect x="20" y="80" width="236" height="660" rx="22" fill="#F6DDB6"/><text x="138" y="718" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="22" fill="#5A3A28">&#x202B;موبايل بيشحن (أوله)&#x202C;</text><g transform="translate(138,330) scale(1.45)" id="pp20">
+  <path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#2A1810" stroke-width="9.799999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#F4F1E8" stroke-width="5.88" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-60" y="-116" width="120" height="232" rx="20" fill="#2B2B33" stroke="#2A1810" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="#13233F"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="url(#pp20_scr)"/>
+  <rect x="-14" y="-110" width="28" height="5" rx="2.5" fill="#111118"/>
+  <path d="M-46,-98 L-30,-98" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/><path d="M34,-98 h12" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/>
+  <g id="pp20_bat">
+    <rect x="-8" y="-70" width="16" height="7" rx="2" fill="#E8EEF8" stroke="#2A1810" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="-24" y="-64" width="48" height="104" rx="9" fill="#E8EEF8" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+    <clipPath id="pp20_cl"><rect x="-19" y="-59" width="38" height="94" rx="5"/></clipPath>
+    <g clip-path="url(#pp20_cl)"><rect id="pp20_fill" x="-19" y="16.6" width="38" height="20.4" fill="#F2C230"/>
+      <rect id="pp20_fillL" x="-15" y="16.6" width="6" height="20.4" fill="#FBE38A" opacity=".85"/><rect id="pp20_fillD" x="10" y="16.6" width="9" height="20.4" fill="#D19A18" opacity=".45"/></g>
+    <path d="M4,-34 L-11,-6 L-1,-6 L-6,20 L11,-12 L1,-12Z" fill="#FFE14D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text id="pp20_pct" x="0" y="80" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="30" font-weight="900" fill="#fff">20%</text>
+  <rect x="-16" y="94" width="32" height="4" rx="2" fill="#5D6E92"/>
+  <path d="M-55,-90 Q-56,-40 -55,40" stroke="#4B4B57" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <rect x="-10" y="114" width="20" height="6" rx="2" fill="#F4F1E8" stroke="#2A1810" stroke-width="1.4" stroke-linejoin="round"/>
+</g><rect x="270" y="80" width="236" height="660" rx="22" fill="#F6DDB6"/><text x="388" y="718" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="22" fill="#5A3A28">&#x202B;بيشحن (نصه)&#x202C;</text><g transform="translate(388,330) scale(1.45)" id="pp60">
+  <path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#2A1810" stroke-width="9.799999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#F4F1E8" stroke-width="5.88" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-60" y="-116" width="120" height="232" rx="20" fill="#2B2B33" stroke="#2A1810" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="#13233F"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="url(#pp60_scr)"/>
+  <rect x="-14" y="-110" width="28" height="5" rx="2.5" fill="#111118"/>
+  <path d="M-46,-98 L-30,-98" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/><path d="M34,-98 h12" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/>
+  <g id="pp60_bat">
+    <rect x="-8" y="-70" width="16" height="7" rx="2" fill="#E8EEF8" stroke="#2A1810" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="-24" y="-64" width="48" height="104" rx="9" fill="#E8EEF8" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+    <clipPath id="pp60_cl"><rect x="-19" y="-59" width="38" height="94" rx="5"/></clipPath>
+    <g clip-path="url(#pp60_cl)"><rect id="pp60_fill" x="-19" y="-20.2" width="38" height="57.2" fill="#6FCF5A"/>
+      <rect id="pp60_fillL" x="-15" y="-20.2" width="6" height="57.2" fill="#A8EC96" opacity=".85"/><rect id="pp60_fillD" x="10" y="-20.2" width="9" height="57.2" fill="#4FA83E" opacity=".45"/></g>
+    <path d="M4,-34 L-11,-6 L-1,-6 L-6,20 L11,-12 L1,-12Z" fill="#FFE14D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text id="pp60_pct" x="0" y="80" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="30" font-weight="900" fill="#fff">60%</text>
+  <rect x="-16" y="94" width="32" height="4" rx="2" fill="#5D6E92"/>
+  <path d="M-55,-90 Q-56,-40 -55,40" stroke="#4B4B57" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <rect x="-10" y="114" width="20" height="6" rx="2" fill="#F4F1E8" stroke="#2A1810" stroke-width="1.4" stroke-linejoin="round"/>
+</g><rect x="520" y="80" width="236" height="660" rx="22" fill="#F6DDB6"/><text x="638" y="718" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="22" fill="#5A3A28">&#x202B;اتشحن (آخره)&#x202C;</text><g transform="translate(638,330) scale(1.45)" id="pp100">
+  <path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#2A1810" stroke-width="9.799999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,118 C0,140 -6,150 4,166 S18,180 30,184" fill="none" stroke="#F4F1E8" stroke-width="5.88" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-60" y="-116" width="120" height="232" rx="20" fill="#2B2B33" stroke="#2A1810" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="#13233F"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="url(#pp100_scr)"/>
+  <rect x="-14" y="-110" width="28" height="5" rx="2.5" fill="#111118"/>
+  <path d="M-46,-98 L-30,-98" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/><path d="M34,-98 h12" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/>
+  <g id="pp100_bat">
+    <rect x="-8" y="-70" width="16" height="7" rx="2" fill="#E8EEF8" stroke="#2A1810" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="-24" y="-64" width="48" height="104" rx="9" fill="#E8EEF8" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+    <clipPath id="pp100_cl"><rect x="-19" y="-59" width="38" height="94" rx="5"/></clipPath>
+    <g clip-path="url(#pp100_cl)"><rect id="pp100_fill" x="-19" y="-57.0" width="38" height="94.0" fill="#6FCF5A"/>
+      <rect id="pp100_fillL" x="-15" y="-57.0" width="6" height="94.0" fill="#A8EC96" opacity=".85"/><rect id="pp100_fillD" x="10" y="-57.0" width="9" height="94.0" fill="#4FA83E" opacity=".45"/></g>
+    <path d="M4,-34 L-11,-6 L-1,-6 L-6,20 L11,-12 L1,-12Z" fill="#FFE14D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text id="pp100_pct" x="0" y="80" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="30" font-weight="900" fill="#fff">100%</text>
+  <rect x="-16" y="94" width="32" height="4" rx="2" fill="#5D6E92"/>
+  <path d="M-55,-90 Q-56,-40 -55,40" stroke="#4B4B57" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <rect x="-10" y="114" width="20" height="6" rx="2" fill="#F4F1E8" stroke="#2A1810" stroke-width="1.4" stroke-linejoin="round"/>
+</g><rect x="780" y="80" width="340" height="660" rx="22" fill="#F6DDB6"/><text x="950" y="718" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="22" fill="#5A3A28">&#x202B;بطارية فوق الراس (بتنزل)&#x202C;</text><g transform="translate(950,200) scale(2.6)">
+  <rect x="-32" y="-15" width="64" height="30" rx="7" fill="#FFFDF6" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="32" y="-7" width="7" height="14" rx="2.5" fill="#FFFDF6" stroke="#2A1810" stroke-width="2" stroke-linejoin="round"/>
+  <rect class="bfill" x="-27" y="-10" width="43.2" height="20" rx="3.5" fill="#6FCF5A"/>
+  <rect x="-25" y="-8" width="39.2" height="4" rx="2" fill="#A8EC96" opacity=".9"/><rect x="-27" y="4" width="43.2" height="6" rx="3" fill="#4FA83E" opacity=".5"/>
+  
+  <text class="btxt" x="0" y="7" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="19" font-weight="900" fill="#fff" stroke="#2A1810" stroke-width="3.2" paint-order="stroke">80%</text>
+</g><g transform="translate(950,350) scale(2.6)">
+  <rect x="-32" y="-15" width="64" height="30" rx="7" fill="#FFFDF6" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="32" y="-7" width="7" height="14" rx="2.5" fill="#FFFDF6" stroke="#2A1810" stroke-width="2" stroke-linejoin="round"/>
+  <rect class="bfill" x="-27" y="-10" width="16.2" height="20" rx="3.5" fill="#F2C230"/>
+  <rect x="-25" y="-8" width="12.2" height="4" rx="2" fill="#FBE38A" opacity=".9"/><rect x="-27" y="4" width="16.2" height="6" rx="3" fill="#D19A18" opacity=".5"/>
+  
+  <text class="btxt" x="0" y="7" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="19" font-weight="900" fill="#fff" stroke="#2A1810" stroke-width="3.2" paint-order="stroke">30%</text>
+</g><g transform="translate(950,500) scale(2.6)">
+  <rect x="-32" y="-15" width="64" height="30" rx="7" fill="#FFFDF6" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="32" y="-7" width="7" height="14" rx="2.5" fill="#FFFDF6" stroke="#2A1810" stroke-width="2" stroke-linejoin="round"/>
+  <rect class="bfill" x="-27" y="-10" width="1.6" height="20" rx="3.5" fill="#E5483A"/>
+  
+  
+  <text class="btxt" x="0" y="7" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="19" font-weight="900" fill="#fff" stroke="#2A1810" stroke-width="3.2" paint-order="stroke">3%</text>
+</g><rect x="1140" y="80" width="340" height="660" rx="22" fill="#F6DDB6"/><text x="1310" y="718" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="22" fill="#5A3A28">&#x202B;سلك الشاحن&#x202C;</text><path d="M1236,598 C1200,560 1220,470 1280,420 S1360,330 1330,250" fill="none" stroke="#2A1810" stroke-width="11.200000000000001" stroke-linecap="round" stroke-linejoin="round"/><path d="M1236,598 C1200,560 1220,470 1280,420 S1360,330 1330,250" fill="none" stroke="#F4F1E8" stroke-width="6.720000000000001" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(1330,250) rotate(-70) scale(3.4)" stroke-linejoin="round">
+  <path d="M0,-3 L6,-5 L6,5 L0,3Z" fill="#E6E2D6" stroke="#2A1810" stroke-width="1.4"/>
+  <rect x="5" y="-7" width="16" height="14" rx="4" fill="#FBFAF5" stroke="#2A1810" stroke-width="1.6"/>
+  <path d="M8,-4.2 h9" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><path d="M8,4.4 h10" stroke="#D3CFC4" stroke-width="2" stroke-linecap="round"/>
+  <rect x="20" y="-4.4" width="10" height="8.8" rx="2.6" fill="#C9CED4" stroke="#2A1810" stroke-width="1.4"/>
+  <rect x="22.4" y="-1.6" width="5.6" height="3.2" rx="1.4" fill="#3A3F47"/><path d="M21.6,-3 h6.6" stroke="#EEF2F5" stroke-width="1" stroke-linecap="round"/>
+</g><g transform="translate(1290,640) scale(3)" stroke="#2A1810" stroke-width="1.6" stroke-linejoin="round">
+  <rect x="20" y="-21" width="13" height="4.4" rx="1.4" fill="#C9CED4"/><circle cx="29" cy="-18.8" r="1" fill="#3A3F47" stroke="none"/><rect x="20" y="-11" width="13" height="4.4" rx="1.4" fill="#C9CED4"/><circle cx="29" cy="-8.8" r="1" fill="#3A3F47" stroke="none"/>
+  <path d="M16,-26 L23,-32 L23,-6 L16,0Z" fill="#D9D5C8"/>
+  <path d="M-16,-26 L-9,-32 L23,-32 L16,-26Z" fill="#FFFFFF"/>
+  <rect x="-16" y="-26" width="32" height="26" rx="3" fill="#F2EFE6"/>
+  <path d="M-12,-22 v14" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="9" cy="-19" r="1.8" fill="#7EE08A" stroke-width="1"/>
+  <path d="M-16,-15 L-21,-14 L-21,-10 L-16,-9Z" fill="#E6E2D6" stroke-width="1.3"/>
+</g></svg>

@@ -2,3 +2,15 @@ Thumbs.db
 desktop.ini
 *.tmp
 .claude/
+
+# rendered animation frames (large, regenerated from code)
+animation/**/frames/
+node_modules/
+
+# files over GitHub 100MB limit (kept on laptop only)
+animation/ep01/ep01_final.mp4
+social_upload/الحلقة-1-كاملة.mp4
+# more render frames (regenerated from code)
+animation/**/reels/f[0-9]*/
+animation/**/tframes/
+animation/**/synctest/

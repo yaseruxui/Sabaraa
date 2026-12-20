@@ -48,7 +48,7 @@
 <style>.lid{fill:#94D2EC}</style>
 <style>.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect width="1500" height="1120" fill="#FBEBD0"/>
-<text class="ttl" x="750" y="46">أوضاع التلج</text>
+<text class="ttl" x="750" y="46">&#x202B;أوضاع التلج&#x202C;</text>
 <rect x="15" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
 <rect x="385" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
 <rect x="755" y="70" width="355" height="510" rx="22" fill="#F6DDB6"/>
@@ -167,12 +167,12 @@
 </g>
 <path d="M-30,-268 q-10,0 -10,-9 q0,-9 10,-8 q3,-11 16,-9 q8,-9 19,-2 q12,-2 13,9 q9,1 8,10 q-1,9 -10,9Z" fill="#9AA3B5" stroke="#2A1810" stroke-width="1.6"/>
 <g stroke="#6EC3E8" stroke-width="2" stroke-linecap="round"><path d="M-24,-258 l-2,8 M-10,-256 l-2,8 M4,-258 l-2,8 M18,-256 l-2,8 M-17,-242 l-2,8 M11,-242 l-2,8"/></g></g>
-<text class="lbl" x="192" y="560">واقف خجلان</text>
-<text class="lbl" x="562" y="560">بيهرب خايف</text>
-<text class="lbl" x="932" y="560">بينط من الفرحة</text>
-<text class="lbl" x="1302" y="560">بيختبي ورا إيديه</text>
-<text class="lbl" x="192" y="1085">بيأشّر مصدوم</text>
-<text class="lbl" x="562" y="1085">مغرم</text>
-<text class="lbl" x="932" y="1085">معصّب ومكتّف</text>
-<text class="lbl" x="1302" y="1085">زعلان وغيمة فوقه</text>
+<text class="lbl" x="192" y="560">&#x202B;واقف خجلان&#x202C;</text>
+<text class="lbl" x="562" y="560">&#x202B;بيهرب خايف&#x202C;</text>
+<text class="lbl" x="932" y="560">&#x202B;بينط من الفرحة&#x202C;</text>
+<text class="lbl" x="1302" y="560">&#x202B;بيختبي ورا إيديه&#x202C;</text>
+<text class="lbl" x="192" y="1085">&#x202B;بيأشّر مصدوم&#x202C;</text>
+<text class="lbl" x="562" y="1085">&#x202B;مغرم&#x202C;</text>
+<text class="lbl" x="932" y="1085">&#x202B;معصّب ومكتّف&#x202C;</text>
+<text class="lbl" x="1302" y="1085">&#x202B;زعلان وغيمة فوقه&#x202C;</text>
 </svg>

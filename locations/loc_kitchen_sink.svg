@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <filter id="wob" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.06  0 0 0 0.07 0"/></filter>
+  <radialGradient id="vig" cx="50%" cy="48%" r="75%"><stop offset="60%" stop-color="#2A1810" stop-opacity="0"/><stop offset="100%" stop-color="#2A1810" stop-opacity="0.28"/></radialGradient>
+  <style>
+    .o{stroke:#2A1810;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .l{fill:none;stroke:#2A1810;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .t{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;opacity:.35}
+    .s{fill:#2A1810;opacity:.16}
+    .txt{font-family:Segoe UI,Tahoma,sans-serif;font-weight:800}
+  </style>
+  <pattern id="tile" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#F4F1E8"/><path d="M0,0 H80 V80" fill="none" stroke="#D9CFB8" stroke-width="3"/><path d="M40,30 l10,10 -10,10 -10,-10Z" fill="#9CC3B4" opacity=".55"/></pattern>
+  <pattern id="chk" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#E9DCC0"/><rect width="60" height="60" fill="#CDBB98"/><rect x="60" y="60" width="60" height="60" fill="#CDBB98"/></pattern>
+</defs>
+<g filter="url(#wob)">
+  <rect width="1920" height="560" fill="url(#tile)"/>
+  <!-- shelf with plates + cups -->
+  <rect x="160" y="150" width="420" height="20" rx="5" fill="#A8643A" class="o"/><path class="l" d="M190,170 l16,24 M550,170 l-16,24"/>
+  <g class="o" stroke-width="2.5"><ellipse cx="240" cy="110" rx="18" ry="42" fill="#FFF7E6"/><ellipse cx="290" cy="110" rx="18" ry="42" fill="#E88E5A"/><ellipse cx="340" cy="110" rx="18" ry="42" fill="#FFF7E6"/>
+  <path d="M420,150 v-44 h50 v44Z" fill="#6EC3E8"/><path d="M470,118 q20,0 20,14 q0,14 -20,14" fill="none"/><path d="M500,150 v-36 h44 v36Z" fill="#F2B84B"/></g>
+  <!-- window piece (right) -->
+  <rect x="1360" y="70" width="400" height="330" fill="#BFE2EA" class="o"/><path d="M1360,330 q80,-50 160,-10 q90,-40 240,10 V400 H1360Z" fill="#A9C79A"/><rect x="1360" y="70" width="400" height="330" fill="none" stroke="#FFF7E6" stroke-width="14"/><path d="M1560,70 V400" stroke="#FFF7E6" stroke-width="12"/><rect x="1360" y="70" width="400" height="330" class="l"/>
+  <path d="M1350,70 h420 v40 q-52,30 -105,0 q-52,30 -105,0 q-52,30 -105,0 q-52,30 -105,0Z" fill="#E4572E" class="o"/>
+  <!-- faucet -->
+  <path d="M960,520 V380 q0,-60 60,-60 q60,0 60,60 v20" fill="none" stroke="#2A1810" stroke-width="30" stroke-linecap="round"/><path d="M960,520 V380 q0,-60 60,-60 q60,0 60,60 v20" fill="none" stroke="#C9D0D6" stroke-width="20" stroke-linecap="round"/>
+  <path d="M968,500 V384" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <g class="o" stroke-width="2.5"><rect x="890" y="470" width="44" height="24" rx="8" fill="#C9D0D6"/><rect x="986" y="470" width="44" height="24" rx="8" fill="#C9D0D6"/></g>
+  <path d="M1080,420 q-4,20 0,30 q4,-10 0,-30Z" fill="#9FD8F2" class="o" stroke-width="1.8"/>
+  <!-- counter + sink -->
+  <rect x="0" y="520" width="1920" height="50" fill="#D9C3A0" class="o"/>
+  <path d="M700,528 H1220 L1200,560 H720Z" fill="#A6ABB3" class="o"/><path d="M720,536 H1200" stroke="#fff" stroke-width="4" opacity=".6"/>
+  <!-- soap + sponge -->
+  <path d="M1300,520 v-64 q0,-14 14,-14 h24 q14,0 14,14 v64Z" fill="#8FC9A0" class="o"/><path d="M1318,442 v-16 h16 v16 M1326,426 h18" class="l"/>
+  <rect x="1380" y="490" width="70" height="30" rx="8" fill="#F2C94C" class="o"/><rect x="1380" y="490" width="70" height="10" rx="4" fill="#6E9A3A"/>
+  <!-- cabinets -->
+  <rect x="0" y="570" width="1920" height="370" fill="#6F9A86" class="o"/>
+  <rect x="320" y="570" width="320" height="360" rx="6" fill="#6F9A86" class="o"/><rect x="344" y="594" width="272" height="312" rx="6" fill="none" class="t" opacity=".55"/><rect x="584" y="716" width="14" height="56" rx="6" fill="#C9963F" class="o" stroke-width="2"/>
+  <rect x="960" y="570" width="320" height="360" rx="6" fill="#6F9A86" class="o"/><rect x="984" y="594" width="272" height="312" rx="6" fill="none" class="t" opacity=".55"/><rect x="984" y="716" width="14" height="56" rx="6" fill="#C9963F" class="o" stroke-width="2"/>
+  <rect x="1280" y="570" width="320" height="170" rx="6" fill="#6F9A86" class="o"/><rect x="1280" y="760" width="320" height="170" rx="6" fill="#6F9A86" class="o"/><rect x="1400" y="640" width="80" height="14" rx="6" fill="#C9963F" class="o" stroke-width="2"/><rect x="1400" y="830" width="80" height="14" rx="6" fill="#C9963F" class="o" stroke-width="2"/>
+  <rect x="640" y="570" width="320" height="360" rx="6" fill="#6F9A86" class="o"/><rect x="664" y="594" width="272" height="312" rx="6" fill="none" class="t" opacity=".55"/>
+       <rect x="922" y="716" width="14" height="56" rx="6" fill="#C9963F" class="o" stroke-width="2"/>
+  <!-- floor -->
+  <rect x="0" y="940" width="1920" height="140" fill="url(#chk)"/><path class="l" d="M0,940 H1920"/><rect x="0" y="940" width="1920" height="22" class="s"/>
+</g>
+<rect width="1920" height="1080" filter="url(#grain)"/><rect width="1920" height="1080" fill="url(#vig)"/>
+</svg>

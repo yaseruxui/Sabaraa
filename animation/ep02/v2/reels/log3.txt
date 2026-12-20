@@ -1,0 +1,7 @@
+worker 0 frame 594
+worker 1 frame 595
+worker 3 frame 597
+worker 2 frame 596
+worker 4 frame 598
+worker 5 frame 599
+frames 924 in 32s

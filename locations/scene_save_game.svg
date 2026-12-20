@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <filter id="wob" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0.16  0 0 0 0 0.09  0 0 0 0 0.06  0 0 0 0.07 0"/></filter>
+  <radialGradient id="vig" cx="50%" cy="48%" r="75%"><stop offset="60%" stop-color="#2A1810" stop-opacity="0"/><stop offset="100%" stop-color="#2A1810" stop-opacity="0.5"/></radialGradient>
+  <style>
+    .o{stroke:#2A1810;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+    .l{fill:none;stroke:#2A1810;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .t{fill:none;stroke:#2A1810;stroke-width:1.8;stroke-linecap:round;opacity:.35}
+    .s{fill:#2A1810;opacity:.16}
+    .txt{font-family:Segoe UI,Tahoma,sans-serif;font-weight:800}
+  </style>
+  <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="3" fill="#000" opacity=".22"/></pattern>
+</defs>
+<rect width="1920" height="1080" fill="#2B2340"/>
+<g filter="url(#wob)">
+  <rect x="460" y="200" width="1000" height="640" rx="24" fill="#11131F" class="o" stroke-width="6"/>
+  <rect x="490" y="230" width="940" height="580" rx="10" fill="none" stroke="#6FB25C" stroke-width="6" stroke-dasharray="24 10"/>
+  <text x="960" y="430" font-family="Consolas, Courier New, monospace" font-weight="900" font-size="120" text-anchor="middle" fill="#FFFFFF">Save Game?</text>
+  <rect id="sg_btn" x="610" y="540" width="300" height="120" rx="14" fill="#6FB25C" class="o"/><text class="txt" x="760" y="622" font-size="64" text-anchor="middle" fill="#2A1810">&#x202B;حفظ&#x202C;</text>
+  <rect x="1010" y="540" width="300" height="120" rx="14" fill="#3A3A50" class="o"/><text class="txt" x="1160" y="622" font-size="64" text-anchor="middle" fill="#9AA0C0">&#x202B;لا&#x202C;</text>
+  <path id="sg_cur" d="M560,600 l40,-26 v52Z" fill="#FFD23F" class="o"/>
+  <g id="sg_bar" fill="#6FB25C"><rect x="520" y="740" width="40" height="40"/><rect x="570" y="740" width="40" height="40"/><rect x="620" y="740" width="40" height="40"/><rect x="670" y="740" width="40" height="40" opacity=".4"/></g>
+</g>
+<rect width="1920" height="1080" fill="url(#scan)"/>
+<rect width="1920" height="1080" filter="url(#grain)"/><rect width="1920" height="1080" fill="url(#vig)"/>
+</svg>

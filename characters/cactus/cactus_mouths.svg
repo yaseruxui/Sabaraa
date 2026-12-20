@@ -54,9 +54,9 @@
 <rect x="20" y="820" width="373" height="385" rx="22"/><rect x="413" y="820" width="373" height="385" rx="22"/><rect x="806" y="820" width="373" height="385" rx="22"/>
 </g>
 <g font-family="Segoe UI, Tahoma, sans-serif" font-size="26" fill="#5A3A28" text-anchor="middle">
-<text x="206" y="390">صمت (Rest)</text><text x="600" y="390">آ  ا  ح  ع (A / I)</text><text x="993" y="390">إ  ي (E)</text>
-<text x="206" y="790">أو (O)</text><text x="600" y="790">و  ُ (U / W)</text><text x="993" y="790">م  ب (M / B / P)</text>
-<text x="206" y="1190">ف (F / V)</text><text x="600" y="1190">ل  ث  ذ (L / Th)</text><text x="993" y="1190">س  ز  ت  د (S / T)</text>
+<text x="206" y="390">&#x202B;صمت (Rest)&#x202C;</text><text x="600" y="390">&#x202B;آ  ا  ح  ع (A / I)&#x202C;</text><text x="993" y="390">&#x202B;إ  ي (E)&#x202C;</text>
+<text x="206" y="790">&#x202B;أو (O)&#x202C;</text><text x="600" y="790">&#x202B;و  ُ (U / W)&#x202C;</text><text x="993" y="790">&#x202B;م  ب (M / B / P)&#x202C;</text>
+<text x="206" y="1190">&#x202B;ف (F / V)&#x202C;</text><text x="600" y="1190">&#x202B;ل  ث  ذ (L / Th)&#x202C;</text><text x="993" y="1190">&#x202B;س  ز  ت  د (S / T)&#x202C;</text>
 </g>
 <g stroke-linecap="round" stroke-linejoin="round" stroke="#2A1810">
 

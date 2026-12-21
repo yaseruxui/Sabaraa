@@ -105,7 +105,7 @@ Object.assign(SC, {
       const hh = Math.max(0, 2 - 2 * k);
       w += G(1560, 230, 1, Rc('#2B2B33', -170, -70, 340, 140, 20) + `<text x="0" y="30" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="80" fill="#FF5A4A">${'0' + Math.floor(hh)}:${String(Math.floor((hh % 1) * 60)).padStart(2, '0')}</text>`);
       if (cosmic) w += TAG(960, 160, lin(k, 0.25, 0.32), 'الحدث الكوني العظيم', 64, '#FFE15A');
-      return camAt(w, 960, 540, cosmic ? 1.15 : 1.05, cosmic ? Math.sin(t * 2) * 3 : 0);
+      return camAt(w, 960, 540, cosmic ? 1.15 : 1.05, cosmic ? Math.sin(t * 2) * 3 : 0) + FLASH(t, AT('f4') + (END('f4') - AT('f4')) * 0.25, 0.2, '#FFFFFF', 0.7);
     }
     // proud: «طب ما أنا شاطر أهو!»
     let w = ROOM2(t, { night: 1 }) + DESK(760, 760) + PROP('p_laptop', 760, 700, 0.9);

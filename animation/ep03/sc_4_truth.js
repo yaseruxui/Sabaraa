@@ -27,7 +27,7 @@ Object.assign(SC, {
       const sleepy = wh && FR(t, 'a5') > 0.2 + j * 0.12;
       const tagK = lin(k3, j * 0.12, j * 0.12 + 0.08);
       w += RG(who, { x: 420 + j * 360, y: 900, s: 1.15, lean: sleepy ? 8 + Math.sin(t * 2 + j) * 3 : 0, arms: { l: [14, 8], r: [14, 8] }, head: { face: sleepy ? (who === 'cactus' ? 'fDroop' : 'fHappy') : FACE4[who], over: who === 'falafel' ? SHADES : '', rot: sleepy ? 12 : 0 } });
-      w += TAG(420 + j * 360, 255, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 40, TYPES[j].col, '#FFFFFF', 0);
+      w += TAG(420 + j * 360, 255, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 34, TYPES[j].col, '#FFFFFF', 0);
       if (sleepy) w += ZZZ(470 + j * 360, 330, t + j);
     });
     if (spray) { // the spray rises from behind the line, waving
@@ -63,9 +63,9 @@ Object.assign(SC, {
     const d2 = AT('d2'), many = t > d2 + (END('d2') - d2) * 0.45;
     let w = PL.kitchen(t);
     if (!many) w += E('#FFFFFF', 960, 640, 120, 22) + E('#E8EEF0', 960, 636, 70, 12, 'stroke="none"');
-    else w += G(960, 700 - 380 * 1.3 * ob(lin(t, d2 + (END('d2') - d2) * 0.45, d2 + (END('d2') - d2) * 0.6)) + 380 * 1.3, 1.3, `<use href="#p_dish_tower"/>`);
+    else { const gk = ob(lin(t, d2 + (END('d2') - d2) * 0.45, d2 + (END('d2') - d2) * 0.58)); w += G(960, 745, 1, `<g transform="scale(1.6 ${f2(1.6 * gk)}) translate(0 -260)"><use href="#p_dish_tower"/></g>`) + TAG(1180, 120, lin(t, d2 + (END('d2') - d2) * 0.6, d2 + (END('d2') - d2) * 0.68), '!!', 70, '#C8433A', '#FFFFFF', 8); }
     w += RG('cactus', { x: 1500, y: 1000, s: 1.2, flip: 1, arms: { l: [14, 8], r: [many ? 140 : 50, 8] }, head: { face: many ? 'fShock' : 'fSmug', talk: talk() } });
-    return camAt(w, 1080, many ? 420 : 560, many ? 1.0 : 1.3);
+    return camAt(w, 1080, many ? 380 : 560, many ? 0.9 : 1.3) + FLASH(t, d2 + (END('d2') - d2) * 0.45, 0.15, '#FFFFFF', 0.5);
   },
   alert(t) {
     let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="${Math.sin(t * 10) > 0 ? '#C8433A' : '#8E2A22'}"/>` + PROP('p_alert_screen', 760, 500, 1.6);
@@ -76,10 +76,11 @@ Object.assign(SC, {
     const r2 = AT('r2'), r3 = AT('r3');
     let w = PL.sink(t);
     const offer = t > r2 + (END('r2') - r2) * 0.5;
-    w += RG('spray', { x: 780, y: 860, s: 1.35, sit: 40, arms: { l: [offer ? 80 : 30, 20], r: [offer ? 80 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
+    const bob = Math.sin(t * 3) * (offer ? 6 : 2);
+    w += RG('spray', { x: 780, y: 860 + bob, s: 1.35, sit: 40, lean: offer ? 6 + Math.sin(t * 2) * 3 : -4, arms: { l: [offer ? 80 + Math.sin(t * 4) * 6 : 30, 20], r: [offer ? 80 + Math.sin(t * 4) * 6 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, holdRot: { r: Math.sin(t * 3) * 6 }, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
     let top = '';
-    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'التعب'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 830, ob(p), `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
-    return camAt(w, t > r3 - 0.2 ? 900 : 860, t > r3 - 0.2 ? 640 : 560, t > r3 - 0.2 ? 1.25 : 1.3) + (top ? `<rect y="600" width="1920" height="480" fill="#000" opacity="0.25"/>` + top : '');
+    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'مجهود البداية'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 790, ob(p) * 0.92, `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
+    return camAt(w, 860, t > r3 - 0.2 ? 330 : 520, t > r3 - 0.2 ? 0.95 : 1.15) + (top ? `<rect y="560" width="1920" height="520" fill="#000" opacity="0.3"/>` + top : '');
   },
   truth(t) { // calm, warm, close
     const r5 = AT('r5'), k = FR(t, 'r5');

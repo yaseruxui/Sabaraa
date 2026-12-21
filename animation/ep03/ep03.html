@@ -438,7 +438,7 @@ html,body{margin:0;background:#000;overflow:hidden}svg#v{display:block}</style><
 <text x="0" y="-90" text-anchor="middle" style="font-family:GS;font-size:30px;font-weight:700;fill:#F6F1E1">قانون الشغلانة</text>
 <text x="0" y="-30" text-anchor="middle" style="font-family:GS;font-size:24px;font-weight:700;fill:#F6F1E1">ساعة شغل + أسبوع تأجيل = ؟</text>
 <path d="M-140,10 H140" stroke="#F6F1E1" stroke-width="2" stroke-dasharray="10 8" opacity=".6"/>
-<text x="0" y="70" text-anchor="middle" style="font-family:GS;font-size:30px;font-weight:700;fill:#FFD23F">أسبوع وساعة</text>
+<text x="0" y="70" text-anchor="middle" style="font-family:GS;font-size:30px;font-weight:700;fill:#FFD23F">ساعة + أسبوع ضمير</text>
 <path d="M-150,190 V140 M150,190 V140" stroke="#8B5A3C" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
 <g id="p_guilt_mountain"><g><ellipse cx="0" cy="150" rx="200" ry="26" fill="#2A1810" opacity=".16"/>
 <path d="M-200,140 L-60,-150 L-10,-60 L40,-170 L200,140Z" fill="#8E8A9E" stroke="#2A1810" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
@@ -909,7 +909,7 @@ const LINES = [
   ['e1', 'egg', 'النوع التاني: الخايف.', 1.6],
   ['e2', 'egg', 'هتعرف إنك منهم لو عندك امتحان بعد أسبوعين...', 0.5],
   ['e3', 'egg', 'أول أسبوع تقول: لسه بدري.', 0.4],
-  ['e4', 'egg', 'وتاني أسبوع تقول: خلاص فات الأوان، مفيش فايدة. ومفيش في رزنامتك يوم اسمه النهارده.', 0.6],
+  ['e4', 'egg', 'والأسبوع اللي بعده تقول: خلاص فات الأوان، مفيش فايدة. ومفيش في رزنامتك يوم اسمه النهارده.', 0.6],
   ['e5', 'egg', 'وإنت مش مستهتر. إنت خايف. خايف تبدأ وتطلع مش كويس...', 0.7],
   ['e6', 'egg', 'فقررت متبدأش خالص. وكده محدش هيعرف. عبقري.', 0.3],
   ['c1', 'ice', 'النوع التالت: بتاع التعديلات.', 1.8],
@@ -931,15 +931,15 @@ const LINES = [
   ['a3', 'lineup', 'المخطِّط، والخايف، وبتاع التعديلات، والرايق. أنواع مختلفة، بس كلهم عندهم نفس المشكلة.', 0.7],
   ['a4', 'lineup', 'الصوت ده. اللي بيوشوش كل واحد فيهم بكل حنية:', 0.6],
   ['a5', 'lineup', 'بكرة... بكرة هتبقى فايق... النهارده ريّح.', 0.4, 3.6],
-  ['l1', 'law', 'وده اللي بيعمله فيك، بالعلم: قانون الشغلانة.', 1.0],
-  ['l2', 'law', 'أي شغلانة بتاخد ساعة، لو أجّلتها أسبوع، هتاخد أسبوع وساعة.', 0.4],
+  ['l1', 'law', 'وده اللي بيعمله فيك، وليه قانون كمان: قانون الشغلانة.', 1.0],
+  ['l2', 'law', 'أي شغلانة بتاخد ساعة، لو أجّلتها أسبوع، مش هتاخد ساعة. هتاخد...', 0.4],
   ['l3', 'law', 'ساعة شغل... وأسبوع تأنيب ضمير.', 0.6],
   ['d1', 'dish', 'ومش بس كده. الشغلانة المتأجّلة زي طبق في الحوض.', 0.8],
   ['d2', 'dish', 'طبق واحد عادي... بس بيجيب صحابه.', 0.4],
   ['r1', 'alert', 'والحقيقة الصادمة بقى، واللي قلبه ضعيف يغمّض...', 1.2],
   ['r2', 'sink', 'البخّاخ مش عايز يأذيك. هو عايز يريّحك من إحساس مضايقك:', 0.8],
-  ['r3', 'sink', 'المخطِّط بيهرب من الملل، والخايف من الفشل، وبتاع التعديلات من كلام الناس، والرايق من التعب.', 0.3],
-  ['r4', 'truth', 'يعني إنت مش كسلان يا صاحبي. إنت بتهرب من إحساس.', 0.9],
+  ['r3', 'sink', 'المخطِّط بيهرب من الملل، والخايف من الفشل، وبتاع التعديلات من كلام الناس، والرايق من مجهود إنه يبدأ.', 0.3],
+  ['r4', 'truth', 'يعني إنت غالبًا مش كسلان يا صاحبي. إنت بتهرب من إحساس.', 0.9],
   ['r5', 'truth', 'والإحساس ده بيستناك بكرة برضه... بس بيبقى أتقل.', 0.5],
   ['k0', 'tips', 'وعشان كل واحد فيكم مختلف، كل واحد ليه نصيحة على مقاسه.', 1.2],
   ['k1', 'tip1', 'لو إنت المخطِّط: بلاش خطة أسبوع. اكتب أول خطوة بس، وتكون صغيرة أوي. مش أذاكر. لأ: أفتح الكتاب صفحة اتناشر.', 0.8],
@@ -948,7 +948,7 @@ const LINES = [
   ['k4', 'tip4', 'ولو إنت الرايق: قسّم الشغلانة على الأيام، كور صغيرة كل يوم، مش كورة واحدة قد البطيخة في آخر ليلة.', 0.8],
   ['n1', 'end', 'التأجيل زي السلف يا صاحبي. بتاخد راحة النهارده... وبترجّعها بكرة بفوايدها.', 1.2],
   ['n2', 'end', 'أنا قلتلك، وإنت براحتك.', 0.5],
-  ['n3', 'end', 'ودلوقتي قولّي في الكومنتات: إنت رقم كام؟', 0.8],
+  ['n3', 'end', 'ودلوقتي قولّي في الكومنتات: إنت رقم كام؟ واحكيلي آخر حاجة أجّلتها.', 0.8],
   ['n4', 'end', 'أنا رقم واحد، وبقالي سنة مش برد على خالتي.', 0.4],
   ['n5', 'aunt', 'لأ خلاص، رديت عليها.', 0.6],
   ['n6', 'aunt', 'وهسمع الفويس... بكرة.', 2.4],
@@ -972,7 +972,7 @@ const est = txt => {
 };
 // pace: the gaps written in lines.js were too long (the episode dragged). Every gap is cut to 40%,
 // except the few that carry a visual beat (title card, the falafel lifting his glasses, the slow look at the camera).
-const PACE = 0.4, KEEP = { p1: 2.6, f2: 1.0, n6: 2.8, c5: 0.8, h3: 0.3 };
+const PACE = 0.4, KEEP = { p1: 3.0, f2: 1.0, n6: 2.8, c5: 0.8, h3: 0.3 };
 const gapOf = (id, g) => KEEP[id] != null ? KEEP[id] : Math.max(0.12, +(g * PACE).toFixed(2));
 let tt = 0, fileT = 0;
 const CLIPS = [], SCENES = [];
@@ -987,7 +987,7 @@ for (let [id, scene, text, gap, e] of LN) {
   tt += b - a;
 }
 SCENES[0][0] = 0;
-const DUR = +(tt + 8).toFixed(2); // end card after the last line
+const DUR = +(tt + 12.6).toFixed(2); // end card (12s: room for YouTube end-screen elements) after the last line
 const CI = {}; CLIPS.forEach((c, i) => CI[c.id] = i);
 // sound effects: [kind, time]. Times come from the scene beats (see scene.js BEATS) and are filled by audio.js.
 if (typeof module !== 'undefined') module.exports = { CLIPS, SCENES, DUR, CI, est };
@@ -1238,7 +1238,7 @@ Object.assign(SC, {
       return camAt(w, lerp(820, 1100, k), lerp(430, 560, k), lerp(1.3, 1.05, k));
     }
     if (t < i3 - 0.3) // «وإنت واحد منهم» pointing at the viewer
-      return TALK(t, { face: t > i2 + 1.6 ? 'fWink' : 'fSmug', arms: { l: [14, 8], r: [lerp(14, 115, seg(t, i2 + 0.8, i2 + 1.3)), -14, 40] }, z: lerp(1, 1.15, lin(t, i2, i3)) });
+      return TALK(t, { face: t > i2 + 1.6 ? 'fWink' : 'fSmug', arms: { l: [14, 8], r: [lerp(14, 115, seg(t, i2 + 0.8, i2 + 1.3)), -14, 40] }, z: lerp(1, 1.05, lin(t, i2, i3)) + 0.22 * ob(lin(t, i2 + (END('i2') - i2) * 0.55, i2 + (END('i2') - i2) * 0.65)), cy: lerp(560, 470, seg(t, i2 + (END('i2') - i2) * 0.55, i2 + (END('i2') - i2) * 0.65)) });
     if (t < i4 - 0.2) { // 4 cards flip on the table; card 3 stays face-down with a glowing «?»
       let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#A8673A"/>` + [...Array(14)].map((_, j) => L(`M-400,${j * 90} Q960,${j * 90 + 20} 2400,${j * 90}`, 4, '#956036')).join('');
       [0, 1, 2, 3].forEach(j => {
@@ -1470,7 +1470,7 @@ Object.assign(SC, {
       const hh = Math.max(0, 2 - 2 * k);
       w += G(1560, 230, 1, Rc('#2B2B33', -170, -70, 340, 140, 20) + `<text x="0" y="30" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="80" fill="#FF5A4A">${'0' + Math.floor(hh)}:${String(Math.floor((hh % 1) * 60)).padStart(2, '0')}</text>`);
       if (cosmic) w += TAG(960, 160, lin(k, 0.25, 0.32), 'الحدث الكوني العظيم', 64, '#FFE15A');
-      return camAt(w, 960, 540, cosmic ? 1.15 : 1.05, cosmic ? Math.sin(t * 2) * 3 : 0);
+      return camAt(w, 960, 540, cosmic ? 1.15 : 1.05, cosmic ? Math.sin(t * 2) * 3 : 0) + FLASH(t, AT('f4') + (END('f4') - AT('f4')) * 0.25, 0.2, '#FFFFFF', 0.7);
     }
     // proud: «طب ما أنا شاطر أهو!»
     let w = ROOM2(t, { night: 1 }) + DESK(760, 760) + PROP('p_laptop', 760, 700, 0.9);
@@ -1512,7 +1512,7 @@ Object.assign(SC, {
       const sleepy = wh && FR(t, 'a5') > 0.2 + j * 0.12;
       const tagK = lin(k3, j * 0.12, j * 0.12 + 0.08);
       w += RG(who, { x: 420 + j * 360, y: 900, s: 1.15, lean: sleepy ? 8 + Math.sin(t * 2 + j) * 3 : 0, arms: { l: [14, 8], r: [14, 8] }, head: { face: sleepy ? (who === 'cactus' ? 'fDroop' : 'fHappy') : FACE4[who], over: who === 'falafel' ? SHADES : '', rot: sleepy ? 12 : 0 } });
-      w += TAG(420 + j * 360, 255, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 40, TYPES[j].col, '#FFFFFF', 0);
+      w += TAG(420 + j * 360, 255, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 34, TYPES[j].col, '#FFFFFF', 0);
       if (sleepy) w += ZZZ(470 + j * 360, 330, t + j);
     });
     if (spray) { // the spray rises from behind the line, waving
@@ -1548,9 +1548,9 @@ Object.assign(SC, {
     const d2 = AT('d2'), many = t > d2 + (END('d2') - d2) * 0.45;
     let w = PL.kitchen(t);
     if (!many) w += E('#FFFFFF', 960, 640, 120, 22) + E('#E8EEF0', 960, 636, 70, 12, 'stroke="none"');
-    else w += G(960, 700 - 380 * 1.3 * ob(lin(t, d2 + (END('d2') - d2) * 0.45, d2 + (END('d2') - d2) * 0.6)) + 380 * 1.3, 1.3, `<use href="#p_dish_tower"/>`);
+    else { const gk = ob(lin(t, d2 + (END('d2') - d2) * 0.45, d2 + (END('d2') - d2) * 0.58)); w += G(960, 745, 1, `<g transform="scale(1.6 ${f2(1.6 * gk)}) translate(0 -260)"><use href="#p_dish_tower"/></g>`) + TAG(1180, 120, lin(t, d2 + (END('d2') - d2) * 0.6, d2 + (END('d2') - d2) * 0.68), '!!', 70, '#C8433A', '#FFFFFF', 8); }
     w += RG('cactus', { x: 1500, y: 1000, s: 1.2, flip: 1, arms: { l: [14, 8], r: [many ? 140 : 50, 8] }, head: { face: many ? 'fShock' : 'fSmug', talk: talk() } });
-    return camAt(w, 1080, many ? 420 : 560, many ? 1.0 : 1.3);
+    return camAt(w, 1080, many ? 380 : 560, many ? 0.9 : 1.3) + FLASH(t, d2 + (END('d2') - d2) * 0.45, 0.15, '#FFFFFF', 0.5);
   },
   alert(t) {
     let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="${Math.sin(t * 10) > 0 ? '#C8433A' : '#8E2A22'}"/>` + PROP('p_alert_screen', 760, 500, 1.6);
@@ -1561,10 +1561,11 @@ Object.assign(SC, {
     const r2 = AT('r2'), r3 = AT('r3');
     let w = PL.sink(t);
     const offer = t > r2 + (END('r2') - r2) * 0.5;
-    w += RG('spray', { x: 780, y: 860, s: 1.35, sit: 40, arms: { l: [offer ? 80 : 30, 20], r: [offer ? 80 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
+    const bob = Math.sin(t * 3) * (offer ? 6 : 2);
+    w += RG('spray', { x: 780, y: 860 + bob, s: 1.35, sit: 40, lean: offer ? 6 + Math.sin(t * 2) * 3 : -4, arms: { l: [offer ? 80 + Math.sin(t * 4) * 6 : 30, 20], r: [offer ? 80 + Math.sin(t * 4) * 6 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, holdRot: { r: Math.sin(t * 3) * 6 }, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
     let top = '';
-    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'التعب'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 830, ob(p), `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
-    return camAt(w, t > r3 - 0.2 ? 900 : 860, t > r3 - 0.2 ? 640 : 560, t > r3 - 0.2 ? 1.25 : 1.3) + (top ? `<rect y="600" width="1920" height="480" fill="#000" opacity="0.25"/>` + top : '');
+    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'مجهود البداية'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 790, ob(p) * 0.92, `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
+    return camAt(w, 860, t > r3 - 0.2 ? 330 : 520, t > r3 - 0.2 ? 0.95 : 1.15) + (top ? `<rect y="560" width="1920" height="520" fill="#000" opacity="0.3"/>` + top : '');
   },
   truth(t) { // calm, warm, close
     const r5 = AT('r5'), k = FR(t, 'r5');
@@ -1635,7 +1636,7 @@ Object.assign(SC, {
     let w = PL.living(t, { noCal: 1 });
     [0, 1, 2, 3].forEach(j => { w += G(330 + j * 420, 420, 0.75 * ob(lin(t, n3 + j * 0.2, n3 + 0.3 + j * 0.2)) * (t > n4 && j === 0 ? 1.15 : 1), CARD(j), (j - 1.5) * 3); });
     w += RG('cactus', { x: 330, y: 1060, s: 1.0, arms: { l: [14, 8], r: [t > n4 ? 160 : 14, -10, 40] }, head: { face: t > n4 ? 'fHappy' : 'fSmug', talk: talk() } });
-    return camAt(w, 960, 540, 1) + TAG(960, 960, lin(t, n3 + 1, n3 + 1.3), 'قولّي في الكومنتات', 56, '#FFE15A');
+    return camAt(w, 960, 540, 1) + TAG(960, 900, lin(t, n3 + 0.6, n3 + 0.9), 'إنت رقم كام؟', 72, '#FFE15A', INK, -2) + TAG(1500, 1010, lin(t, n3 + 1.6, n3 + 1.9), 'قولّي في الكومنتات', 44, '#FFFFFF', INK, 0);
   },
   aunt(t) {
     const n5 = AT('n5'), n6 = AT('n6');
@@ -1650,7 +1651,7 @@ Object.assign(SC, {
     // she looks at the phone, then slowly at the camera: «...بكرة»
     const k = FR(t, 'n6'), look = seg(t, n6 - 0.9, n6 - 0.1);
     let s = TALK(t, { face: look > 0.5 ? 'fDroop' : 'fShock', z: 1.3, cy: 460, rot: lerp(18, 0, look), arms: { l: [14, 8], r: [70, 20] }, hold: { r: PHONE_S() }, holdS: 0.3 });
-    if (k > 0.75) s += `<g>${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
+    if (k > 0.7) s += `<g opacity="${f2(lin(k, 0.7, 0.85))}">${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
     return s;
   },
   bye(t) {
@@ -1673,15 +1674,20 @@ function render(t) {
   if (location.search.includes('subs')) { const c = CLIPS.find(c => t >= c.at && t < c.at + c.b - c.a + 0.3); if (c) s += `<rect x="0" y="960" width="1920" height="120" fill="#000" opacity="0.55"/>` + TX(c.text, 960, 1040, 50, '#FFFFFF'); }
   document.getElementById('v').innerHTML = VIG + '<defs><clipPath id="eyeClip"><rect x="-80" y="-280" width="160" height="103"/></clipPath></defs>' + s;
 }
-function ENDCARD(T) {
-  let s = `<rect width="1920" height="1080" fill="#2F6E4E"/>`;
+function ENDCARD(T) { // leaves clear spots for YouTube's end-screen elements: a video box (left) and the subscribe circle (on the logo)
+  let s = `<rect width="1920" height="1080" fill="#2F6E4E"/>` + [...Array(8)].map((_, j) => `<circle cx="${(j * 271) % 1920}" cy="${(j * 397) % 1080}" r="${60 + (j % 4) * 40}" fill="#3E8A62" opacity="0.45"/>`).join('');
   const k = ob(cl(T / 0.5)), pop = d => ob(cl((T - d) / 0.35));
   s += `<g transform="translate(960 540) scale(${f2(k)}) translate(-960 -540)">`;
-  s += TXa('تابعنا', 960, 200, 76, '#FFF4D6', 10, INK);
-  s += `<defs><clipPath id="logoClip"><circle cx="960" cy="440" r="150"/></clipPath></defs><circle cx="960" cy="440" r="160" fill="#FFF4D6" stroke="${INK}" stroke-width="8"/><image href="${LOGO_PNG}" x="810" y="290" width="300" height="300" clip-path="url(#logoClip)"/>`;
-  s += SOCIAL('yt', 750, 720, 0.6 * pop(0.4)) + SOCIAL('fb', 890, 720, 0.6 * pop(0.55)) + SOCIAL('ig', 1030, 720, 0.6 * pop(0.7)) + SOCIAL('tt', 1170, 720, 0.6 * pop(0.85));
-  s += `<g opacity="${f2(pop(1))}"><text x="960" y="860" text-anchor="middle" direction="ltr" font-family="Arial Rounded MT Bold, Arial" font-weight="bold" font-size="48" fill="#FFF4D6" stroke="${INK}" stroke-width="8" paint-order="stroke">@sabbaraa</text></g>`;
-  s += RG('cactus', { x: 1560, y: 1000, s: 1.1, arms: { l: [20, 8], r: [150 + Math.sin(T * 8) * 20, -10, 40] }, head: { face: 'fHappy' } });
+  // video slot (YouTube places the suggested video here, 16:9)
+  s += TXa('شوف كمان', 620, 210, 64, '#FFF4D6', 10, INK);
+  s += `<rect x="190" y="270" width="860" height="484" rx="24" fill="#24563D" stroke="#FFF4D6" stroke-width="6" stroke-dasharray="22 16"/>`;
+  // subscribe slot: the logo circle
+  s += TXa('اشترك', 1480, 210, 64, '#FFF4D6', 10, INK);
+  s += `<defs><clipPath id="logoClip"><circle cx="1480" cy="470" r="170"/></clipPath></defs><circle cx="1480" cy="470" r="182" fill="#FFF4D6" stroke="${INK}" stroke-width="8"/><image href="${LOGO_PNG}" x="1310" y="300" width="340" height="340" clip-path="url(#logoClip)"/>`;
+  // small socials + handle at the bottom, away from the slots
+  s += SOCIAL('yt', 760, 920, 0.4 * pop(0.4)) + SOCIAL('fb', 860, 920, 0.4 * pop(0.5)) + SOCIAL('ig', 960, 920, 0.4 * pop(0.6)) + SOCIAL('tt', 1060, 920, 0.4 * pop(0.7));
+  s += `<g opacity="${f2(pop(0.9))}"><text x="1300" y="938" text-anchor="middle" direction="ltr" font-family="Arial Rounded MT Bold, Arial" font-weight="bold" font-size="42" fill="#FFF4D6" stroke="${INK}" stroke-width="7" paint-order="stroke">@sabbaraa</text></g>`;
+  s += RG('cactus', { x: 1790, y: 1060, s: 0.75, arms: { l: [20, 8], r: [150 + Math.sin(T * 8) * 20, -10, 40] }, head: { face: 'fHappy' } });
   s += `</g>`;
   return s;
 }

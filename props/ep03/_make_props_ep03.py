@@ -201,7 +201,7 @@ board=f'''{shadow(200,190)}
 {T(0,-90,0,"قانون الشغلانة",30,"#F6F1E1")}
 {T(0,-30,0,"ساعة شغل + أسبوع تأجيل = ؟",24,"#F6F1E1")}
 <path d="M-140,10 H140" stroke="#F6F1E1" stroke-width="2" stroke-dasharray="10 8" opacity=".6"/>
-{T(0,70,0,"أسبوع وساعة",30,"#FFD23F")}
+{T(0,70,0,"ساعة + أسبوع ضمير",30,"#FFD23F")}
 <path class="l" d="M-150,190 V140 M150,190 V140" stroke="#8B5A3C" stroke-width="10"/>'''
 guilt=f'''{shadow(200,150)}
 <path d="M-200,140 L-60,-150 L-10,-60 L40,-170 L200,140Z" fill="#8E8A9E" class="o"/>

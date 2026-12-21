@@ -59,7 +59,7 @@ Object.assign(SC, {
     let w = PL.living(t, { noCal: 1 });
     [0, 1, 2, 3].forEach(j => { w += G(330 + j * 420, 420, 0.75 * ob(lin(t, n3 + j * 0.2, n3 + 0.3 + j * 0.2)) * (t > n4 && j === 0 ? 1.15 : 1), CARD(j), (j - 1.5) * 3); });
     w += RG('cactus', { x: 330, y: 1060, s: 1.0, arms: { l: [14, 8], r: [t > n4 ? 160 : 14, -10, 40] }, head: { face: t > n4 ? 'fHappy' : 'fSmug', talk: talk() } });
-    return camAt(w, 960, 540, 1) + TAG(960, 960, lin(t, n3 + 1, n3 + 1.3), 'قولّي في الكومنتات', 56, '#FFE15A');
+    return camAt(w, 960, 540, 1) + TAG(960, 900, lin(t, n3 + 0.6, n3 + 0.9), 'إنت رقم كام؟', 72, '#FFE15A', INK, -2) + TAG(1500, 1010, lin(t, n3 + 1.6, n3 + 1.9), 'قولّي في الكومنتات', 44, '#FFFFFF', INK, 0);
   },
   aunt(t) {
     const n5 = AT('n5'), n6 = AT('n6');
@@ -74,7 +74,7 @@ Object.assign(SC, {
     // she looks at the phone, then slowly at the camera: «...بكرة»
     const k = FR(t, 'n6'), look = seg(t, n6 - 0.9, n6 - 0.1);
     let s = TALK(t, { face: look > 0.5 ? 'fDroop' : 'fShock', z: 1.3, cy: 460, rot: lerp(18, 0, look), arms: { l: [14, 8], r: [70, 20] }, hold: { r: PHONE_S() }, holdS: 0.3 });
-    if (k > 0.75) s += `<g>${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
+    if (k > 0.7) s += `<g opacity="${f2(lin(k, 0.7, 0.85))}">${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
     return s;
   },
   bye(t) {

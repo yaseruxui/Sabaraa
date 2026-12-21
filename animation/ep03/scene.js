@@ -10,15 +10,20 @@ function render(t) {
   if (location.search.includes('subs')) { const c = CLIPS.find(c => t >= c.at && t < c.at + c.b - c.a + 0.3); if (c) s += `<rect x="0" y="960" width="1920" height="120" fill="#000" opacity="0.55"/>` + TX(c.text, 960, 1040, 50, '#FFFFFF'); }
   document.getElementById('v').innerHTML = VIG + '<defs><clipPath id="eyeClip"><rect x="-80" y="-280" width="160" height="103"/></clipPath></defs>' + s;
 }
-function ENDCARD(T) {
-  let s = `<rect width="1920" height="1080" fill="#2F6E4E"/>`;
+function ENDCARD(T) { // leaves clear spots for YouTube's end-screen elements: a video box (left) and the subscribe circle (on the logo)
+  let s = `<rect width="1920" height="1080" fill="#2F6E4E"/>` + [...Array(8)].map((_, j) => `<circle cx="${(j * 271) % 1920}" cy="${(j * 397) % 1080}" r="${60 + (j % 4) * 40}" fill="#3E8A62" opacity="0.45"/>`).join('');
   const k = ob(cl(T / 0.5)), pop = d => ob(cl((T - d) / 0.35));
   s += `<g transform="translate(960 540) scale(${f2(k)}) translate(-960 -540)">`;
-  s += TXa('تابعنا', 960, 200, 76, '#FFF4D6', 10, INK);
-  s += `<defs><clipPath id="logoClip"><circle cx="960" cy="440" r="150"/></clipPath></defs><circle cx="960" cy="440" r="160" fill="#FFF4D6" stroke="${INK}" stroke-width="8"/><image href="${LOGO_PNG}" x="810" y="290" width="300" height="300" clip-path="url(#logoClip)"/>`;
-  s += SOCIAL('yt', 750, 720, 0.6 * pop(0.4)) + SOCIAL('fb', 890, 720, 0.6 * pop(0.55)) + SOCIAL('ig', 1030, 720, 0.6 * pop(0.7)) + SOCIAL('tt', 1170, 720, 0.6 * pop(0.85));
-  s += `<g opacity="${f2(pop(1))}"><text x="960" y="860" text-anchor="middle" direction="ltr" font-family="Arial Rounded MT Bold, Arial" font-weight="bold" font-size="48" fill="#FFF4D6" stroke="${INK}" stroke-width="8" paint-order="stroke">@sabbaraa</text></g>`;
-  s += RG('cactus', { x: 1560, y: 1000, s: 1.1, arms: { l: [20, 8], r: [150 + Math.sin(T * 8) * 20, -10, 40] }, head: { face: 'fHappy' } });
+  // video slot (YouTube places the suggested video here, 16:9)
+  s += TXa('شوف كمان', 620, 210, 64, '#FFF4D6', 10, INK);
+  s += `<rect x="190" y="270" width="860" height="484" rx="24" fill="#24563D" stroke="#FFF4D6" stroke-width="6" stroke-dasharray="22 16"/>`;
+  // subscribe slot: the logo circle
+  s += TXa('اشترك', 1480, 210, 64, '#FFF4D6', 10, INK);
+  s += `<defs><clipPath id="logoClip"><circle cx="1480" cy="470" r="170"/></clipPath></defs><circle cx="1480" cy="470" r="182" fill="#FFF4D6" stroke="${INK}" stroke-width="8"/><image href="${LOGO_PNG}" x="1310" y="300" width="340" height="340" clip-path="url(#logoClip)"/>`;
+  // small socials + handle at the bottom, away from the slots
+  s += SOCIAL('yt', 760, 920, 0.4 * pop(0.4)) + SOCIAL('fb', 860, 920, 0.4 * pop(0.5)) + SOCIAL('ig', 960, 920, 0.4 * pop(0.6)) + SOCIAL('tt', 1060, 920, 0.4 * pop(0.7));
+  s += `<g opacity="${f2(pop(0.9))}"><text x="1300" y="938" text-anchor="middle" direction="ltr" font-family="Arial Rounded MT Bold, Arial" font-weight="bold" font-size="42" fill="#FFF4D6" stroke="${INK}" stroke-width="7" paint-order="stroke">@sabbaraa</text></g>`;
+  s += RG('cactus', { x: 1790, y: 1060, s: 0.75, arms: { l: [20, 8], r: [150 + Math.sin(T * 8) * 20, -10, 40] }, head: { face: 'fHappy' } });
   s += `</g>`;
   return s;
 }

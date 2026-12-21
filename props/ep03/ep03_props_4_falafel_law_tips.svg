@@ -35,7 +35,7 @@
 <text x="0" y="-90" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:30px;font-weight:700;fill:#F6F1E1">قانون الشغلانة</text>
 <text x="0" y="-30" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:24px;font-weight:700;fill:#F6F1E1">ساعة شغل + أسبوع تأجيل = ؟</text>
 <path d="M-140,10 H140" stroke="#F6F1E1" stroke-width="2" stroke-dasharray="10 8" opacity=".6"/>
-<text x="0" y="70" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:30px;font-weight:700;fill:#FFD23F">أسبوع وساعة</text>
+<text x="0" y="70" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:30px;font-weight:700;fill:#FFD23F">ساعة + أسبوع ضمير</text>
 <path class="l" d="M-150,190 V140 M150,190 V140" stroke="#8B5A3C" stroke-width="10"/></g></g>
 <text x="1200" y="515" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:26px;font-weight:700;fill:#2A1810">سبورة القانون</text>
 <text x="1200" y="545" text-anchor="middle" style="font-family:Segoe UI,Tahoma,sans-serif;font-size:18px;font-weight:400;fill:#2A1810;opacity:.65">قانون الشغلانة</text>

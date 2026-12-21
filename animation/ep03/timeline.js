@@ -12,7 +12,7 @@ const est = txt => {
 };
 // pace: the gaps written in lines.js were too long (the episode dragged). Every gap is cut to 40%,
 // except the few that carry a visual beat (title card, the falafel lifting his glasses, the slow look at the camera).
-const PACE = 0.4, KEEP = { p1: 2.6, f2: 1.0, n6: 2.8, c5: 0.8, h3: 0.3 };
+const PACE = 0.4, KEEP = { p1: 3.0, f2: 1.0, n6: 2.8, c5: 0.8, h3: 0.3 };
 const gapOf = (id, g) => KEEP[id] != null ? KEEP[id] : Math.max(0.12, +(g * PACE).toFixed(2));
 let tt = 0, fileT = 0;
 const CLIPS = [], SCENES = [];
@@ -27,7 +27,7 @@ for (let [id, scene, text, gap, e] of LN) {
   tt += b - a;
 }
 SCENES[0][0] = 0;
-const DUR = +(tt + 8).toFixed(2); // end card after the last line
+const DUR = +(tt + 12.6).toFixed(2); // end card (12s: room for YouTube end-screen elements) after the last line
 const CI = {}; CLIPS.forEach((c, i) => CI[c.id] = i);
 // sound effects: [kind, time]. Times come from the scene beats (see scene.js BEATS) and are filled by audio.js.
 if (typeof module !== 'undefined') module.exports = { CLIPS, SCENES, DUR, CI, est };

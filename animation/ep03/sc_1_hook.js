@@ -62,7 +62,7 @@ Object.assign(SC, {
       return camAt(w, lerp(820, 1100, k), lerp(430, 560, k), lerp(1.3, 1.05, k));
     }
     if (t < i3 - 0.3) // «وإنت واحد منهم» pointing at the viewer
-      return TALK(t, { face: t > i2 + 1.6 ? 'fWink' : 'fSmug', arms: { l: [14, 8], r: [lerp(14, 115, seg(t, i2 + 0.8, i2 + 1.3)), -14, 40] }, z: lerp(1, 1.15, lin(t, i2, i3)) });
+      return TALK(t, { face: t > i2 + 1.6 ? 'fWink' : 'fSmug', arms: { l: [14, 8], r: [lerp(14, 115, seg(t, i2 + 0.8, i2 + 1.3)), -14, 40] }, z: lerp(1, 1.05, lin(t, i2, i3)) + 0.22 * ob(lin(t, i2 + (END('i2') - i2) * 0.55, i2 + (END('i2') - i2) * 0.65)), cy: lerp(560, 470, seg(t, i2 + (END('i2') - i2) * 0.55, i2 + (END('i2') - i2) * 0.65)) });
     if (t < i4 - 0.2) { // 4 cards flip on the table; card 3 stays face-down with a glowing «?»
       let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#A8673A"/>` + [...Array(14)].map((_, j) => L(`M-400,${j * 90} Q960,${j * 90 + 20} 2400,${j * 90}`, 4, '#956036')).join('');
       [0, 1, 2, 3].forEach(j => {

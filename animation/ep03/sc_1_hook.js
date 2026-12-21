@@ -59,14 +59,14 @@ Object.assign(SC, {
     if (t < i2 - 0.2) { // the wall calendar: 12 Saturdays, each «هبدأ»
       let w = PL.living(t, { noCal: 1, noCouch: 1, noTable: 1, noWin: 1 }) + PROP('p_calendar_12_saturdays', 960, 520, 2.4);
       const k = lin(t, i1 - 0.4, i2 - 0.2);
-      return camAt(w, lerp(820, 1100, k), lerp(430, 560, k), lerp(1.6, 1.15, k));
+      return camAt(w, lerp(820, 1100, k), lerp(430, 560, k), lerp(1.3, 1.05, k));
     }
     if (t < i3 - 0.3) // «وإنت واحد منهم» pointing at the viewer
       return TALK(t, { face: t > i2 + 1.6 ? 'fWink' : 'fSmug', arms: { l: [14, 8], r: [lerp(14, 115, seg(t, i2 + 0.8, i2 + 1.3)), -14, 40] }, z: lerp(1, 1.15, lin(t, i2, i3)) });
     if (t < i4 - 0.2) { // 4 cards flip on the table; card 3 stays face-down with a glowing «?»
       let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#A8673A"/>` + [...Array(14)].map((_, j) => L(`M-400,${j * 90} Q960,${j * 90 + 20} 2400,${j * 90}`, 4, '#956036')).join('');
       [0, 1, 2, 3].forEach(j => {
-        const fl = j === 2 ? 0 : seg(t, i3 - 0.2 + j * 0.35, i3 + 0.1 + j * 0.35);
+        const fl = j === 2 ? 0 : seg(t, i3 - 0.3 + j * 0.22, i3 - 0.05 + j * 0.22);
         const inK = ob(lin(t, i3 - 0.3 + j * 0.12, i3 + j * 0.12));
         w += FLIPCARD(j, 300 + j * 440, 540 - (1 - inK) * 900, 0.95, fl, { rot: [-4, 3, -2, 5][j], glow: j === 2 ? 0.6 + 0.4 * Math.sin(t * 6) : 0 });
       });

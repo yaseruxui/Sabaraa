@@ -27,7 +27,7 @@ Object.assign(SC, {
       const sleepy = wh && FR(t, 'a5') > 0.2 + j * 0.12;
       const tagK = lin(k3, j * 0.12, j * 0.12 + 0.08);
       w += RG(who, { x: 420 + j * 360, y: 900, s: 1.15, lean: sleepy ? 8 + Math.sin(t * 2 + j) * 3 : 0, arms: { l: [14, 8], r: [14, 8] }, head: { face: sleepy ? (who === 'cactus' ? 'fDroop' : 'fHappy') : FACE4[who], over: who === 'falafel' ? SHADES : '', rot: sleepy ? 12 : 0 } });
-      w += TAG(420 + j * 360, 230, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 40, TYPES[j].col, '#FFFFFF', 0);
+      w += TAG(420 + j * 360, 255, tagK, TYPES[j].name.split(' ')[0] + (j === 2 ? ' التعديلات' : ''), 40, TYPES[j].col, '#FFFFFF', 0);
       if (sleepy) w += ZZZ(470 + j * 360, 330, t + j);
     });
     if (spray) { // the spray rises from behind the line, waving
@@ -78,8 +78,8 @@ Object.assign(SC, {
     const offer = t > r2 + (END('r2') - r2) * 0.5;
     w += RG('spray', { x: 780, y: 860, s: 1.35, sit: 40, arms: { l: [offer ? 80 : 30, 20], r: [offer ? 80 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
     let top = '';
-    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'التعب'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(330 + j * 420, 900, ob(p), `<g transform="translate(0 -120)">${CARD(j).replace(/<g transform="translate\(0 [0-9]+\)">/, m => m)}</g>`.replace(/<g transform="translate\(0 -120\)">/, '<g transform="translate(0 -120) scale(0.42)">') + Rc('#FFFFFF', -150, 20, 300, 90, 20) + TXa('يهرب من ' + f, 0, 80, f.length > 5 ? 34 : 40, '#C8433A')); }); }
-    return camAt(w, t > r3 - 0.2 ? 960 : 860, t > r3 - 0.2 ? 420 : 560, t > r3 - 0.2 ? 1.0 : 1.3) + top;
+    if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'التعب'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 830, ob(p), `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
+    return camAt(w, t > r3 - 0.2 ? 900 : 860, t > r3 - 0.2 ? 640 : 560, t > r3 - 0.2 ? 1.25 : 1.3) + (top ? `<rect y="600" width="1920" height="480" fill="#000" opacity="0.25"/>` + top : '');
   },
   truth(t) { // calm, warm, close
     const r5 = AT('r5'), k = FR(t, 'r5');

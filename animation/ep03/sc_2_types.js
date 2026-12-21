@@ -24,7 +24,8 @@ Object.assign(SC, {
       let w = PL.living(t) + `<path d="M330,180 L540,150 L1500,860 L900,980Z" fill="#FFF3B0" opacity="0.3"/>`;
       const vib = Math.sin(t * 60) * 4 * (k > 0.25 ? 1 : 0);
       w += RG('cactus', { x: 1000 + vib, y: 860, s: 1.25, arms: { l: [30 + Math.sin(t * 20) * 20, 8], r: k > 0.7 ? [70, 12] : [40 + Math.sin(t * 22) * 30, 8] }, hold: k > 0.7 ? { r: PLANPAPER(0) } : null, holdS: 0.16, head: { face: 'fDet', talk: talk() } });
-      for (let j = 0; j < 6; j++) { const a = j * 1.05 + t * 2; if (k > 0.25) w += L(`M${f2(1000 + Math.cos(a) * 210)},${f2(560 + Math.sin(a) * 260)} l${f2(Math.cos(a) * 40)},${f2(Math.sin(a) * 40)}`, 8, '#FFD45A'); }
+      if (k > 0.2) for (let j = 0; j < 8; j++) { const a = j * 0.785 + t * 1.5, r = 250 + 30 * Math.sin(t * 9 + j), x = 1000 + Math.cos(a) * r, y = 560 + Math.sin(a) * r * 1.15;
+        w += `<path d="M${f2(x)},${f2(y)} l${f2(Math.cos(a) * 20 - 12)},${f2(Math.sin(a) * 20 + 10)} l24,-6 l${f2(Math.cos(a) * 26)},${f2(Math.sin(a) * 26 + 6)}" fill="none" stroke="#FFC21A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`; }
       return camAt(w, 1000, 560, lerp(1.1, 1.3, k)) + CALCORNER(t, 'السبت', '#5E9A4E');
     }
     if (t < p4 - 0.2) { // the paper, items written one by one
@@ -40,7 +41,7 @@ Object.assign(SC, {
       const puff = 1 + 0.12 * seg(k, 0.1, 0.5);
       return TALK(t, { face: 'fHappy', z: 1.15, cy: 500, arms: { l: [60, -20], r: [60, -20] }, top: '', lean: 0 }).replace('scale(', 'scale(') + TAG(1350, 300, lin(k, 0.3, 0.38), 'إنجاز!', 80, '#FFE15A') + TAG(560, 380, lin(k, 0.5, 0.58), 'ضخم!!', 70, '#5E9A4E', '#FFFFFF', 6);
     }
-    let w = PL.living(t) + RISE(t, 0) + ZZZ(1000, 480, t) + G(1050, 830, 0.7, PLANPAPER(4), 80);
+    let w = PL.living(t) + RISE(t, 0) + ZZZ(1000, 480, t) + G(900, 845, 0.28, PLANPAPER(4), 0);
     return camAt(w, 1000, 600, 1.35);
   },
   week(t) {
@@ -58,13 +59,13 @@ Object.assign(SC, {
       for (let i = 0; i < 14; i++) { const p = (t * 0.25 + i / 14) % 1; w += G((i * 157) % 1920, -100 + p * 1200, 0.25, ICON.snow()); }
     }
     if (d === 2) { // the internet is down: staring at the phone, router blinking red
-      w += RG('cactus', { x: 1000, y: 860, s: 1.25, arms: { l: [20, 8], r: [65, 30] }, hold: { r: PHONE_S() }, holdS: 1.1, head: { face: 'fSkep', rot: 8 } });
+      w += RG('cactus', { x: 1000, y: 860, s: 1.25, arms: { l: [20, 8], r: [65, 30] }, hold: { r: PHONE_S() }, holdS: 0.55, head: { face: 'fSkep', rot: 8 } });
       w += Rc('#2B2B33', 1300, 800, 200, 60, 12) + L('M1340,800 L1320,700 M1460,800 L1480,700', 8) + `<circle cx="1440" cy="830" r="12" fill="${Math.sin(t * 8) > 0 ? '#FF3B30' : '#5A1E16'}"/>` + G(1400, 600, 0.8, ICON.wifi(1));
     }
     if (d === 3) { // the internet is back: a golden opportunity... to watch something
       w += Rc('#2B2B33', 600, 330, 480, 300, 14) + `<rect x="620" y="350" width="440" height="260" fill="#6FB7E0"/>` + `<path d="M800,420 L900,480 L800,540Z" fill="#FFFFFF"/>` + Rc('#2B2B33', 820, 630, 40, 40, 4);
       if (k > 0.35) for (let i = 0; i < 7; i++) { const p = (t * 0.7 + i / 7) % 1; w += `<path d="M${840 + Math.cos(i) * p * 500},${480 + Math.sin(i * 1.7) * p * 300} l14,-26 l14,26z" fill="#FFE15A" opacity="${f2(1 - p)}"/>`; }
-      w += RG('cactus', { x: 1250, y: 860, s: 1.2, sit: 40, arms: { l: [30, 8], r: [k > 0.35 ? 150 : 40, -10, 40] }, hold: { r: k > 0.35 ? '' : PHONE_S() }, holdS: 1.1, head: { face: k > 0.35 ? 'fLaugh' : 'fShock', rot: -10 } });
+      w += RG('cactus', { x: 1250, y: 860, s: 1.2, sit: 40, arms: { l: [30, 8], r: [k > 0.35 ? 150 : 40, -10, 40] }, hold: { r: k > 0.35 ? '' : PHONE_S() }, holdS: 0.55, head: { face: k > 0.35 ? 'fLaugh' : 'fShock', rot: -10 } });
       w += G(1500, 300, 1, ICON.wifi(0), 0, 0.9);
     }
     const s = camAt(w, 1000, 560, lerp(1.15, 1.3, k), Math.sin(d * 2) * 2);
@@ -82,7 +83,7 @@ Object.assign(SC, {
       }
       const c = seg(k, 0.66, 0.8), nx = lin(k, 0.82, 0.96);
       let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#A8673A"/>` + G(960, 560, 1.6, PLANPAPER(4, { cross: c }), -2);
-      if (nx > 0) w += G(960, 560 - 228 * 1.6 - 10, 1.6, `<g opacity="${f2(nx)}">${TXa('خطة الأسبوع الجاي', 0, 0, 46, '#C8433A')}</g>`, -4);
+      if (nx > 0) w += G(960, 70, 1.6, `<g opacity="${f2(nx)}">${TXa('خطة الأسبوع الجاي', 0, 0, 46, '#C8433A')}</g>`, -4);
       w += G(lerp(700, 1200, c) + Math.sin(t * 30) * 6, 140, 1.6, PEN(), 25);
       return camAt(w, 960, 420, 1.25) + TAG(1500, 900, lin(k, 0.85, 0.9), 'تمّ الإنجاز ✓', 54, '#5E9A4E', '#FFFFFF');
     }

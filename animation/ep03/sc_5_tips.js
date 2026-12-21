@@ -13,7 +13,7 @@ Object.assign(SC, {
     let w = PL.living(t, { noCal: 1 });
     w += RG('spray', { x: 700, y: 900, s: 1.3, arms: { l: [20, 8], r: [slap ? 30 : 60, 10] }, head: { face: slap ? 'fShock' : 'fEvilRest', rot: slap ? -8 : 0, over: slap ? G(0, -170, 0.22, `<use href="#p_sticky_note"/>`) : '' } });
     if (!slap) w += G(880, 330, 1, Rc('#EDE3FF', -110, -45, 220, 90, 45) + TXa('بكرة...', 0, 16, 40, '#5A3E8A'));
-    w += RG('cactus', { x: 1180, y: 900, s: 1.3, flip: 1, arms: { l: [14, 8], r: [slap ? 80 : 110, slap ? 0 : -10, 44] }, hold: slap ? null : { r: G(0, 0, 0.35, `<use href="#p_sticky_note"/>`) }, holdS: 1, head: { face: slap ? 'fWink' : 'fDet', talk: talk() } });
+    w += RG('cactus', { x: 1180, y: 900, s: 1.3, flip: 1, arms: { l: [14, 8], r: [slap ? 80 : 110, slap ? 0 : -10, 44] }, hold: slap ? null : { r: G(0, 0, 0.22, `<use href="#p_sticky_note"/>`) }, holdS: 1, head: { face: slap ? 'fWink' : 'fDet', talk: talk() } });
     let top = '';
     if (k > 0.7) top = TAG(960, 960, lin(k, 0.7, 0.78), 'أول خطوة صغيرة أوي', 56, '#5E9A4E', '#FFFFFF', 0);
     return TIPFRAME(t, 0, AT('k1'), camAt(w, 940, 540, 1.1) + FLASH(t, AT('k1') + (END('k1') - AT('k1')) * 0.55, 0.12, '#FFFFFF', 0.4) + top);
@@ -68,12 +68,12 @@ Object.assign(SC, {
       const tick = seg(t, n5 - 0.2, n5 + 0.3);
       if (tick > 0) w += `<path d="M${f2(760 + 170 * 1.4 - 20)},${f2(560 + (-100 + 3 * 95) * 1.4)} l18,22 l36,-46" fill="none" stroke="#2F9E4E" stroke-width="14" stroke-linecap="round" stroke-dasharray="120" stroke-dashoffset="${f2(120 * (1 - tick))}"/>`;
       const ring = t > END('n5') + 0.1;
-      if (ring) w += G(1450 + Math.sin(t * 60) * 6, 560, 0.62, PHONEBIG({}) + Rc('#FFFFFF', -210, -120, 420, 260, 30) + TXa('خالتك بعتتلك', 0, -40, 44, INK) + TXa('فويس نوت', 0, 20, 44, INK) + TXa('14 دقيقة', 0, 90, 56, '#C8433A'));
+      if (ring) w += G(1420 + Math.sin(t * 60) * 6, 560, 0.95, PHONEBIG({ title: 'خالتي' }) + Rc('#FFFFFF', -210, -120, 420, 260, 30) + TXa('خالتك بعتتلك', 0, -40, 44, INK) + TXa('فويس نوت', 0, 20, 44, INK) + TXa('14 دقيقة', 0, 90, 56, '#C8433A'));
       return camAt(w, 1000, 540, 1);
     }
     // she looks at the phone, then slowly at the camera: «...بكرة»
     const k = FR(t, 'n6'), look = seg(t, n6 - 0.9, n6 - 0.1);
-    let s = TALK(t, { face: look > 0.5 ? 'fDroop' : 'fShock', z: 1.3, cy: 460, rot: lerp(18, 0, look), arms: { l: [14, 8], r: [70, 20] }, hold: { r: PHONE_S() }, holdS: 0.5 });
+    let s = TALK(t, { face: look > 0.5 ? 'fDroop' : 'fShock', z: 1.3, cy: 460, rot: lerp(18, 0, look), arms: { l: [14, 8], r: [70, 20] }, hold: { r: PHONE_S() }, holdS: 0.3 });
     if (k > 0.75) s += `<g>${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
     return s;
   },

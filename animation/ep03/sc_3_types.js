@@ -24,7 +24,7 @@ Object.assign(SC, {
     w += G(1460, 330, 0.75, CALPAGE('الامتحان', cal, { col: '#F2994A', subSize: cal.length > 6 ? 50 : 96, subCol: cal === 'بكرة!' ? '#C8433A' : INK }), flip ? Math.sin(t * 40) * 10 : -3);
     if (t < e5 - 0.2 || t > e6 - 0.4) w += G(780, 740, 0.9, BOOK(0), -6);
     w += RG('egg', { x: 960, y: 860, s: 1.3, sit: 20, arms, hold, holdS: hold && hold.r && hold.r.includes('#F2A23A') ? 0.9 : 0.8, head: { face, rot: Math.sin(t * 2) * 3, over: CRACK(crack) } });
-    if (t >= e4 - 0.2 && t < e5 - 0.2) { w += SWEAT(960, 230, t, 3, 1.2); const nk = lin(t, AT('e4') + (END('e4') - AT('e4')) * 0.6, END('e4')); if (nk > 0) w += G(1420, 700, 1.4 * ob(nk), [['امبارح', -230], ['؟', 0], ['بكرة', 230]].map(([d, x]) => Rc(d === '؟' ? '#FFE15A' : '#FFFFFF', x - 105, -70, 210, 140, 16) + TXa(d, x, 20, d === '؟' ? 90 : 48, d === '؟' ? '#C8433A' : INK)).join('')); }
+    if (t >= e4 - 0.2 && t < e5 - 0.2) { w += SWEAT(960, 230, t, 3, 1.2); const nk = lin(t, AT('e4') + (END('e4') - AT('e4')) * 0.6, END('e4')); if (nk > 0) w += G(1500, 700, 0.8 * ob(nk), [['امبارح', -230], ['؟', 0], ['بكرة', 230]].map(([d, x]) => Rc(d === '؟' ? '#FFE15A' : '#FFFFFF', x - 105, -70, 210, 140, 16) + TXa(d, x, 20, d === '؟' ? 90 : 48, d === '؟' ? '#C8433A' : INK)).join('')); }
     if (t >= e6 - 0.1) extra = TAG(1450, 760, lin(t, e6 + (END('e6') - e6) * 0.7, e6 + (END('e6') - e6) * 0.8), 'عبقري', 80, '#FFE15A', INK, -6);
     return camAt(w, 1050, 520, t < e4 ? 1.15 : 1.3) + extra;
   },
@@ -45,7 +45,7 @@ Object.assign(SC, {
     if (t < c4 - 0.2) { // write, delete, «صباح» -> «مساء» -> «أهلًا», counter to 12, the wall clock spins
       const k = FR(t, 'c3'), v = Math.min(3, Math.floor(k * 4)), cnt = Math.max(1, Math.round(1 + 11 * k));
       let w = ROOM2(t) + PROP('p_wall_clock_spin', 1560, 260, 0.9, t * 400);
-      w += G(820, 560, 0.85, PHONEBIG({ msg: MSGV[v], count: cnt, cursor: Math.sin(t * 12) > 0 }));
+      w += G(820, 600, 0.78, PHONEBIG({ msg: MSGV[v], count: cnt, cursor: Math.sin(t * 12) > 0 }));
       w += RG('ice', { x: 1420, y: 960, s: 1.0, sit: 20, arms: { l: [60, 26], r: [60, 26] }, head: { face: 'fNerv', rot: 8 } });
       return camAt(w, 960, 540, 1);
     }
@@ -67,6 +67,8 @@ Object.assign(SC, {
     const c6 = AT('c6'), c7 = AT('c7');
     let w = PL.living(t, { noCal: 1 });
     w += RG('ice', { x: 600, y: 900, s: 1.3, head: { face: 'fNerv' }, hold: { r: PHONE_S() }, holdS: 1.2, arms: { l: [20, 8], r: [60, 26] } });
+    const ec = 13 + Math.floor((t - c6) * 1.3);
+    w += G(600, 230, 1, Rc('#C8433A', -120, -40, 240, 80, 40) + TXa('تعديل ' + ec, 0, 16, 42, '#FFFFFF'), Math.sin(t * 3) * 3);
     const look = t < c6 + 1.4;
     w += RG('cactus', { x: 1250, y: 900, s: 1.45, flip: look ? 1 : 0, arms: { l: [14, 8], r: [look ? 60 : 14, 8] }, head: { face: look ? 'fSkep' : 'fSmug', talk: talk(), rot: Math.sin(t * 2) * 2 } });
     let top = '';

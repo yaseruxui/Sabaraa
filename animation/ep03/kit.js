@@ -75,7 +75,7 @@ function FLIPCARD(i, x, y, s, k, o = {}) {
 // ---------- phone (big, for the ice scenes): text lines + edit counter ----------
 function PHONEBIG(o = {}) { // centred, 520x900
   let s = Rc('#2B2B33', -260, -450, 520, 900, 60) + Rc('#F4F7F9', -230, -400, 460, 790, 30) + Rc('#2B2B33', -60, -430, 120, 18, 9);
-  s += Rc('#DDE8F0', -230, -400, 460, 90, 30) + `<rect x="-230" y="-340" width="460" height="30" fill="#DDE8F0"/>` + E('#9CB4C8', 150, -355, 28, 28) + TXa('المدير', 30, -342, 40, INK);
+  s += Rc('#DDE8F0', -230, -400, 460, 90, 30) + `<rect x="-230" y="-340" width="460" height="30" fill="#DDE8F0"/>` + E('#9CB4C8', 150, -355, 28, 28) + TXa(o.title || 'المدير', 30, -342, 40, INK);
   if (o.msg) { // the draft in the text box
     s += Rc('#FFFFFF', -210, 150, 420, 220, 22);
     o.msg.forEach((ln, j) => { s += TXa(ln, 0, 210 + j * 58, 38, INK); });

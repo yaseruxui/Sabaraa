@@ -75,7 +75,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q-7,-110 -14,-94"/><path class="ai" d="M0,-130 Q-7,-110 -14,-94"/><circle cx="-14" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="100" y="600">1 تلامس</text>
+<text class="lbl" x="100" y="600">&#x202B;1 تلامس&#x202C;</text>
 <g transform="translate(285,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,4)">
@@ -91,7 +91,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q-5,-110 -10,-94"/><path class="ai" d="M0,-130 Q-5,-110 -10,-94"/><circle cx="-10" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="285" y="600">2 نزول</text>
+<text class="lbl" x="285" y="600">&#x202B;2 نزول&#x202C;</text>
 <g transform="translate(470,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,0)">
@@ -107,7 +107,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q0,-110 0,-94"/><path class="ai" d="M0,-130 Q0,-110 0,-94"/><circle cx="0" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="470" y="600">3 عبور</text>
+<text class="lbl" x="470" y="600">&#x202B;3 عبور&#x202C;</text>
 <g transform="translate(655,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,-4)">
@@ -123,7 +123,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q5,-110 10,-94"/><path class="ai" d="M0,-130 Q5,-110 10,-94"/><circle cx="10" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="655" y="600">4 طلوع</text>
+<text class="lbl" x="655" y="600">&#x202B;4 طلوع&#x202C;</text>
 <g transform="translate(840,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,0)">
@@ -139,7 +139,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q7,-110 14,-94"/><path class="ai" d="M0,-130 Q7,-110 14,-94"/><circle cx="14" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="840" y="600">5 تلامس</text>
+<text class="lbl" x="840" y="600">&#x202B;5 تلامس&#x202C;</text>
 <g transform="translate(1025,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,4)">
@@ -155,7 +155,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q5,-110 10,-94"/><path class="ai" d="M0,-130 Q5,-110 10,-94"/><circle cx="10" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="1025" y="600">6 نزول</text>
+<text class="lbl" x="1025" y="600">&#x202B;6 نزول&#x202C;</text>
 <g transform="translate(1210,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,0)">
@@ -171,7 +171,7 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q0,-110 0,-94"/><path class="ai" d="M0,-130 Q0,-110 0,-94"/><circle cx="0" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="1210" y="600">7 عبور</text>
+<text class="lbl" x="1210" y="600">&#x202B;7 عبور&#x202C;</text>
 <g transform="translate(1395,540) scale(1.55)" filter="url(#wob)" stroke-linejoin="round">
  <ellipse cx="0" cy="0" rx="26" ry="4" fill="#7A4A2A" opacity="0.28"/>
  <g transform="translate(0,-4)">
@@ -187,6 +187,6 @@
   <path d="M14,-186 Q19,-189 24,-187 M17,-159 Q21,-156 23,-160" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/>
   <path class="ao" d="M0,-130 Q-5,-110 -10,-94"/><path class="ai" d="M0,-130 Q-5,-110 -10,-94"/><circle cx="-10" cy="-90" r="5" fill="#F07E74" stroke="#2A1810" stroke-width="1.7"/>
  </g></g>
-<text class="lbl" x="1395" y="600">8 طلوع</text>
-<text class="lbl" x="750" y="40" style="font-size:24px">دورة المشي: 8 فريمات · 12 فريم بالثانية = خطوتين بالثانية · الرجل الغامقة = البعيدة</text>
+<text class="lbl" x="1395" y="600">&#x202B;8 طلوع&#x202C;</text>
+<text class="lbl" x="750" y="40" style="font-size:24px">&#x202B;دورة المشي: 8 فريمات · 12 فريم بالثانية = خطوتين بالثانية · الرجل الغامقة = البعيدة&#x202C;</text>
 </svg>

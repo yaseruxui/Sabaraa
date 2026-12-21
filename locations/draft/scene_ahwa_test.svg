@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+<g stroke="#1E1714" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+  <!-- ===== BACKGROUND: Egyptian ahwa (calm colors) ===== -->
+  <rect x="0" y="0" width="800" height="430" fill="#E8D9B5" stroke="none"/>
+  <rect x="0" y="0" width="800" height="40" fill="#D9C79E" stroke="none"/>
+  <!-- old tiles band -->
+  <rect x="0" y="300" width="800" height="130" fill="#9CC1B8" stroke="none"/>
+  <g stroke="#86AEA4" stroke-width="3" fill="none">
+    <path d="M0 343 H800 M0 386 H800"/>
+    <path d="M60 300 V430 M140 300 V430 M220 300 V430 M300 300 V430 M380 300 V430 M460 300 V430 M540 300 V430 M620 300 V430 M700 300 V430 M780 300 V430"/>
+  </g>
+  <path d="M0 300 H800" fill="none" stroke-width="4"/>
+
+  <!-- arched doorway to street -->
+  <path d="M560 300 V120 Q560 60 630 60 Q700 60 700 120 V300Z" fill="#F3C98B"/>
+  <path d="M572 300 V180 H688 V300Z" fill="#E7B46F" stroke="none"/>
+  <rect x="590" y="210" width="40" height="50" fill="#C98A4B" stroke-width="3"/>
+
+  <!-- framed photo (old singer-ish silhouette, generic) -->
+  <rect x="120" y="80" width="90" height="110" rx="4" fill="#C98A4B"/>
+  <rect x="132" y="92" width="66" height="86" fill="#EFE3C6" stroke-width="3"/>
+  <circle cx="165" cy="125" r="14" fill="#7A6A58" stroke-width="3"/>
+  <path d="M142 178 Q165 140 188 178Z" fill="#7A6A58" stroke-width="3"/>
+
+  <!-- hanging lamp -->
+  <path d="M380 0 V70" fill="none" stroke-width="3"/>
+  <path d="M352 70 H408 L420 100 H340Z" fill="#E0A458"/>
+  <circle cx="380" cy="108" r="9" fill="#FFF1B8" stroke-width="3"/>
+
+  <!-- floor -->
+  <rect x="0" y="430" width="800" height="170" fill="#B98B62"/>
+  <rect x="0" y="430" width="800" height="14" fill="#A47751" stroke="none"/>
+
+  <!-- ===== TABLE ===== -->
+  <ellipse cx="520" cy="452" rx="120" ry="22" fill="#6E8F95"/>
+  <path d="M400 452 V462 Q520 492 640 462 V452" fill="#587579"/>
+  <path d="M520 480 V560" fill="none" stroke-width="10"/>
+  <path d="M480 568 Q520 552 560 568Z" fill="#1E1714"/>
+
+  <!-- tea glass -->
+  <path d="M556 400 L562 446 H592 L598 400Z" fill="#F7EEDB" opacity=".9"/>
+  <path d="M560 418 L563 446 H591 L594 418Z" fill="#B5492F" stroke="none"/>
+  <path d="M556 400 L562 446 H592 L598 400Z" fill="none"/>
+  <ellipse cx="577" cy="448" rx="26" ry="6" fill="#D8D0BE" stroke-width="3"/>
+  <!-- steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".9">
+    <path d="M570 392 q-8 -12 0 -22 q8 -10 0 -22"/>
+    <path d="M586 392 q-8 -12 0 -22 q8 -10 0 -22"/>
+  </g>
+
+  <!-- ===== CHAIR (wooden ahwa chair) ===== -->
+  <path d="M250 360 V555 M330 470 V555" fill="none" stroke-width="8"/>
+  <rect x="236" y="300" width="22" height="170" rx="6" fill="#8C5A33"/>
+  <rect x="240" y="462" width="110" height="18" rx="6" fill="#A86E3F"/>
+
+  <!-- ===== CHARACTER ===== -->
+  <!-- legs -->
+  <path d="M300 470 Q370 468 400 480 L405 552" fill="none" stroke-width="12"/>
+  <path d="M300 470 Q370 468 400 480 L405 552" fill="none" stroke="#3F5873" stroke-width="7"/>
+  <path d="M284 476 Q350 486 368 500 L372 556" fill="none" stroke-width="12"/>
+  <path d="M284 476 Q350 486 368 500 L372 556" fill="none" stroke="#3F5873" stroke-width="7"/>
+  <ellipse cx="414" cy="558" rx="20" ry="9" fill="#1E1714"/>
+  <ellipse cx="381" cy="561" rx="20" ry="9" fill="#1E1714"/>
+
+  <!-- body: simple cylinder, orange tee -->
+  <path d="M262 330 Q258 300 290 296 H322 Q352 300 348 330 L344 468 Q305 480 268 468Z" fill="#F08A3C"/>
+  <path d="M322 296 Q352 300 348 330 L344 468 Q330 473 318 474 Q330 400 322 296Z" fill="#D46F27" stroke="none"/>
+  <path d="M262 330 Q258 300 290 296 H322 Q352 300 348 330 L344 468 Q305 480 268 468Z" fill="none"/>
+
+  <!-- arm holding phone (thin rubber arm) -->
+  <path d="M332 330 Q392 360 426 330" fill="none" stroke-width="11"/>
+  <path d="M332 330 Q392 360 426 330" fill="none" stroke="#C98A5E" stroke-width="6"/>
+  <!-- phone -->
+  <rect x="418" y="282" width="34" height="58" rx="6" fill="#2B2B33" transform="rotate(14 435 311)"/>
+  <rect x="423" y="288" width="24" height="42" rx="3" fill="#8FD3F0" stroke-width="2" transform="rotate(14 435 311)"/>
+  <circle cx="430" cy="335" r="9" fill="#C98A5E"/>
+
+  <!-- other arm resting -->
+  <path d="M272 340 Q262 410 300 440" fill="none" stroke-width="11"/>
+  <path d="M272 340 Q262 410 300 440" fill="none" stroke="#C98A5E" stroke-width="6"/>
+
+  <!-- head: capsule -->
+  <rect x="246" y="150" width="120" height="150" rx="58" fill="#C98A5E"/>
+  <path d="M340 165 Q366 190 366 230 V242 Q366 290 322 299 Q352 250 340 165Z" fill="#AE7248" stroke="none"/>
+  <rect x="246" y="150" width="120" height="150" rx="58" fill="none"/>
+  <!-- hair -->
+  <path d="M250 200 Q246 140 306 140 Q368 140 364 196 Q344 176 318 182 Q296 166 272 184 Q258 186 250 200Z" fill="#2A211C"/>
+
+  <!-- glasses + bored/shocked eyes looking at phone -->
+  <g stroke-width="4">
+    <circle cx="288" cy="222" r="22" fill="#FFFFFF"/>
+    <circle cx="340" cy="222" r="22" fill="#FFFFFF"/>
+    <path d="M310 222 H318" fill="none"/>
+    <circle cx="298" cy="230" r="5" fill="#1E1714" stroke="none"/>
+    <circle cx="350" cy="230" r="5" fill="#1E1714" stroke="none"/>
+    <!-- heavy bored eyelids -->
+    <path d="M266 220 Q288 208 310 220 Z" fill="#C98A5E" stroke="none"/>
+    <path d="M318 220 Q340 208 362 220 Z" fill="#C98A5E" stroke="none"/>
+    <path d="M267 219 H309 M319 219 H361" fill="none" stroke-width="4"/>
+    <circle cx="288" cy="222" r="22" fill="none"/>
+    <circle cx="340" cy="222" r="22" fill="none"/>
+  </g>
+  <!-- one raised eyebrow (sarcasm) -->
+  <path d="M272 186 Q288 182 304 190" fill="none" stroke-width="5"/>
+  <path d="M326 178 Q342 168 358 178" fill="none" stroke-width="5"/>
+  <!-- flat mouth, slightly crooked -->
+  <path d="M296 270 Q316 266 334 274" fill="none" stroke-width="5"/>
+  <!-- sweat drop -->
+  <path d="M372 196 q8 14 0 20 q-8 -6 0 -20Z" fill="#9FD6F2" stroke-width="3"/>
+
+  <!-- comic "..." bubble -->
+  <ellipse cx="200" cy="150" rx="44" ry="28" fill="#FFFFFF"/>
+  <path d="M226 170 L244 188 L218 174" fill="#FFFFFF" stroke="none"/>
+  <path d="M226 172 L244 188 L214 176" fill="none" stroke-width="3"/>
+  <circle cx="184" cy="150" r="4" fill="#1E1714" stroke="none"/>
+  <circle cx="200" cy="150" r="4" fill="#1E1714" stroke="none"/>
+  <circle cx="216" cy="150" r="4" fill="#1E1714" stroke="none"/>
+</g>
+</svg>

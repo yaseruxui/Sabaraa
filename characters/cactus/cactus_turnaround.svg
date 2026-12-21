@@ -60,7 +60,7 @@
 <path d="M60,800 H1440" stroke="#D9BE8C" stroke-width="4" stroke-dasharray="14 10"/>
 <g stroke="#E3C79A" stroke-width="2" stroke-dasharray="6 8"><path d="M60,120 H1440 M60,330 H1440 M60,610 H1440"/></g>
 <g font-family="Segoe UI, Tahoma, sans-serif" font-size="30" fill="#5A3A28" text-anchor="middle">
-<text x="160" y="860">أمام</text><text x="450" y="860">ثلاث أرباع</text><text x="750" y="860">جنب</text><text x="1050" y="860">ثلاث أرباع ورا</text><text x="1340" y="860">ورا</text>
+<text x="160" y="860">&#x202B;أمام&#x202C;</text><text x="450" y="860">&#x202B;ثلاث أرباع&#x202C;</text><text x="750" y="860">&#x202B;جنب&#x202C;</text><text x="1050" y="860">&#x202B;ثلاث أرباع ورا&#x202C;</text><text x="1340" y="860">&#x202B;ورا&#x202C;</text>
 </g>
 
 <!-- FRONT -->

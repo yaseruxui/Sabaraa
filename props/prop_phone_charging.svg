@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 620" width="300" height="620"><defs><radialGradient id="ph_scr" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#3D6BB5" stop-opacity=".9"/><stop offset="1" stop-color="#13233F" stop-opacity="0"/></radialGradient></defs><g transform="translate(150,260) scale(1.6)" id="ph">
+  <path d="M0,118 C0,150 -6,176 6,206 S30,250 22,300" fill="none" stroke="#2A1810" stroke-width="9.799999999999999" stroke-linecap="round" stroke-linejoin="round"/><path d="M0,118 C0,150 -6,176 6,206 S30,250 22,300" fill="none" stroke="#F4F1E8" stroke-width="5.88" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="-60" y="-116" width="120" height="232" rx="20" fill="#2B2B33" stroke="#2A1810" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="#13233F"/>
+  <rect x="-52" y="-104" width="104" height="208" rx="12" fill="url(#ph_scr)"/>
+  <rect x="-14" y="-110" width="28" height="5" rx="2.5" fill="#111118"/>
+  <path d="M-46,-98 L-30,-98" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/><path d="M34,-98 h12" stroke="#3E5A8C" stroke-width="3" stroke-linecap="round"/>
+  <g id="ph_bat">
+    <rect x="-8" y="-70" width="16" height="7" rx="2" fill="#E8EEF8" stroke="#2A1810" stroke-width="1.6" stroke-linejoin="round"/>
+    <rect x="-24" y="-64" width="48" height="104" rx="9" fill="#E8EEF8" stroke="#2A1810" stroke-width="2.2" stroke-linejoin="round"/>
+    <clipPath id="ph_cl"><rect x="-19" y="-59" width="38" height="94" rx="5"/></clipPath>
+    <g clip-path="url(#ph_cl)"><rect id="ph_fill" x="-19" y="-20.2" width="38" height="57.2" fill="#6FCF5A"/>
+      <rect id="ph_fillL" x="-15" y="-20.2" width="6" height="57.2" fill="#A8EC96" opacity=".85"/><rect id="ph_fillD" x="10" y="-20.2" width="9" height="57.2" fill="#4FA83E" opacity=".45"/></g>
+    <path d="M4,-34 L-11,-6 L-1,-6 L-6,20 L11,-12 L1,-12Z" fill="#FFE14D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text id="ph_pct" x="0" y="80" text-anchor="middle" font-family="Segoe UI,Tahoma,sans-serif" font-size="30" font-weight="900" fill="#fff">60%</text>
+  <rect x="-16" y="94" width="32" height="4" rx="2" fill="#5D6E92"/>
+  <path d="M-55,-90 Q-56,-40 -55,40" stroke="#4B4B57" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <rect x="-10" y="114" width="20" height="6" rx="2" fill="#F4F1E8" stroke="#2A1810" stroke-width="1.4" stroke-linejoin="round"/>
+</g></svg>

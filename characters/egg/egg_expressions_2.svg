@@ -34,7 +34,7 @@
   <path id="zig" d="M-24,-212 l7,-4 l7,4 l7,-4 l6,4 l7,-4 l7,4 l7,-4" fill="none" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/>
 </defs>
 <rect width="1500" height="1400" fill="#FBEBD0"/>
-<text class="ttl" x="750" y="52">تعابير البيضة 2: مطقوشة ومكسورة + تعابير زيادة</text>
+<text class="ttl" x="750" y="52">&#x202B;تعابير البيضة 2: مطقوشة ومكسورة + تعابير زيادة&#x202C;</text>
 <g fill="#F6DDB6">
 <rect x="10" y="80" width="354" height="300" rx="22"/><rect x="385" y="80" width="354" height="300" rx="22"/><rect x="760" y="80" width="354" height="300" rx="22"/><rect x="1135" y="80" width="354" height="300" rx="22"/>
 <rect x="10" y="400" width="354" height="300" rx="22"/><rect x="385" y="400" width="354" height="300" rx="22"/><rect x="760" y="400" width="354" height="300" rx="22"/><rect x="1135" y="400" width="354" height="300" rx="22"/>
@@ -200,9 +200,9 @@
 <use href="#bow"/></g>
 
 <g class="lbl">
-<text x="187" y="365">طقشة خفيفة</text><text x="562" y="365">مطقوشة كتير</text><text x="937" y="365">انكسرت من فوق</text><text x="1312" y="365">مضمّدة</text>
-<text x="187" y="685">خبطة براسها</text><text x="562" y="685">بتسلق من الحر</text><text x="937" y="685">مجمّدة</text><text x="1312" y="685">بتغمز</text>
-<text x="187" y="1005">بتخطط لشي</text><text x="562" y="1005">مستغربة</text><text x="937" y="1005">بتصرّخ</text><text x="1312" y="1005">جوعانة</text>
-<text x="187" y="1325">مقرفة</text><text x="562" y="1325">زهقانة</text><text x="937" y="1325">بتترجّى</text><text x="1312" y="1325">ارتاحت (فيو)</text>
+<text x="187" y="365">&#x202B;طقشة خفيفة&#x202C;</text><text x="562" y="365">&#x202B;مطقوشة كتير&#x202C;</text><text x="937" y="365">&#x202B;انكسرت من فوق&#x202C;</text><text x="1312" y="365">&#x202B;مضمّدة&#x202C;</text>
+<text x="187" y="685">&#x202B;خبطة براسها&#x202C;</text><text x="562" y="685">&#x202B;بتسلق من الحر&#x202C;</text><text x="937" y="685">&#x202B;مجمّدة&#x202C;</text><text x="1312" y="685">&#x202B;بتغمز&#x202C;</text>
+<text x="187" y="1005">&#x202B;بتخطط لشي&#x202C;</text><text x="562" y="1005">&#x202B;مستغربة&#x202C;</text><text x="937" y="1005">&#x202B;بتصرّخ&#x202C;</text><text x="1312" y="1005">&#x202B;جوعانة&#x202C;</text>
+<text x="187" y="1325">&#x202B;مقرفة&#x202C;</text><text x="562" y="1325">&#x202B;زهقانة&#x202C;</text><text x="937" y="1325">&#x202B;بتترجّى&#x202C;</text><text x="1312" y="1325">&#x202B;ارتاحت (فيو)&#x202C;</text>
 </g>
 </svg>

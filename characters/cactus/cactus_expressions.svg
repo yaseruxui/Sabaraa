@@ -44,8 +44,8 @@
 <g fill="#F6DDB6"><rect x="20" y="20" width="373" height="440" rx="24"/><rect x="413" y="20" width="373" height="440" rx="24"/><rect x="806" y="20" width="373" height="440" rx="24"/><rect x="20" y="480" width="373" height="440" rx="24"/><rect x="413" y="480" width="373" height="440" rx="24"/><rect x="806" y="480" width="373" height="440" rx="24"/></g>
 
 <g font-family="Segoe UI, Tahoma, sans-serif" font-size="30" fill="#5A3A28" text-anchor="middle">
-<text x="206" y="440">واثقة</text><text x="600" y="440">بتضحك</text><text x="993" y="440">معصّبة</text>
-<text x="206" y="900">مصدومة</text><text x="600" y="900">زعلانة</text><text x="993" y="900">مغرمة</text>
+<text x="206" y="440">&#x202B;واثقة&#x202C;</text><text x="600" y="440">&#x202B;بتضحك&#x202C;</text><text x="993" y="440">&#x202B;معصّبة&#x202C;</text>
+<text x="206" y="900">&#x202B;مصدومة&#x202C;</text><text x="600" y="900">&#x202B;زعلانة&#x202C;</text><text x="993" y="900">&#x202B;مغرمة&#x202C;</text>
 </g>
 
 <!-- 1 smug -->

@@ -53,7 +53,7 @@
 <g fill="#F6DDB6"><rect x="15" y="15" width="1470" height="330" rx="22"/><rect x="15" y="360" width="1470" height="250" rx="22"/><rect x="15" y="625" width="1470" height="250" rx="22"/><rect x="15" y="890" width="1470" height="300" rx="22"/><rect x="15" y="1205" width="1470" height="330" rx="22"/><rect x="15" y="1550" width="1470" height="335" rx="22"/></g>
 
 <!-- EYES -->
-<text class="ttl" x="1460" y="62">العيون</text>
+<text class="ttl" x="1460" y="62">&#x202B;العيون&#x202C;</text>
 <g transform="translate(110,180) scale(4.4)"><ellipse class="w" cx="-10" cy="0" rx="6.2" ry="7"/><ellipse class="w" cx="10" cy="0" rx="6.2" ry="7"/><circle class="p" cx="-9" cy="1" r="3"/><circle class="p" cx="11" cy="1" r="3"/><circle cx="-8" cy="-0.3" r="1" fill="#fff"/><circle cx="12" cy="-0.3" r="1" fill="#fff"/></g>
 <g transform="translate(290,180) scale(4.4)"><ellipse class="w" cx="-10" cy="0" rx="6.2" ry="7"/><ellipse class="w" cx="10" cy="0" rx="6.2" ry="7"/><circle class="p" cx="-9" cy="2" r="3"/><circle class="p" cx="11" cy="2" r="3"/><path d="M-16.1,-1 A6.2,7 0 0 1 -3.9,-1 Q-10,-3 -16.1,-1Z M3.9,-1 A6.2,7 0 0 1 16.1,-1 Q10,-3 3.9,-1Z" fill="#D9703F" stroke="#2A1810" stroke-width="1.5"/><path class="ink" d="M-16.5,-1 Q-10,-3 -3.5,-1 M3.5,-1 Q10,-3 16.5,-1" stroke-width="2"/></g>
 <g transform="translate(470,180) scale(4.4)"><path class="ink" d="M-16,2 Q-10,-6 -4,2 M4,2 Q10,-6 16,2" stroke-width="2.4"/></g>
@@ -62,29 +62,29 @@
 <g transform="translate(1010,180) scale(4.4)"><path d="M-16,-1 Q-10,-3 -4,0 Q-10,5 -16,2Z M16,-1 Q10,-3 4,0 Q10,5 16,2Z" class="w"/><circle class="p" cx="-9" cy="1" r="2"/><circle class="p" cx="9" cy="1" r="2"/></g>
 <g transform="translate(1190,180) scale(4.4)"><path d="M-10,6 C-19,0 -17,-9 -12,-8 C-10,-8 -10,-6 -10,-5 C-10,-6 -9,-8 -7,-8 C-2,-8 -1,0 -10,6Z M10,6 C1,0 3,-9 8,-8 C10,-8 10,-6 10,-5 C10,-6 11,-8 13,-8 C18,-8 19,0 10,6Z" fill="#F0386B" stroke="#2A1810" stroke-width="1.5"/></g>
 <g transform="translate(1370,180) scale(4.4)"><path d="M-10,-7 l2.4,5 l5.4,0.6 l-4,3.7 l1.1,5.4 l-4.9,-2.7 l-4.9,2.7 l1.1,-5.4 l-4,-3.7 l5.4,-0.6Z M10,-7 l2.4,5 l5.4,0.6 l-4,3.7 l1.1,5.4 l-4.9,-2.7 l-4.9,2.7 l1.1,-5.4 l-4,-3.7 l5.4,-0.6Z" fill="#FFD23F" stroke="#2A1810" stroke-width="1.4"/></g>
-<text class="lbl" x="110" y="300">عادية</text><text class="lbl" x="290" y="300">نص مسكّرة</text><text class="lbl" x="470" y="300">مبسوطة ^^</text><text class="lbl" x="650" y="300">نايمة</text><text class="lbl" x="830" y="300">مصدومة</text><text class="lbl" x="1010" y="300">مضيّقة</text><text class="lbl" x="1190" y="300">قلوب</text><text class="lbl" x="1370" y="300">نجوم</text>
+<text class="lbl" x="110" y="300">&#x202B;عادية&#x202C;</text><text class="lbl" x="290" y="300">&#x202B;نص مسكّرة&#x202C;</text><text class="lbl" x="470" y="300">&#x202B;مبسوطة ^^&#x202C;</text><text class="lbl" x="650" y="300">&#x202B;نايمة&#x202C;</text><text class="lbl" x="830" y="300">&#x202B;مصدومة&#x202C;</text><text class="lbl" x="1010" y="300">&#x202B;مضيّقة&#x202C;</text><text class="lbl" x="1190" y="300">&#x202B;قلوب&#x202C;</text><text class="lbl" x="1370" y="300">&#x202B;نجوم&#x202C;</text>
 
 <!-- BROWS -->
-<text class="ttl" x="1460" y="407">الحواجب</text>
+<text class="ttl" x="1460" y="407">&#x202B;الحواجب&#x202C;</text>
 <g transform="translate(130,500) scale(4.4)"><path class="ink" d="M-17,0 Q-11,-3 -5,0 M5,0 Q11,-3 17,0" stroke-width="2"/></g>
 <g transform="translate(360,500) scale(4.4)"><path class="ink" d="M-17,-2 Q-11,-7 -5,-3 M5,-3 Q11,-7 17,-2" stroke-width="2"/></g>
 <g transform="translate(590,500) scale(4.4)"><path class="ink" d="M-17,-4 L-4,2 M17,-4 L4,2" stroke-width="3"/></g>
 <g transform="translate(820,500) scale(4.4)"><path class="ink" d="M-17,2 Q-12,-3 -5,-3 M5,-3 Q12,-3 17,2" stroke-width="2"/></g>
 <g transform="translate(1050,500) scale(4.4)"><path class="ink" d="M-17,1 L-4,2 M4,-3 Q10,-8 17,-2" stroke-width="2"/></g>
 <g transform="translate(1280,500) scale(4.4)"><path class="ink" d="M-17,0 L-4,2 M4,2 L17,0 M-3,-2 v3 M3,-2 v3" stroke-width="2"/></g>
-<text class="lbl" x="130" y="585">عادية</text><text class="lbl" x="360" y="585">مرفوعة</text><text class="lbl" x="590" y="585">معصّبة</text><text class="lbl" x="820" y="585">زعلانة</text><text class="lbl" x="1050" y="585">حاجب واحد طالع</text><text class="lbl" x="1280" y="585">مكشّرة</text>
+<text class="lbl" x="130" y="585">&#x202B;عادية&#x202C;</text><text class="lbl" x="360" y="585">&#x202B;مرفوعة&#x202C;</text><text class="lbl" x="590" y="585">&#x202B;معصّبة&#x202C;</text><text class="lbl" x="820" y="585">&#x202B;زعلانة&#x202C;</text><text class="lbl" x="1050" y="585">&#x202B;حاجب واحد طالع&#x202C;</text><text class="lbl" x="1280" y="585">&#x202B;مكشّرة&#x202C;</text>
 
 <!-- BLINK -->
-<text class="ttl" x="1460" y="672">الرمشة (4 فريمات)</text>
+<text class="ttl" x="1460" y="672">&#x202B;الرمشة (4 فريمات)&#x202C;</text>
 <g transform="translate(200,760) scale(4.4)"><ellipse class="w" cx="-10" cy="0" rx="6.2" ry="7"/><ellipse class="w" cx="10" cy="0" rx="6.2" ry="7"/><circle class="p" cx="-9" cy="1" r="3"/><circle class="p" cx="11" cy="1" r="3"/></g>
 <g transform="translate(520,760) scale(4.4)"><ellipse class="w" cx="-10" cy="0" rx="6.2" ry="7"/><ellipse class="w" cx="10" cy="0" rx="6.2" ry="7"/><circle class="p" cx="-9" cy="1" r="3"/><circle class="p" cx="11" cy="1" r="3"/><path d="M-16.1,1 A6.2,7 0 0 1 -3.9,1 Q-10,-1 -16.1,1Z M3.9,1 A6.2,7 0 0 1 16.1,1 Q10,-1 3.9,1Z" fill="#D9703F" stroke="#2A1810" stroke-width="1.5"/><path class="ink" d="M-16.5,1 Q-10,-1 -3.5,1 M3.5,1 Q10,-1 16.5,1" stroke-width="2"/></g>
 <g transform="translate(840,760) scale(4.4)"><path class="ink" d="M-16,2 Q-10,5 -4,2 M4,2 Q10,5 16,2" stroke-width="2.3"/></g>
 <g transform="translate(1160,760) scale(4.4)"><ellipse class="w" cx="-10" cy="0" rx="6.2" ry="7"/><ellipse class="w" cx="10" cy="0" rx="6.2" ry="7"/><circle class="p" cx="-9" cy="1" r="3"/><circle class="p" cx="11" cy="1" r="3"/><path d="M-15.9,-2 A6.2,7 0 0 1 -4.1,-2 Q-10,-4 -15.9,-2Z M4.1,-2 A6.2,7 0 0 1 15.9,-2 Q10,-4 4.1,-2Z" fill="#D9703F" stroke="#2A1810" stroke-width="1.5"/><path class="ink" d="M-16.5,-2 Q-10,-4 -3.5,-2 M3.5,-2 Q10,-4 16.5,-2" stroke-width="2"/></g>
 <path class="ink" d="M340,760 h40 l-10,-8 m10,8 l-10,8 M660,760 h40 l-10,-8 m10,8 l-10,8 M980,760 h40 l-10,-8 m10,8 l-10,8" stroke-width="3"/>
-<text class="lbl" x="200" y="855">1 مفتوحة</text><text class="lbl" x="520" y="855">2 نص</text><text class="lbl" x="840" y="855">3 مسكّرة</text><text class="lbl" x="1160" y="855">4 نص (رجوع)</text>
+<text class="lbl" x="200" y="855">&#x202B;1 مفتوحة&#x202C;</text><text class="lbl" x="520" y="855">&#x202B;2 نص&#x202C;</text><text class="lbl" x="840" y="855">&#x202B;3 مسكّرة&#x202C;</text><text class="lbl" x="1160" y="855">&#x202B;4 نص (رجوع)&#x202C;</text>
 
 <!-- HANDS -->
-<text class="ttl" x="1460" y="937">الإيدين</text>
+<text class="ttl" x="1460" y="937">&#x202B;الإيدين&#x202C;</text>
 <g transform="translate(110,1060) scale(4)"><path class="hd" d="M-7,6 Q-9,-2 -7,-8 L-6,-15 Q-5,-17 -3.5,-15 L-3,-8 L-2,-17 Q-1,-19 0.5,-17 L0.5,-8 L2,-16 Q3,-18 4.5,-16 L3.5,-7 L6,-12 Q8,-13 8,-11 L5,0 Q3,7 -1,8 Q-5,8 -7,6Z"/></g>
 <g transform="translate(290,1060) scale(4)"><path class="hd" d="M-7,-5 Q-7,-10 -2,-10 L5,-10 Q9,-9 9,-4 L8,4 Q7,8 1,8 L-4,8 Q-8,7 -8,2Z"/><path class="ink" d="M-7,-3 H3 M-7,1 H3 M-6,5 H3" stroke-width="1.1"/></g>
 <g transform="translate(470,1060) scale(4)"><path class="hd" d="M-8,-2 Q-8,-7 -3,-7 L14,-8 Q17,-8 17,-5.5 Q17,-3 14,-3 L5,-2.5 Q7,0 6,4 Q4,8 -2,8 Q-8,7 -8,-2Z"/><path class="ink" d="M-5,2 H3" stroke-width="1.1"/></g>
@@ -93,10 +93,10 @@
 <g transform="translate(1010,1060) scale(4)"><path class="hd" d="M-6,8 Q-10,2 -9,-4 L-12,-11 Q-12,-13 -10,-13 L-5,-7 L-5,-17 Q-4,-19 -2,-17 L-1,-8 L1,-18 Q2,-20 4,-18 L4,-8 L7,-15 Q9,-16 9.5,-14 L7,-4 Q8,4 3,8 Q-2,10 -6,8Z"/><path class="ink" d="M14,-16 q4,4 0,9 M18,-20 q7,8 0,17" stroke-width="1.4"/></g>
 <g transform="translate(1190,1060) scale(4)"><path class="hd" d="M-6,-8 Q4,-12 8,-4 Q10,4 4,8 Q-2,10 -6,7 Q-1,6 2,3 Q4,-1 1,-4 Q-2,-6 -6,-4Z"/></g>
 <g transform="translate(1370,1060) scale(4)"><circle class="hd" cx="0" cy="0" r="6.5"/></g>
-<text class="lbl" x="110" y="1170">مفتوحة</text><text class="lbl" x="290" y="1170">قبضة</text><text class="lbl" x="470" y="1170">بتأشّر</text><text class="lbl" x="650" y="1170">لايك</text><text class="lbl" x="830" y="1170">سلام ✌</text><text class="lbl" x="1010" y="1170">بتسلّم</text><text class="lbl" x="1190" y="1170">ماسكة شي</text><text class="lbl" x="1370" y="1170">بسيطة (للبعيد)</text>
+<text class="lbl" x="110" y="1170">&#x202B;مفتوحة&#x202C;</text><text class="lbl" x="290" y="1170">&#x202B;قبضة&#x202C;</text><text class="lbl" x="470" y="1170">&#x202B;بتأشّر&#x202C;</text><text class="lbl" x="650" y="1170">&#x202B;لايك&#x202C;</text><text class="lbl" x="830" y="1170">&#x202B;سلام ✌&#x202C;</text><text class="lbl" x="1010" y="1170">&#x202B;بتسلّم&#x202C;</text><text class="lbl" x="1190" y="1170">&#x202B;ماسكة شي&#x202C;</text><text class="lbl" x="1370" y="1170">&#x202B;بسيطة (للبعيد)&#x202C;</text>
 
 <!-- FLOWER + SPINES -->
-<text class="ttl" x="1460" y="1252">الوردة والشوك (بيعبّروا مع الوجه)</text>
+<text class="ttl" x="1460" y="1252">&#x202B;الوردة والشوك (بيعبّروا مع الوجه)&#x202C;</text>
 <g transform="translate(130,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spines"/><use href="#flower"/></g>
 <g transform="translate(330,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spines"/><g transform="translate(11 -248) scale(1.35) translate(-11 248)"><use href="#flower"/></g></g>
 <g transform="translate(530,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spines"/><g transform="rotate(70 4 -246)"><use href="#flower"/></g></g>
@@ -104,14 +104,14 @@
 <g transform="translate(990,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spines"/></g>
 <g transform="translate(1190,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><use href="#spinesUp"/></g>
 <g transform="translate(1390,1385) scale(2.6) translate(0,236)"><use href="#cactus"/><g fill="none" stroke="#2A1810" stroke-width="0.85" stroke-linecap="round"><path d="M-11,-236 l-3,1 M-12,-214 l-4,1 M0,-228 l-3,1 M0,-206 l-3,1 M11,-236 l3,1 M12,-214 l4,1"/></g></g>
-<text class="lbl" x="130" y="1510">عادية</text><text class="lbl" x="330" y="1510">متفتّحة (فرح)</text><text class="lbl" x="530" y="1510">ذبلانة (حزن)</text><text class="lbl" x="730" y="1510">بتتساقط (مرض)</text><text class="lbl" x="990" y="1510" style="font-size:19px">شوك عادي</text><text class="lbl" x="1190" y="1510" style="font-size:19px">شوك واقف (خوف/غضب)</text><text class="lbl" x="1390" y="1510" style="font-size:19px">شوك نايم (راحة)</text>
+<text class="lbl" x="130" y="1510">&#x202B;عادية&#x202C;</text><text class="lbl" x="330" y="1510">&#x202B;متفتّحة (فرح)&#x202C;</text><text class="lbl" x="530" y="1510">&#x202B;ذبلانة (حزن)&#x202C;</text><text class="lbl" x="730" y="1510">&#x202B;بتتساقط (مرض)&#x202C;</text><text class="lbl" x="990" y="1510" style="font-size:19px">&#x202B;شوك عادي&#x202C;</text><text class="lbl" x="1190" y="1510" style="font-size:19px">&#x202B;شوك واقف (خوف/غضب)&#x202C;</text><text class="lbl" x="1390" y="1510" style="font-size:19px">&#x202B;شوك نايم (راحة)&#x202C;</text>
 
 <!-- PALETTE -->
-<text class="ttl" x="1460" y="1597">الألوان</text>
+<text class="ttl" x="1460" y="1597">&#x202B;الألوان&#x202C;</text>
 <g stroke="#2A1810" stroke-width="3">
 <rect x="40" y="1625" width="120" height="120" rx="14" fill="#6FB25C"/><rect x="215" y="1625" width="120" height="120" rx="14" fill="#4E8F45"/><rect x="390" y="1625" width="120" height="120" rx="14" fill="#D9703F"/><rect x="565" y="1625" width="120" height="120" rx="14" fill="#B5552C"/><rect x="740" y="1625" width="120" height="120" rx="14" fill="#F07E74"/><rect x="915" y="1625" width="120" height="120" rx="14" fill="#D45F5C"/><rect x="1090" y="1625" width="120" height="120" rx="14" fill="#FF7EA8"/><rect x="1265" y="1625" width="120" height="120" rx="14" fill="#2A1810"/>
 </g>
 <text class="hex" x="100" y="1780">#6FB25C</text><text class="hex" x="275" y="1780">#4E8F45</text><text class="hex" x="450" y="1780">#D9703F</text><text class="hex" x="625" y="1780">#B5552C</text><text class="hex" x="800" y="1780">#F07E74</text><text class="hex" x="975" y="1780">#D45F5C</text><text class="hex" x="1150" y="1780">#FF7EA8</text><text class="hex" x="1325" y="1780">#2A1810</text>
-<text class="lbl" x="100" y="1820">صبّارة</text><text class="lbl" x="275" y="1820">ظل الصبّارة</text><text class="lbl" x="450" y="1820">الأصيص</text><text class="lbl" x="625" y="1820">ظل الأصيص</text><text class="lbl" x="800" y="1820">الجسم</text><text class="lbl" x="975" y="1820">ظل الجسم</text><text class="lbl" x="1150" y="1820">الوردة</text><text class="lbl" x="1325" y="1820">الخط</text>
-<text class="lbl" x="750" y="1865" style="font-size:22px">الخط: سمك 1.9 للأجسام · 1.5 للعيون · الظل دايماً على اليمين (الضو من الشمال)</text>
+<text class="lbl" x="100" y="1820">&#x202B;صبّارة&#x202C;</text><text class="lbl" x="275" y="1820">&#x202B;ظل الصبّارة&#x202C;</text><text class="lbl" x="450" y="1820">&#x202B;الأصيص&#x202C;</text><text class="lbl" x="625" y="1820">&#x202B;ظل الأصيص&#x202C;</text><text class="lbl" x="800" y="1820">&#x202B;الجسم&#x202C;</text><text class="lbl" x="975" y="1820">&#x202B;ظل الجسم&#x202C;</text><text class="lbl" x="1150" y="1820">&#x202B;الوردة&#x202C;</text><text class="lbl" x="1325" y="1820">&#x202B;الخط&#x202C;</text>
+<text class="lbl" x="750" y="1865" style="font-size:22px">&#x202B;الخط: سمك 1.9 للأجسام · 1.5 للعيون · الظل دايماً على اليمين (الضو من الشمال)&#x202C;</text>
 </svg>

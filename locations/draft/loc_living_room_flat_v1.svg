@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <!-- hand-drawn wobble: subtle irregular edges -->
+  <filter id="wob" x="-2%" y="-2%" width="104%" height="104%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="2" seed="11"/>
+    <feDisplacementMap in="SourceGraphic" scale="4"/>
+  </filter>
+</defs>
+<g filter="url(#wob)" stroke="#4A2C20" stroke-linejoin="round" stroke-linecap="round">
+
+  <!-- WALL: flat + one shade band -->
+  <rect x="-20" y="-20" width="1960" height="800" fill="#E9D8B4" stroke="none"/>
+  <path d="M-20 -20 H1940 V90 H-20Z" fill="#DCC69C" stroke="none"/>
+  <!-- simple wall pattern: sparse dots -->
+  <g fill="#DCC69C" stroke="none">
+    <circle cx="160" cy="260" r="7"/><circle cx="340" cy="420" r="7"/><circle cx="1640" cy="250" r="7"/>
+    <circle cx="1800" cy="430" r="7"/><circle cx="1480" cy="520" r="7"/><circle cx="260" cy="600" r="7"/>
+  </g>
+
+  <!-- FLOOR -->
+  <path d="M-20 780 H1940 V1100 H-20Z" fill="#C98F5A" stroke-width="7"/>
+  <path d="M-20 780 H1940 V815 H-20Z" fill="#B07A48" stroke="none"/>
+  <path d="M-20 760 H1940 V790 H-20Z" fill="#F4E8CF" stroke-width="7"/>
+  <!-- few floor board lines, broken -->
+  <g fill="none" stroke-width="5" opacity=".55">
+    <path d="M120 880 H420"/><path d="M700 930 H1000"/><path d="M1350 870 H1700"/><path d="M300 1010 H620"/><path d="M1200 1030 H1550"/>
+  </g>
+
+  <!-- WINDOW -->
+  <g stroke-width="9">
+    <rect x="1280" y="170" width="420" height="380" rx="14" fill="#F4E8CF"/>
+    <rect x="1310" y="200" width="360" height="320" rx="6" fill="#9FD3D6" stroke-width="6"/>
+    <path d="M1310 410 Q1400 360 1490 400 T1670 380 V520 H1310Z" fill="#8CC4C4" stroke="none"/>
+    <circle cx="1580" cy="280" r="34" fill="#FFE08A" stroke-width="6"/>
+    <path d="M1490 200 V520 M1310 360 H1670" fill="none" stroke-width="8"/>
+    <rect x="1260" y="545" width="460" height="28" rx="8" fill="#F4E8CF"/>
+  </g>
+  <!-- curtains: flat + one shade -->
+  <g stroke-width="8">
+    <path d="M1230 140 H1330 Q1320 380 1350 600 H1240 Q1220 380 1230 140Z" fill="#E86F55"/>
+    <path d="M1290 150 Q1285 380 1305 590 H1340 Q1315 380 1325 150Z" fill="#C9553F" stroke="none"/>
+    <path d="M1650 140 H1750 Q1760 380 1740 600 H1630 Q1660 380 1650 140Z" fill="#E86F55"/>
+    <path d="M1700 150 Q1715 380 1700 590 H1735 Q1752 380 1742 150Z" fill="#C9553F" stroke="none"/>
+    <path d="M1200 135 H1780" fill="none" stroke-width="11"/>
+  </g>
+
+  <!-- PICTURE FRAME -->
+  <g stroke-width="8">
+    <rect x="560" y="190" width="300" height="220" rx="10" fill="#F4E8CF"/>
+    <rect x="590" y="220" width="240" height="160" rx="4" fill="#A9CFA0" stroke-width="5"/>
+    <path d="M590 380 L670 290 L730 345 L770 305 L830 380Z" fill="#6FA36A" stroke-width="5"/>
+    <circle cx="790" cy="255" r="16" fill="#FFE08A" stroke-width="4"/>
+  </g>
+
+  <!-- LAMP -->
+  <g stroke-width="8">
+    <path d="M300 300 H420 L450 410 H270Z" fill="#FFD66B"/>
+    <path d="M380 300 H420 L450 410 H410Z" fill="#E9B94A" stroke="none"/>
+    <path d="M360 410 V760" fill="none" stroke-width="10"/>
+    <ellipse cx="360" cy="770" rx="70" ry="16" fill="#4A2C20"/>
+  </g>
+
+  <!-- SOFA (warm, contrasts with green cactus) -->
+  <g stroke-width="9">
+    <rect x="520" y="480" width="760" height="230" rx="40" fill="#5C8FBF"/>
+    <rect x="520" y="480" width="760" height="60" rx="30" fill="#4B7AA7" stroke="none"/>
+    <rect x="560" y="610" width="680" height="150" rx="30" fill="#6EA0CE"/>
+    <path d="M900 615 V755" fill="none" stroke-width="6"/>
+    <rect x="460" y="560" width="120" height="210" rx="40" fill="#5C8FBF"/>
+    <rect x="1220" y="560" width="120" height="210" rx="40" fill="#5C8FBF"/>
+    <path d="M590 770 V820 M1210 770 V820" stroke-width="16"/>
+    <!-- cushion -->
+    <rect x="1080" y="540" width="130" height="110" rx="26" fill="#FFD66B" transform="rotate(-8 1145 595)"/>
+  </g>
+
+  <!-- RUG -->
+  <g stroke-width="8">
+    <ellipse cx="900" cy="935" rx="520" ry="95" fill="#E86F55"/>
+    <ellipse cx="900" cy="935" rx="420" ry="65" fill="none" stroke="#F4E8CF" stroke-width="9" stroke-dasharray="40 26"/>
+  </g>
+
+  <!-- SIDE TABLE + MUG -->
+  <g stroke-width="8">
+    <rect x="1440" y="640" width="200" height="26" rx="8" fill="#B07A48"/>
+    <path d="M1465 666 V820 M1615 666 V820" stroke-width="12"/>
+    <rect x="1500" y="590" width="56" height="52" rx="8" fill="#F4E8CF"/>
+    <path d="M1556 604 q24 0 24 18 q0 16 -24 16" fill="none" stroke-width="7"/>
+  </g>
+</g>
+</svg>

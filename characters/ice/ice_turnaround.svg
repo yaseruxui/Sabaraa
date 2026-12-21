@@ -48,7 +48,7 @@
 <style>.lid{fill:#94D2EC}</style>
 <style>.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect width="1500" height="900" fill="#FBEBD0"/>
-<text class="ttl" x="750" y="52">زوايا التلج</text>
+<text class="ttl" x="750" y="52">&#x202B;زوايا التلج&#x202C;</text>
 <path d="M30,800 H1470" stroke="#D9BE8C" stroke-width="4"/>
 <path d="M220,90 V800" stroke="#E3C79A" stroke-width="2" stroke-dasharray="6 8"/>
 <path d="M590,90 V800" stroke="#E3C79A" stroke-width="2" stroke-dasharray="6 8"/>
@@ -105,8 +105,8 @@
 <use href="#hBack"/>
 </g></g>
 </g>
-<text class="lbl" x="220" y="860">أمام</text>
-<text class="lbl" x="590" y="860">ثلاث أرباع</text>
-<text class="lbl" x="960" y="860">جنب</text>
-<text class="lbl" x="1310" y="860">ورا</text>
+<text class="lbl" x="220" y="860">&#x202B;أمام&#x202C;</text>
+<text class="lbl" x="590" y="860">&#x202B;ثلاث أرباع&#x202C;</text>
+<text class="lbl" x="960" y="860">&#x202B;جنب&#x202C;</text>
+<text class="lbl" x="1310" y="860">&#x202B;ورا&#x202C;</text>
 </svg>

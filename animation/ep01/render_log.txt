@@ -1,0 +1,71 @@
+worker 1 frame 595
+worker 0 frame 594
+worker 5 frame 599
+worker 3 frame 597
+worker 4 frame 598
+worker 2 frame 596
+worker 1 frame 1195
+worker 5 frame 1199
+worker 0 frame 1194
+worker 3 frame 1197
+worker 4 frame 1198
+worker 2 frame 1196
+frames 1380 in 131s
+done opening
+worker 4 frame 598
+worker 0 frame 594
+worker 3 frame 597
+worker 1 frame 595
+worker 2 frame 596
+worker 5 frame 599
+worker 4 frame 1198
+worker 3 frame 1197
+worker 0 frame 1194
+worker 5 frame 1199
+worker 2 frame 1196
+worker 1 frame 1195
+frames 1578 in 146s
+done sec1
+frames 510 in 53s
+done sec2
+worker 5 frame 599
+worker 4 frame 598
+worker 2 frame 596
+worker 0 frame 594
+worker 3 frame 597
+worker 1 frame 595
+frames 663 in 88s
+done sec3
+worker 3 frame 597
+worker 0 frame 594
+worker 5 frame 599
+worker 4 frame 598
+worker 2 frame 596
+worker 1 frame 595
+frames 963 in 126s
+done sec4
+frames 513 in 54s
+done sec5
+worker 0 frame 594
+worker 1 frame 595
+worker 3 frame 597
+worker 2 frame 596
+worker 4 frame 598
+worker 5 frame 599
+worker 1 frame 1195
+worker 0 frame 1194
+worker 3 frame 1197
+worker 5 frame 1199
+worker 2 frame 1196
+worker 4 frame 1198
+frames 1350 in 138s
+done sec6
+worker 5 frame 599
+worker 1 frame 595
+worker 2 frame 596
+worker 0 frame 594
+worker 3 frame 597
+worker 4 frame 598
+frames 960 in 83s
+done sec7
+ALL DONE

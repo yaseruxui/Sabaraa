@@ -48,10 +48,10 @@
 <rect x="15" y="1025" width="230" height="320" rx="20"/><rect x="252" y="1025" width="230" height="320" rx="20"/><rect x="489" y="1025" width="230" height="320" rx="20"/><rect x="726" y="1025" width="230" height="320" rx="20"/><rect x="963" y="1025" width="230" height="320" rx="20"/>
 </g>
 <g font-family="Segoe UI, Tahoma, sans-serif" font-size="24" fill="#5A3A28" text-anchor="middle">
-<text x="130" y="328">متحمسة</text><text x="367" y="328">مرعوبة</text><text x="604" y="328">محتارة</text><text x="841" y="328">متوترة</text><text x="1078" y="328">بتقلب عيونها</text>
-<text x="130" y="663">بتترجى</text><text x="367" y="663">مصمّمة</text><text x="604" y="663">بتصرّخ</text><text x="841" y="663">جوعانة</text><text x="1078" y="663">انفجر مخها</text>
-<text x="130" y="998">بتصفّر ببراءة</text><text x="367" y="998">بتعطس</text><text x="604" y="998">بتبوس</text><text x="841" y="998">خجولة</text><text x="1078" y="998">مش مصدقة</text>
-<text x="130" y="1333">منزعجة</text><text x="367" y="1333">تعبانة</text><text x="604" y="1333">مذعورة</text><text x="841" y="1333">بتضحك بجنون</text><text x="1078" y="1333">حالمة</text>
+<text x="130" y="328">&#x202B;متحمسة&#x202C;</text><text x="367" y="328">&#x202B;مرعوبة&#x202C;</text><text x="604" y="328">&#x202B;محتارة&#x202C;</text><text x="841" y="328">&#x202B;متوترة&#x202C;</text><text x="1078" y="328">&#x202B;بتقلب عيونها&#x202C;</text>
+<text x="130" y="663">&#x202B;بتترجى&#x202C;</text><text x="367" y="663">&#x202B;مصمّمة&#x202C;</text><text x="604" y="663">&#x202B;بتصرّخ&#x202C;</text><text x="841" y="663">&#x202B;جوعانة&#x202C;</text><text x="1078" y="663">&#x202B;انفجر مخها&#x202C;</text>
+<text x="130" y="998">&#x202B;بتصفّر ببراءة&#x202C;</text><text x="367" y="998">&#x202B;بتعطس&#x202C;</text><text x="604" y="998">&#x202B;بتبوس&#x202C;</text><text x="841" y="998">&#x202B;خجولة&#x202C;</text><text x="1078" y="998">&#x202B;مش مصدقة&#x202C;</text>
+<text x="130" y="1333">&#x202B;منزعجة&#x202C;</text><text x="367" y="1333">&#x202B;تعبانة&#x202C;</text><text x="604" y="1333">&#x202B;مذعورة&#x202C;</text><text x="841" y="1333">&#x202B;بتضحك بجنون&#x202C;</text><text x="1078" y="1333">&#x202B;حالمة&#x202C;</text>
 </g>
 <g stroke-linecap="round" stroke-linejoin="round">
 

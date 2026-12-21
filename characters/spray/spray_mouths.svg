@@ -52,32 +52,32 @@
 <style>.lid{fill:#8E1E26}</style>
 <style>.lo{fill:none;stroke:#2A1810;stroke-width:12.5;stroke-linecap:round;stroke-linejoin:round}.ao{fill:none;stroke:#2A1810;stroke-width:11.5;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect width="1500" height="1180" fill="#FBEBD0"/>
-<text class="ttl" x="750" y="52">أفواه البخّاخ (Lip Sync)</text>
+<text class="ttl" x="750" y="52">&#x202B;أفواه البخّاخ (Lip Sync)&#x202C;</text>
 <rect x="15" y="80" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(250,230) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="ink" d="M-5,-168 Q0,-166 5,-168" stroke-width="1.9"/><use href="#bow"/></g>
-<text class="lbl" x="250" y="398">Rest (ساكت)</text>
+<text class="lbl" x="250" y="398">&#x202B;Rest (ساكت)&#x202C;</text>
 <rect x="515" y="80" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(750,230) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="m" d="M-8,-173 Q0,-174 8,-173 Q7,-160 0,-159 Q-7,-160 -8,-173Z"/><path d="M-4.5,-161.5 Q0,-166 4.5,-161.5 Q0,-159.6 -4.5,-161.5Z" fill="#E8706A"/><use href="#bow"/></g>
-<text class="lbl" x="750" y="398">آ / A-I</text>
+<text class="lbl" x="750" y="398">&#x202B;آ / A-I&#x202C;</text>
 <rect x="1015" y="80" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(1250,230) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="m" d="M-10,-171 Q0,-173 10,-171 Q8,-163 0,-163 Q-8,-163 -10,-171Z"/><path d="M-9,-170.6 Q0,-172.4 9,-170.6 L8.5,-168.5 Q0,-170 -8.5,-168.5Z" fill="#fff"/><use href="#bow"/></g>
-<text class="lbl" x="1250" y="398">إ / E</text>
+<text class="lbl" x="1250" y="398">&#x202B;إ / E&#x202C;</text>
 <rect x="15" y="440" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(250,590) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><ellipse class="m" cx="0" cy="-167" rx="5.5" ry="6.5"/><path d="M-3,-163 Q0,-165.5 3,-163 Q0,-161.2 -3,-163Z" fill="#E8706A"/><use href="#bow"/></g>
-<text class="lbl" x="250" y="758">أو / O</text>
+<text class="lbl" x="250" y="758">&#x202B;أو / O&#x202C;</text>
 <rect x="515" y="440" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(750,590) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><ellipse class="m" cx="0" cy="-167" rx="3.4" ry="4"/><path class="ink" d="M-5,-167 a5,5.6 0 1 0 10,0 a5,5.6 0 1 0 -10,0" stroke-width="1.6"/><use href="#bow"/></g>
-<text class="lbl" x="750" y="758">و / U-W</text>
+<text class="lbl" x="750" y="758">&#x202B;و / U-W&#x202C;</text>
 <rect x="1015" y="440" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(1250,590) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="ink" d="M-7,-168 Q0,-166.5 7,-168" stroke-width="2.6"/><path class="ink" d="M-4,-165 Q0,-164 4,-165" stroke-width="1.1"/><use href="#bow"/></g>
-<text class="lbl" x="1250" y="758">م ب / M-B-P</text>
+<text class="lbl" x="1250" y="758">&#x202B;م ب / M-B-P&#x202C;</text>
 <rect x="15" y="800" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(250,950) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="m" d="M-8,-170 Q0,-171 8,-170 Q6,-165 0,-165 Q-6,-165 -8,-170Z"/><path d="M-6,-170.4 L6,-170.4 L5.5,-167.8 L-5.5,-167.8Z" fill="#fff" stroke="#2A1810" stroke-width="0.8"/><use href="#bow"/></g>
-<text class="lbl" x="250" y="1118">ف / F-V</text>
+<text class="lbl" x="250" y="1118">&#x202B;ف / F-V&#x202C;</text>
 <rect x="515" y="800" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(750,950) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><path class="m" d="M-8,-172 Q0,-173 8,-172 Q7,-161 0,-160 Q-7,-161 -8,-172Z"/><path d="M-4,-171 Q0,-175 4,-171 L3,-166 Q0,-164.5 -3,-166Z" fill="#E8706A" stroke="#2A1810" stroke-width="0.8"/><use href="#bow"/></g>
-<text class="lbl" x="750" y="1118">ل ث / L-Th</text>
+<text class="lbl" x="750" y="1118">&#x202B;ل ث / L-Th&#x202C;</text>
 <rect x="1015" y="800" width="470" height="340" rx="22" fill="#F6DDB6"/>
 <g transform="translate(1250,950) scale(2.2) translate(0,204)" filter="url(#wob)"><use href="#shell"/><use href="#fEvilRest"/><rect x="-9" y="-171" width="18" height="6" rx="2.5" fill="#fff" stroke="#2A1810" stroke-width="1.5"/><path class="ink" d="M-9,-168 H9" stroke-width="0.9"/><use href="#bow"/></g>
-<text class="lbl" x="1250" y="1118">س ز ت / S-T</text>
+<text class="lbl" x="1250" y="1118">&#x202B;س ز ت / S-T&#x202C;</text>
 </svg>

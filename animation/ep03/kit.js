@@ -153,7 +153,7 @@ function TALK(t, o = {}) {
   const tk = o.mute ? 0 : talk();
   let w = (o.room || PL.living)(t, o.roomO || {});
   w += o.under || '';
-  w += RG('cactus', { back: o.cape ? CAPE(t, 0.4) : '', x: o.x || 960, y: 1180, s: o.s || 1.75, flip: o.flip, lean: (o.lean || 0) + Math.sin(t * 1.3) * 1.2, arms: o.arms || { l: [14, 8], r: [14, 8] }, legs: o.legs, hold: o.hold, holdS: o.holdS, holdRot: o.holdRot,
+  w += RG('cactus', { back: o.cape ? CAPE(t, 0.05) : '', front: o.cape ? KNOT : '', x: o.x || 960, y: 1180, s: o.s || 1.75, flip: o.flip, lean: (o.lean || 0) + Math.sin(t * 1.3) * 1.2, arms: o.arms || { l: [14, 8], r: [14, 8] }, legs: o.legs, hold: o.hold, holdS: o.holdS, holdRot: o.holdRot,
     head: { face: o.face || 'fSmug', talk: tk, rot: (o.rot || 0) + Math.sin(t * 1.7) * 2, over: o.over || '' }, bob: Math.sin(t * 2.2) * 2 });
   w += o.top || '';
   return camAt(w, o.cx || 960, o.cy || 560, o.z || 1);

@@ -17,7 +17,7 @@ Object.assign(SC, {
     const p1 = AT('p1'), p2 = AT('p2'), p3 = AT('p3'), p4 = AT('p4');
     if (t < p2 - 0.3) { // card 1 + «وده... أنا»
       const me = t > p1 + 2.2;
-      return TYPEINTRO(t, 0, p1, { who: RG('cactus', { x: 1460, y: 960, s: 1.35, back: me ? CAPE(t, 0.6) : '', arms: { l: [14, 8], r: me ? [40, -40, 30] : [14, 8] }, head: { face: me ? 'fSmug' : 'fHappy', talk: talk(), rot: Math.sin(t * 2) * 3 } }) });
+      return TYPEINTRO(t, 0, p1, { who: RG('cactus', { x: 1460, y: 960, s: 1.35, back: me ? CAPE(t, 0.55) : '', front: me ? KNOT : '', arms: { l: [14, 8], r: me ? [40, -40, 30] : [14, 8] }, head: { face: me ? 'fSmug' : 'fHappy', talk: talk(), rot: Math.sin(t * 2) * 3 } }) });
     }
     if (t < p3 - 0.2) { // Saturday morning, crazy energy, she grabs a paper
       const k = FR(t, 'p2');
@@ -54,7 +54,7 @@ Object.assign(SC, {
     }
     if (d === 1) { // cold: wrapped in the blanket, shivering, snow
       w += `<rect x="-3000" y="-2000" width="8000" height="5000" fill="#7AB8E8" opacity="0.3"/>`;
-      w += RG('cactus', { x: 1000 + Math.sin(t * 70) * 5, y: 860, s: 1.25, back: CAPE(t, 0.2), head: { face: 'fDroop', rot: Math.sin(t * 60) * 2 }, arms: { l: [35, 20], r: [35, 20] } });
+      w += RG('cactus', { x: 1000 + Math.sin(t * 70) * 5, y: 860, s: 1.25, back: CAPE(t, 0), front: KNOT, head: { face: 'fDroop', rot: Math.sin(t * 60) * 2 }, arms: { l: [35, 20], r: [35, 20] } });
       for (let i = 0; i < 14; i++) { const p = (t * 0.25 + i / 14) % 1; w += G((i * 157) % 1920, -100 + p * 1200, 0.25, ICON.snow()); }
     }
     if (d === 2) { // the internet is down: staring at the phone, router blinking red

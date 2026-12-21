@@ -81,7 +81,7 @@ function RG(kind, o = {}) {
   const hold = (side, a) => (o.hold && o.hold[side]) ? `<g transform="translate(${n1(a.hx)},${n1(a.hy)}) rotate(${o.holdRot && o.holdRot[side] || 0}) scale(${o.holdS || 0.42})">${o.hold[side]}</g>` : '';
   if (kind === 'spray') up = torso + head + la.svg + ra.svg + hold('l', la) + hold('r', ra);
   else up = torso + la.svg + ra.svg + (o.belly || '') + head + hold('l', la) + hold('r', ra);
-  up = (o.under || '') + up + (o.face2 || '');
+  up = (o.under || '') + up + (o.face2 || '') + (o.front || '');
   up = `<g transform="translate(0,${n1((o.bob || 0) + (o.sit || 0))}) rotate(${n1(o.lean || 0)} 0 -74)">${up}</g>`;
   const sh = o.noShadow ? '' : `<ellipse cx="0" cy="0" rx="30" ry="4.5" fill="#000" opacity="0.16"/>`;
   return `<g transform="translate(${n1(o.x || 0)},${n1(o.y || 0)}) scale(${n1(s * fl * 1000) / 1000},${n1(s * (o.sq || 1) * 1000) / 1000})" class="K_${c.p}">${sh}${body}${up}${o.top || ''}</g>`;

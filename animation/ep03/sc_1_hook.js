@@ -1,14 +1,27 @@
 // 1. hook «صباح السبت الموعود» + intro + title
 const ALARM = { x: 1040, y: 730, s: 0.8 };
-// the blanket hanging from her shoulders like a cape (body-local coords), flapping with k
-const CAPE = (t, k = 1) => `<g transform="translate(0 -132) rotate(${f2(Math.sin(t * 9) * 5 * k)}) scale(${f2(0.26 + 0.06 * k)} ${f2(0.42)}) translate(0 125)"><use href="#p_blanket_cape"/></g>`;
+// the blanket tied at her neck as a cape (body-local coords). fly 0 = hangs down behind her, 1 = flies out sideways in the wind
+function CAPE(t, fly = 1) {
+  const f = cl(fly), a = (6 + 70 * f + Math.sin(t * 7) * 6 * f) * Math.PI / 180, Lc = 128;
+  const dir = [Math.sin(a), Math.cos(a)], n = [Math.cos(a), -Math.sin(a)];
+  const top = -134, c = [dir[0] * Lc, top + dir[1] * Lc], wv = Math.sin(t * 11) * 9 * f + Math.sin(t * 2.5) * 2;
+  const hw = 30 + 14 * f, hl = [c[0] - n[0] * hw, c[1] - n[1] * hw], hr = [c[0] + n[0] * hw, c[1] + n[1] * hw];
+  const p = (x, y) => n1(x) + ',' + n1(y), mid = (u, w) => [dir[0] * Lc * u + n[0] * w, top + dir[1] * Lc * u + n[1] * w];
+  const ml = mid(0.5, -24 - 8 * f + wv * 0.6), mr = mid(0.5, 24 + 8 * f + wv * 0.6), h1 = [c[0] - n[0] * hw * 0.5 + dir[0] * (8 + wv), c[1] - n[1] * hw * 0.5 + dir[1] * (8 + wv)], h2 = [c[0] + n[0] * hw * 0.5 + dir[0] * (2 - wv), c[1] + n[1] * hw * 0.5 + dir[1] * (2 - wv)];
+  const d = `M${p(-11, top)} Q${p(...ml)} ${p(...hl)} Q${p(...h1)} ${p(...c)} Q${p(...h2)} ${p(...hr)} Q${p(...mr)} ${p(11, top)}Z`;
+  let s = `<path d="${d}" fill="#9B7BC8" stroke="${OL}" stroke-width="1.8" stroke-linejoin="round"/>`;
+  s += `<path d="M${p(3, top)} Q${p(...mid(0.5, 14 + wv * 0.6))} ${p(...hr)} Q${p(...mr)} ${p(11, top)}Z" fill="#7B5BA8" opacity="0.5"/>`;
+  [[0.35, -8], [0.6, 10], [0.82, -12], [0.8, 18]].forEach(([u, w]) => { const q = mid(u, w + wv * u * 0.6); s += `<circle cx="${n1(q[0])}" cy="${n1(q[1])}" r="3.2" fill="#FFD23F" stroke="${OL}" stroke-width="1"/>`; });
+  return s;
+}
+// the knot at the neck (drawn in front of the body)
+const KNOT = `<path d="M-12,-136 Q0,-130 12,-136 L9,-130 Q0,-126 -9,-130Z" fill="#9B7BC8" stroke="#2A1810" stroke-width="1.5"/><ellipse cx="0" cy="-131" rx="4.5" ry="3.5" fill="#7B5BA8" stroke="#2A1810" stroke-width="1.3"/><path d="M-2,-128 L-7,-118 L-1,-120Z M2,-128 L7,-117 L1,-120Z" fill="#9B7BC8" stroke="#2A1810" stroke-width="1.2" stroke-linejoin="round"/>`;
 // the cactus asleep / rising on the couch. k: 0 lying .. 1 standing hero
 function RISE(t, k, o = {}) {
   const x = lerp(1270, 1000, k), y = lerp(640, 860, k), rot = lerp(-90, 0, sm(k));
-  const cape = k > 0.05 ? CAPE(t, k) : '';
+  const cape = k > 0.05 ? CAPE(t, sm(cl(k * 1.6))) : '';
   let c = RG('cactus', { s: 1.05, noShadow: k < 0.9, arms: k > 0.5 ? { l: [lerp(10, 40, k), 6], r: [lerp(10, 150, k), -10, 40] } : { l: [8, 6], r: [8, 6] },
-    head: { face: o.face || (k < 0.05 ? 'fDroop' : 'fDet'), talk: o.talk || 0, rot: o.hrot || 0 }, back: cape });
-  if (k < 0.05) c += G(-10, -110, 0.42, `<use href="#p_blanket_cape"/>`, 90);
+    head: { face: o.face || (k < 0.05 ? 'fDroop' : 'fDet'), talk: o.talk || 0, rot: o.hrot || 0 }, back: cape, front: k > 0.05 ? KNOT : `<g transform="translate(0,-70) rotate(90) scale(0.46,0.22)"><use href="#p_blanket_cape"/></g>` });
   return G(x, y, 1, c, rot);
 }
 Object.assign(SC, {

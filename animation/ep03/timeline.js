@@ -1,5 +1,5 @@
 // Episode 03 timing. Two modes:
-//  1) no voice yet: every line gets an estimated length (words ≈ 0.36s, «...» ≈ 0.45s, comma/full stop ≈ 0.15s)
+//  1) no voice yet: every line gets an estimated length (words ≈ 0.36s, «...» ≈ 0.35s, punctuation ≈ 0.12s)
 //  2) after recording: voices/ep03/narr_times.json = {"h1":[a,b], ...} (seconds inside narr.wav) -> real lengths.
 // CLIPS: {id, scene, who:'narr', src, a, b, at}. SCENES: [start, scene]. AT(id)/END(id) in scene.js.
 const NARR = 'narr.wav';
@@ -8,11 +8,16 @@ let TIMES = (typeof NARR_TIMES !== 'undefined') ? NARR_TIMES : null;
 if (!TIMES && typeof require !== 'undefined') { try { TIMES = require('../../voices/ep03/narr_times.json'); } catch (e) { TIMES = null; } }
 const est = txt => {
   const w = txt.replace(/[.،,:؟?!]/g, ' ').split(/\s+/).filter(Boolean).length;
-  return +(w * 0.36 + (txt.match(/\.\.\./g) || []).length * 0.45 + (txt.match(/[،,:.؟?!]/g) || []).length * 0.12).toFixed(2);
+  return +(w * 0.36 + (txt.match(/\.\.\./g) || []).length * 0.35 + (txt.match(/[،,:.؟?!]/g) || []).length * 0.12).toFixed(2);
 };
+// pace: the gaps written in lines.js were too long (the episode dragged). Every gap is cut to 40%,
+// except the few that carry a visual beat (title card, the falafel lifting his glasses, the slow look at the camera).
+const PACE = 0.4, KEEP = { p1: 2.6, f2: 1.0, n6: 2.0, c5: 0.8, h3: 0.3 };
+const gapOf = (id, g) => KEEP[id] != null ? KEEP[id] : Math.max(0.12, +(g * PACE).toFixed(2));
 let tt = 0, fileT = 0;
 const CLIPS = [], SCENES = [];
-for (const [id, scene, text, gap, e] of LN) {
+for (let [id, scene, text, gap, e] of LN) {
+  gap = gapOf(id, gap);
   tt += gap;
   if (!SCENES.length || SCENES[SCENES.length - 1][1] !== scene) SCENES.push([Math.max(0, +(tt - Math.min(gap, 0.6)).toFixed(2)), scene]);
   let a, b;

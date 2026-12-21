@@ -63,7 +63,7 @@ Object.assign(SC, {
   },
   aunt(t) {
     const n5 = AT('n5'), n6 = AT('n6');
-    if (t < n6 - 1.6) { // ✓ on «أرد على رسالة خالتي», and right away the phone rings
+    if (t < n6 - 1.0) { // ✓ on «أرد على رسالة خالتي», and right away the phone rings
       let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#A8673A"/>` + G(760, 560, 1.4, PLANPAPER(4), -2);
       const tick = seg(t, n5 - 0.2, n5 + 0.3);
       if (tick > 0) w += `<path d="M${f2(760 + 170 * 1.4 - 20)},${f2(560 + (-100 + 3 * 95) * 1.4)} l18,22 l36,-46" fill="none" stroke="#2F9E4E" stroke-width="14" stroke-linecap="round" stroke-dasharray="120" stroke-dashoffset="${f2(120 * (1 - tick))}"/>`;
@@ -72,7 +72,7 @@ Object.assign(SC, {
       return camAt(w, 1000, 540, 1);
     }
     // she looks at the phone, then slowly at the camera: «...بكرة»
-    const k = FR(t, 'n6'), look = seg(t, n6 - 1.2, n6 - 0.2);
+    const k = FR(t, 'n6'), look = seg(t, n6 - 0.9, n6 - 0.1);
     let s = TALK(t, { face: look > 0.5 ? 'fDroop' : 'fShock', z: 1.3, cy: 460, rot: lerp(18, 0, look), arms: { l: [14, 8], r: [70, 20] }, hold: { r: PHONE_S() }, holdS: 0.5 });
     if (k > 0.75) s += `<g>${G(1700, 940, 1, Rc('#8A5230', -200, -120, 400, 240, 10) + `<circle cx="-40" cy="0" r="10" fill="#FFE15A"/><circle cx="40" cy="0" r="10" fill="#FFE15A"/>` + TXa('ههه', 0, -60, 48, '#FFE15A', 8, INK))}</g>`;
     return s;

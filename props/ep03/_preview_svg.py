@@ -39,11 +39,12 @@ def main(src,dst,scale=1.0):
     img=Image.open(io.BytesIO(png)).convert('RGBA')
     for m,t in texts:
         st=style(t); txt=''.join(t.itertext())
+        cls=t.get('class') or ''
         size=float(st.get('font-size','22px').replace('px',''))
         bold=st.get('font-weight','400') in ('700','bold')
         font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf' if bold else '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', int(size*scale*1.0), layout_engine=ImageFont.Layout.RAQM)
         fill=st.get('fill','#2A1810'); op=float(st.get('opacity','1'))
-        x,y=float(t.get('x',0)),float(t.get('y',0)); anchor=t.get('text-anchor','start')
+        x,y=float(t.get('x',0)),float(t.get('y',0)); anchor=t.get('text-anchor') or st.get('text-anchor','start')
         bbox=font.getbbox(txt, direction='rtl' if re.search('[\u0600-\u06FF]',txt) else None)
         tw,th=bbox[2]-bbox[0], bbox[3]-bbox[1]
         pad=8; layer=Image.new('RGBA',(tw+pad*2, int(size*scale*1.6)+pad*2),(0,0,0,0))

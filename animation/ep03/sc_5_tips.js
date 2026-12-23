@@ -23,7 +23,7 @@ Object.assign(SC, {
     let w = ROOM2(t) + DESK(900, 760) + PROP('p_hourglass_5min', 1380, 560, 1.1, k > 0.5 ? 0 : 0);
     const sand = cl(k / 0.55);
     w += Rc('#F2C45A', 1350, 520 + sand * 40, 60, 40 * (1 - sand), 4).replace(`stroke="${INK}"`, 'stroke="none"');
-    w += RG('egg', { x: 880, y: 860, s: 1.3, sit: 20, arms: { l: [70, 30], r: [70, 30] }, hold: { r: BOOK(1) }, holdS: 0.9, head: { face: k > 0.55 ? 'fHappy' : 'fNerv', over: CRACK(1 - seg(k, 0.5, 0.9)) } });
+    w += RG('egg', { x: 880, y: 860, s: 1.3, sit: 42, arms: { l: [70, 30], r: [70, 30] }, hold: { r: BOOK(1) }, holdS: 0.9, head: { face: k > 0.55 ? 'fHappy' : 'fNerv', over: CRACK(1 - seg(k, 0.5, 0.9)) } });
     let top = k > 0.55 ? TAG(1400, 250, lin(k, 0.55, 0.62), 'لسه بتذاكر!', 54, '#FFE15A') : '';
     return TIPFRAME(t, 1, AT('k2'), camAt(w, 1050, 520, 1.15) + top);
   },

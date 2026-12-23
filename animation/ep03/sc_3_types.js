@@ -1,5 +1,11 @@
 // 3-5. the scared one (egg), the editor (ice), the last-night one (falafel)
 const CRACK = (k) => k <= 0 ? '' : `<path d="M14,-224 L8,-212 L16,-204 L6,-192 L14,-182 L4,-170" fill="none" stroke="#2A1810" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="80" stroke-dashoffset="${f2(80 * (1 - k))}"/>`;
+const BENCH = (x, y, w, floor) => Rc('#A8673A', x - w / 2, y, w, 30, 8) + Rc('#8A5230', x - w / 2 + 26, y + 30, 22, floor - y - 30, 6) + Rc('#8A5230', x + w / 2 - 48, y + 30, 22, floor - y - 30, 6);
+// the laptop from behind (its screen faces the one typing): lid back with a small logo, screen light on the face
+const LAPTOP_BACK = (x, y) => `<path d="M${x - 120},${y - 300} L${x + 120},${y - 300} L${x + 190},${y - 440} L${x - 190},${y - 440}Z" fill="#BFE7FF" opacity="0.12"/>` +
+  `<g transform="translate(${x} ${y})"><path d="M-150,-215 H150 V-8 H-150Z" fill="#AEB4BE" stroke="${INK}" stroke-width="7" stroke-linejoin="round"/>` +
+  `<path d="M-150,-215 H150 V-195 H-150Z" fill="#C9CED6" opacity="0.7"/><circle cx="0" cy="-112" r="22" fill="#D7DBE2" stroke="${INK}" stroke-width="4"/>` +
+  `<path d="M-185,-8 H185 L175,4 H-175Z" fill="#8F877B" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/></g>`;
 const DESK = (x, y) => Rc('#A8673A', x - 300, y, 600, 34, 8) + Rc('#8A5230', x - 270, y + 34, 26, 170, 6) + Rc('#8A5230', x + 244, y + 34, 26, 170, 6);
 function ROOM2(t, o = {}) { // a plain bedroom/desk corner
   let s = `<rect x="-3000" y="-2000" width="8000" height="5000" fill="${o.night ? '#2E3150' : '#DCE8D0'}"/>`;
@@ -23,7 +29,7 @@ Object.assign(SC, {
     const flip = t >= e3 - 0.2 && t < e3 + 0.3 || t >= e4 - 0.2 && t < e4 + 0.3;
     w += G(1460, 330, 0.75, CALPAGE('الامتحان', cal, { col: '#F2994A', subSize: cal.length > 6 ? 50 : 96, subCol: cal === 'بكرة!' ? '#C8433A' : INK }), flip ? Math.sin(t * 40) * 10 : -3);
     if (t < e5 - 0.2 || t > e6 - 0.4) w += G(780, 740, 0.9, BOOK(0), -6);
-    w += RG('egg', { x: 960, y: 860, s: 1.3, sit: 20, arms, hold, holdS: hold && hold.r && hold.r.includes('#F2A23A') ? 0.9 : 0.8, head: { face, rot: Math.sin(t * 2) * 3, over: CRACK(crack) } });
+    w += RG('egg', { x: 960, y: 860, s: 1.3, sit: 42, arms, hold, holdS: hold && hold.r && hold.r.includes('#F2A23A') ? 0.9 : 0.8, head: { face, rot: Math.sin(t * 2) * 3, over: CRACK(crack) } });
     if (t >= e4 - 0.2 && t < e5 - 0.2) { w += SWEAT(960, 230, t, 3, 1.2); const nk = lin(t, AT('e4') + (END('e4') - AT('e4')) * 0.6, END('e4')); if (nk > 0) w += G(1500, 700, 0.8 * ob(nk), [['امبارح', -230], ['؟', 0], ['بكرة', 230]].map(([d, x]) => Rc(d === '؟' ? '#FFE15A' : '#FFFFFF', x - 105, -70, 210, 140, 16) + TXa(d, x, 20, d === '؟' ? 90 : 48, d === '؟' ? '#C8433A' : INK)).join('')); }
     if (t >= e6 - 0.1) extra = TAG(1450, 760, lin(t, e6 + (END('e6') - e6) * 0.7, e6 + (END('e6') - e6) * 0.8), 'عبقري', 80, '#FFE15A', INK, -6);
     return camAt(w, 1050, 520, t < e4 ? 1.15 : 1.3) + extra;
@@ -38,7 +44,7 @@ Object.assign(SC, {
       return camAt(w, 960, 540, 1) + FLASH(t, c1 - 0.2, 0.2, '#FFE15A', 0.4);
     }
     if (t < c3 - 0.2) { // ice at the desk with the phone
-      let w = ROOM2(t) + DESK(960, 760) + RG('ice', { x: 960, y: 860, s: 1.3, sit: 20, arms: { l: [60, 26], r: [60, 26] }, hold: { r: PHONE_S() }, holdS: 0.7, head: { face: 'fNerv', rot: 10 } });
+      let w = ROOM2(t) + DESK(960, 760) + RG('ice', { x: 960, y: 860, s: 1.3, sit: 42, arms: { l: [60, 26], r: [60, 26] }, hold: { r: PHONE_S() }, holdS: 0.7, head: { face: 'fNerv', rot: 10 } });
       w += G(1500, 420, 0.42, PHONEBIG({ msg: MSG1 }), 4);
       return camAt(w, 1100, 520, 1.15);
     }
@@ -46,7 +52,7 @@ Object.assign(SC, {
       const k = FR(t, 'c3'), v = Math.min(3, Math.floor(k * 4)), cnt = Math.max(1, Math.round(1 + 11 * k));
       let w = ROOM2(t) + PROP('p_wall_clock_spin', 1560, 260, 0.9, t * 400);
       w += G(820, 600, 0.78, PHONEBIG({ msg: MSGV[v], count: cnt, cursor: Math.sin(t * 12) > 0 }));
-      w += RG('ice', { x: 1420, y: 960, s: 1.0, sit: 20, arms: { l: [60, 26], r: [60, 26] }, head: { face: 'fNerv', rot: 8 } });
+      w += BENCH(1400, 883, 300, 1000) + RG('ice', { x: 1420, y: 960, s: 1.0, sit: 42, arms: { l: [60, 26], r: [60, 26] }, head: { face: 'fNerv', rot: 8 } });
       return camAt(w, 960, 540, 1);
     }
     if (t < c5 - 0.3) { // version 1 vs version 12: identical, the stamp «مطابق»
@@ -60,7 +66,7 @@ Object.assign(SC, {
     const sent = t > c5 - 0.3, rep = lin(t, c5 + 1.0, c5 + 1.3);
     let w = ROOM2(t) + G(760, 560, 0.85, PHONEBIG({ sent: sent ? MSG1 : null, reply: rep > 0 ? rep : 0 }));
     if (rep > 0) w += G(612, 540, 0.85 * ob(rep), ICON.thumb());
-    w += RG('ice', { x: 1360, y: 960, s: 1.1, sit: 20, arms: { l: [40, 20], r: [40, 20] }, head: { face: rep > 0 ? 'fShock' : 'fNerv', rot: rep > 0 ? -6 : 4 } });
+    w += BENCH(1340, 875, 330, 1000) + RG('ice', { x: 1360, y: 960, s: 1.1, sit: 42, arms: { l: [40, 20], r: [40, 20] }, head: { face: rep > 0 ? 'fShock' : 'fNerv', rot: rep > 0 ? -6 : 4 } });
     return camAt(w, 960, 540, lerp(1, 1.1, lin(t, c5, END('c5'))));
   },
   ice2(t) { // the cactus looks at the ice, then at the camera
@@ -90,7 +96,10 @@ Object.assign(SC, {
     if (t < f4 - 0.2) { // all week in the hammock; the deadline days fly off the calendar
       const k = FR(t, 'f3');
       let w = ROOM2(t) + PROP('p_hammock', 960, 640, 1.9);
-      w += G(960, 700 + Math.sin(t * 1.5) * 8, 1, RG('falafel', { s: 1.05, noShadow: 1, arms: { l: [150, -10, 40], r: [150, -10, 40] }, head: { face: 'fHappy', over: SHADES } }), -84 + Math.sin(t * 1.5) * 3);
+      const sway = Math.sin(t * 1.5);
+      w += `<g transform="rotate(${f2(sway * 1.5)} 960 450)">`; // lying inside the sling: feet at the right end, head toward the left pole, the sling's front edge over the body
+      w += G(1225, 648 + sway * 4, 1, RG('falafel', { s: 1.0, noShadow: 1, arms: { l: [150, -10, 40], r: [150, -10, 40] }, head: { face: 'fHappy', over: SHADES } }), -86);
+      w += `<clipPath id="slingClip"><rect x="840" y="300" width="700" height="600"/></clipPath><g clip-path="url(#slingClip)"><g transform="translate(960 640) scale(1.9)"><path d="M-150,-30 Q0,110 150,-30 Q0,48 -150,-30Z" fill="#F0568B" stroke="${INK}" stroke-width="2.5" stroke-linejoin="round"/><path d="M-115,-6 Q0,78 115,-6" fill="none" stroke="#C93D6E" stroke-width="2" opacity="0.6"/></g></g></g>`;
       const days = ['السبت', 'الحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس'], d = Math.min(5, Math.floor(k * 6));
       w += G(1640, 300, 0.6, CALPAGE(days[d], d === 5 ? 'آخر ميعاد' : '', { col: d === 5 ? '#C8433A' : '#5E9A4E', subSize: 60, subCol: '#C8433A' }), -4);
       const fly = (k * 6) % 1; if (d < 5) w += G(1640 + fly * 500, 300 - fly * 300, 0.6, CALPAGE(days[d], '', { col: '#5E9A4E' }), fly * 80, 1 - fly);
@@ -100,7 +109,7 @@ Object.assign(SC, {
       const k = FR(t, 'f4'), cosmic = k > 0.25 && k < 0.6;
       let w = cosmic ? `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#141433"/>` + [...Array(40)].map((_, j) => `<circle cx="${(j * 173) % 1920}" cy="${(j * 97) % 1080}" r="${2 + j % 3}" fill="#FFF6C8" opacity="${f2(0.5 + 0.5 * Math.sin(t * 5 + j))}"/>`).join('') : ROOM2(t, { night: 1 });
       w += RG('falafel', { x: 960, y: 900, s: 1.3, arms: { l: [75 + Math.sin(t * 40) * 14, 20], r: [75 + Math.cos(t * 43) * 14, 20] }, head: { face: 'fNerv', rot: Math.sin(t * 25) * 2 } });
-      w += DESK(960, 720) + PROP('p_laptop', 960, 640, 0.9) + `<path d="M820,560 L1100,560 L1300,860 L640,860Z" fill="#BFE7FF" opacity="0.15"/>`;
+      w += DESK(960, 720) + LAPTOP_BACK(960, 720);
       for (let j = 0; j < 12; j++) { const p = (t * 1.5 + j / 12) % 1, a = j * 0.52; w += E('#F4E3B0', 960 + Math.cos(a) * p * 500, 560 + Math.sin(a) * p * 400, 8, 5, `stroke="none" transform="rotate(${j * 30} ${f2(960 + Math.cos(a) * p * 500)} ${f2(560 + Math.sin(a) * p * 400)})"`); }
       const hh = Math.max(0, 2 - 2 * k);
       w += G(1560, 230, 1, Rc('#2B2B33', -170, -70, 340, 140, 20) + `<text x="0" y="30" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="80" fill="#FF5A4A">${'0' + Math.floor(hh)}:${String(Math.floor((hh % 1) * 60)).padStart(2, '0')}</text>`);

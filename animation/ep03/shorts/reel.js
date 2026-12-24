@@ -1,6 +1,6 @@
 // Vertical Shorts 1080x1920: one type of procrastinator from the episode, with a hook, captions, a comment question and an end card.
 // REEL = { t0, t1 (episode times), hook:[..], caps:[[t0,t1,text]], q:[..], cx, cw }
-const RQ = 3.4, RC = 5.6, RMAIN = REEL.t1 - REEL.t0, RDUR = RMAIN + RQ + RC;
+const RQ = REEL.rq || 3.4, RC = REEL.rc || 5.6, RMAIN = REEL.t1 - REEL.t0, RDUR = RMAIN + RQ + RC;
 const BIG = (txt, y, size, fill, k = 1, rot = 0) => k <= 0 ? '' : `<g transform="translate(540 ${y}) scale(${ob(k).toFixed(3)}) rotate(${rot})">${TXa(txt, 0, 0, size, fill, 14)}</g>`;
 function render(t) {
   NOW = t;
@@ -26,12 +26,13 @@ function render(t) {
     if (ak > 0) s += `<g transform="translate(540 ${1460 + bob}) scale(${ob(ak).toFixed(3)})"><path d="M-60,-90 h120 v90 h70 l-130,130 l-130,-130 h70z" fill="#FFD45A" stroke="${INK}" stroke-width="10" stroke-linejoin="round"/></g>`;
   } else {
     const T = t - RMAIN - RQ, pop = a => cl((T - a) / 0.3);
-    s += BIG('الأنواع الأربعة', 300, 100, '#FFD45A', pop(0), -2) + BIG('في الحلقة كاملة على القناة', 420, 72, '#FFF4D6', pop(0.3));
+    s += BIG('الحلقة كاملة', 300, 100, '#FFD45A', pop(0), -2) + BIG('نازلة قريب على القناة', 420, 72, '#FFF4D6', pop(0.3));
     const bk = pop(1.2), press = T > 2.6 && T < 2.9 ? 0.9 : 1;
     if (bk > 0) s += `<g transform="translate(540 600) scale(${(ob(bk) * press).toFixed(3)})">${Rc(T > 2.7 ? '#606060' : '#FF0000', -230, -60, 460, 120, 60)}${TXa(T > 2.7 ? 'تم الاشتراك' : 'اشترك', 0, 24, 70, '#FFFFFF')}</g>`;
     if (T > 1.8 && T < 3.4) { const hx = lerp(820, 600, sm((T - 1.8) / 0.8)), hy = lerp(800, 630, sm((T - 1.8) / 0.8)); s += `<g transform="translate(${hx} ${hy}) scale(1.6)">${P('#FFFFFF', 'M0,0 L0,46 L12,34 L22,56 L30,52 L20,31 L36,31Z')}</g>`; }
+    s += BIG('تابعونا... واللينك في البايو', 940, 64, '#FFD45A', pop(3.6));
     const hk = pop(3.2); if (hk > 0) s += `<g transform="translate(540 800) scale(${ob(hk).toFixed(3)})"><text x="0" y="0" font-family="Segoe UI, Arial" font-weight="900" font-size="96" fill="#FFFFFF" text-anchor="middle" direction="ltr" stroke="${INK}" stroke-width="14" paint-order="stroke" stroke-linejoin="round">@sabbaraa</text></g>`;
-    s += RG('cactus', { x: 540, y: 2120, s: 1.45, arms: { l: [30 + Math.sin(t * 5) * 10, 8], r: [150 + Math.sin(t * 7) * 12, 10] }, bob: -Math.abs(Math.sin(t * 6)) * 8, head: { face: 'fHappy', rot: Math.sin(t * 4) * 5 } });
+    s += RG('cactus', { x: 540, y: 2120, s: 1.45, arms: { l: [30 + Math.sin(t * 5) * 10, 8], r: [150 + Math.sin(t * 7) * 12, 10] }, bob: -Math.abs(Math.sin(t * 6)) * 8, head: { face: 'fHappy', talk: (() => { const v = (REEL.ctaEnv || [])[Math.floor(T * 30)] || 0; return v < 0.06 ? 0 : Math.min(1, v * 1.5); })(), rot: Math.sin(t * 4) * 5 } });
   }
   for (const c of [RMAIN, RMAIN + RQ]) if (t > c && t < c + 0.15) s += `<rect width="1080" height="1920" fill="#FFF" opacity="${(1 - (t - c) / 0.15) * 0.7}"/>`;
   if (t < 0.12) s += `<rect width="1080" height="1920" fill="#000" opacity="${(1 - t / 0.12).toFixed(2)}"/>`;

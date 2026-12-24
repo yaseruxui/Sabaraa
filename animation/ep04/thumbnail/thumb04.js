@@ -5,7 +5,7 @@ const YR=(n,x,y,c)=>`<text x="${x}" y="${y}" font-family="Inter Display" font-we
 function BOARD() {
   let s = '';
   s += `<rect x="-560" y="-210" width="1120" height="420" rx="34" fill="#1C1B22"/>`; // frame
-  s += `<rect x="-24" y="190" width="48" height="196" fill="#1C1B22"/><rect x="-110" y="372" width="220" height="30" rx="12" fill="#1C1B22"/>`; // post down to the floor + foot
+  s += `<rect x="-24" y="190" width="48" height="160" fill="#1C1B22"/><rect x="-110" y="338" width="220" height="28" rx="12" fill="#1C1B22"/>`; // post down to the floor + foot
   // right: dad 1995 (sepia)
   s += Rc('#B07A4A', 20, -180, 510, 360, 22) + `<rect x="34" y="-166" width="482" height="332" rx="16" fill="none" stroke="#E7C79A" stroke-width="5" stroke-dasharray="14 10"/>`;
   s += TXa('أبوك في سنك', 275, -95, 70, '#FFF3DC', 12, '#1C1B22');
@@ -23,7 +23,7 @@ function render(t) {
   let w = PL.living(0, { noCal: 1, noTable: 1 });
   w += `<rect x="-3000" y="-2000" width="8000" height="5000" fill="#1C1B22" opacity="0.18"/>`;
   w += G(950, 555, 0.84, BOARD(), -2);
-  w += G(960, 988, 0.97, Rc('#C8433A', -390, -82, 780, 158, 32, 'stroke-width="13"') + TXa('الكتالوج غلط!', 0, 40, 104, '#FFFFFF', 4, '#FFFFFF'), -4);
+  w += G(960, 966, 0.97, Rc('#C8433A', -350, -80, 700, 160, 32, 'stroke-width="13"') + TXa('الكتالوج غلط!', 0, 22, 84, '#FFFFFF', 3, '#FFFFFF'), -3);
   // cactus (left), shocked at the score
   w += RG('cactus', { x: 300, y: 1170, s: 1.6, arms: { l: [120, 30], r: [120, 30] }, head: { face: 'fShock', rot: 6 } });
   // top band + headline

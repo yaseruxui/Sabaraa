@@ -1788,7 +1788,7 @@ Object.assign(SC, {
     if (spray) { // the spray rises from behind the line, waving
       const up = seg(t, a4 - 0.3, a4 + 0.8), wv = Math.sin(t * 7) * 18;
       w = w.replace(/^/, '') ;
-      const sp = RG('spray', { x: 1740, y: 900 + (1 - up) * 500, s: 1.4, arms: { l: [20, 8], r: [150 + wv, -10, 40] }, head: { face: wh ? 'fEvilSide' : 'fEvilRest', rot: wh ? -10 : 0 } });
+      const sp = RG('spray', { x: 1740, y: 900 + (1 - up) * 500, s: 1.4, arms: { l: [20, 8], r: [150 + wv, -10, 40] }, head: { face: wh ? 'fEvilSide' : 'fEvilRest', talk: wh && t < END('a5') ? talk() : 0, rot: wh ? -10 : 0 } }); // the spray says a5 himself (his own voice, voices/ep03/fix/a5.wav)
       w = PL.living(t, { noCal: 1, noTable: 1 }) + sp + w.slice(PL.living(t, { noCal: 1, noTable: 1 }).length);
     }
     if (wh) { // the whispers float to each of them
@@ -1832,7 +1832,10 @@ Object.assign(SC, {
     let w = PL.sink(t);
     const offer = t > r2 + (END('r2') - r2) * 0.5;
     const bob = Math.sin(t * 3) * (offer ? 6 : 2);
-    w += RG('spray', { x: 780, y: 860 + bob, s: 1.35, sit: 40, lean: offer ? 6 + Math.sin(t * 2) * 3 : -4, arms: { l: [offer ? 80 + Math.sin(t * 4) * 6 : 30, 20], r: [offer ? 80 + Math.sin(t * 4) * 6 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, holdRot: { r: Math.sin(t * 3) * 6 }, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
+    // he sits on an old sponge, not on air
+    w += `<g transform="translate(760 0)"><rect x="-120" y="752" width="240" height="70" rx="14" fill="#F2C94C" stroke="${INK}" stroke-width="6"/><rect x="-120" y="808" width="240" height="56" rx="12" fill="#5E9A4E" stroke="${INK}" stroke-width="6"/>` +
+      [...Array(6)].map((_, j) => `<circle cx="${-80 + j * 32}" cy="${775 + (j % 2) * 18}" r="6" fill="#D9A92E"/>`).join('') + `</g>`;
+    w += RG('spray', { x: 780, y: 860, bob, s: 1.35, sit: 40, lean: offer ? 6 + Math.sin(t * 2) * 3 : -4, arms: { l: [offer ? 80 + Math.sin(t * 4) * 6 : 30, 20], r: [offer ? 80 + Math.sin(t * 4) * 6 : 50, 20] }, hold: { r: PILLOW() }, holdS: 0.55, holdRot: { r: Math.sin(t * 3) * 6 }, head: { face: offer ? 'fHappy' : 'fSad', rot: offer ? 0 : -8 } });
     let top = '';
     if (t > r3 - 0.2) { const k = FR(t, 'r3'); ['الملل', 'الفشل', 'كلام الناس', 'مجهود البداية'].forEach((f, j) => { const p = lin(k, j * 0.22, j * 0.22 + 0.08); top += G(270 + j * 460, 790, ob(p) * 0.92, `<rect x="-205" y="-205" width="410" height="330" rx="26" fill="#FFF6E8" stroke="${INK}" stroke-width="6"/>` + G(0, -60, 0.42, CARD(j)) + TXa('بيهرب من', 0, 72, 34, INK) + TXa(f, 0, 112, f.length > 5 ? 40 : 46, '#C8433A')); }); }
     return camAt(w, 860, t > r3 - 0.2 ? 330 : 520, t > r3 - 0.2 ? 0.95 : 1.15) + (top ? `<rect y="560" width="1920" height="520" fill="#000" opacity="0.3"/>` + top : '');

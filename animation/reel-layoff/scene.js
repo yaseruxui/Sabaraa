@@ -86,7 +86,7 @@ SC.office = t => {
   return camAt(w, 975 + shake(t, hit, 0.35, 14), 470, z) + FLASH(t, hit, 0.18, '#FFFFFF', 0.5);
 };
 // new year's eve: everyone celebrates outside the window, she watches alone
-const R_BURST = (x, y, r, k, col) => k <= 0 || k >= 1 ? '' : [...Array(12)].map((_, i) => { const an = i * Math.PI / 6, r1 = r * ob(k) * 0.35, r2 = r * ob(k); return `<line x1="${f2(x + Math.cos(an) * r1)}" y1="${f2(y + Math.sin(an) * r1)}" x2="${f2(x + Math.cos(an) * r2)}" y2="${f2(y + Math.sin(an) * r2)}" stroke="${col}" stroke-width="9" stroke-linecap="round" opacity="${f2(1 - k)}"/>`; }).join('');
+const R_BURST = (x, y, r, k, col) => k <= 0.05 || k >= 0.98 ? '' : [...Array(12)].map((_, i) => { const an = i * Math.PI / 6, r1 = r * ob(k) * 0.35, r2 = r * ob(k); return `<line x1="${f2(x + Math.cos(an) * r1)}" y1="${f2(y + Math.sin(an) * r1)}" x2="${f2(x + Math.cos(an) * r2)}" y2="${f2(y + Math.sin(an) * r2)}" stroke="${col}" stroke-width="9" stroke-linecap="round" opacity="${f2(1 - k)}"/>`; }).join('');
 SC.newyear = t => {
   const a = AT('l1b'), T = t - a;
   let w = PL.living(t, { night: 1, noCal: 1, noWin: 1, noTable: 1 });

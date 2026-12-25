@@ -26,9 +26,11 @@ const dedupe = svg => svg.replace(/<([a-zA-Z]+)((?:\s+[^\s=>\/]+="[^"]*")+)\s*(\
 });
 // a zero scale is fine in Chrome but makes resvg panic: make it tiny instead
 const nozero = svg => svg.replace(/scale\((-?)0(?:\.0+)?(?=[\s,)])/g, 'scale($10.0001').replace(/scale\(([^)]*?)[ ,]+(-?)0(?:\.0+)?\)/g, 'scale($1 $20.0001)');
+// resvg panics on a shape with opacity that lies wholly off the canvas: give simple shapes fill/stroke opacity instead
+const noLayer = svg => svg.replace(/<(rect|path|ellipse|circle|line|polygon)\b([^>]*?)\sopacity="([^"]*)"([^>]*?)(\/?)>/g, (m, tag, a1, op, a2, sl) => /fill-opacity|stroke-opacity/.test(a1 + a2) ? m : `<${tag}${a1} fill-opacity="${op}" stroke-opacity="${op}"${a2}${sl}>`);
 function frameSvg(t) {
   R.render(t);
-  return nozero(dedupe(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920"><defs>${defsInner}</defs>${el.innerHTML}</svg>`.replace(/font-family="GS"/g, `font-family="${FONT}"`).replace(/font-family:GS/g, `font-family:${FONT}`)));
+  return noLayer(nozero(dedupe(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920"><defs>${defsInner}</defs>${el.innerHTML}</svg>`.replace(/font-family="GS"/g, `font-family="${FONT}"`).replace(/font-family:GS/g, `font-family:${FONT}`))));
 }
 function png(t, w = 1080) {
   const r = new Resvg(frameSvg(t), { fitTo: { mode: 'width', value: w }, font: { fontFiles: [fontFile], loadSystemFonts: false, defaultFontFamily: FONT } });

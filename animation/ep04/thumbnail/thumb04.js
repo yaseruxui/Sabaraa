@@ -20,7 +20,7 @@ function BOARD() {
 const CARD_R = `<g transform="rotate(-8)"><rect x="-70" y="-180" width="140" height="190" rx="14" fill="#E23B32" stroke="#1C1B22" stroke-width="10"/><rect x="-48" y="-160" width="40" height="150" rx="10" fill="#FFFFFF" opacity="0.25"/></g>`;
 function render(t) {
   NOW = 0;
-  let w = PL.living(0, { noCal: 1, noTable: 1 });
+  let w = PL.living(0, { noCal: 1, noTable: 1, noCouch: 1 });
   w += `<rect x="-3000" y="-2000" width="8000" height="5000" fill="#1C1B22" opacity="0.18"/>`;
   w += G(950, 555, 0.84, BOARD(), -2);
   w += G(960, 966, 0.97, Rc('#C8433A', -350, -80, 700, 160, 32, 'stroke-width="13"') + TXa('الكتالوج غلط!', 0, 22, 84, '#FFFFFF', 3, '#FFFFFF'), -3);

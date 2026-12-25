@@ -9,9 +9,9 @@ const STEPS = [null,
 function STEPCARD(t, n, a) {
   const S = STEPS[n];
   let w = `<rect x="-2000" y="-2000" width="6000" height="5000" fill="#F3D9B1"/>` + [...Array(12)].map((_, j) => `<circle cx="${(j * 337) % 1920}" cy="${(j * 211) % 1080}" r="${40 + (j % 5) * 30}" fill="${S.col}" opacity="0.14"/>`).join('');
-  const k = ob(lin(t, a - 0.5, a + 0.1));
+  const k = ob(lin(t, a - 0.7, a - 0.1));
   w += G(lerp(-500, 720, k), 500, 1.25, PAGE(n, S.title), lerp(-20, -3, k));
-  const ck = sm(lin(t, a - 0.2, a + 0.4));
+  const ck = sm(lin(t, a - 0.6, a));
   w += RG(S.who, { x: lerp(2200, 1520, ck), y: 1000, s: 1.35, flip: 1, arms: { l: [20, 8], r: [20, 8] }, head: { face: S.face, talk: S.who === 'cactus' ? talk() : 0, over: S.who === 'falafel' ? SHADES : '' } });
   return camAt(w, 960, 540, lerp(1, 1.05, lin(t, a, a + 3)));
 }

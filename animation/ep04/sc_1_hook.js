@@ -17,7 +17,7 @@ Object.assign(SC, {
     const hasCard = t < GRAB;
     if (t > 2.1) {
       const legs = run < 1 ? walkLegs(ph, 1.2).legs : undefined;
-      w += RG('spray', { x: sx, y: 1010, s: 1.15, flip: 1, legs, front: REF_VEST, arms: { l: [20, 8], r: hasCard ? [lerp(40, 168, sm(lin(t, 2.6, 2.9))), 8, 112] : [60, 10, 40] },
+      w += RG('spray', { x: sx, y: 1010, s: 1.15, flip: 1, legs, front: REF_VEST, arms: { l: [20, 8], r: hasCard ? [lerp(40, 168, sm(lin(t, 2.6, 2.9))), 8, lerp(40, 112, sm(lin(t, 2.6, 2.9)))] : [60, 10, 40] },
         hold: hasCard ? { r: REDCARD() } : undefined, holdS: 0.32, head: { face: t < GRAB ? 'fEvilSide' : 'fShock', rot: t < GRAB ? 4 : -8 }, bob: run < 1 ? Math.abs(Math.sin(ph)) * -6 : 0 });
     }
     // cactus walks in from the left (2.9 .. 3.25) and snatches the card

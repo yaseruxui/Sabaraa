@@ -94,13 +94,18 @@ function STREET(t) { // sky, two buildings, sidewalk; floor line y = 860
   s += `<rect x="-3000" y="860" width="8000" height="1400" fill="#B8B0A0"/>` + L('M-3000,860 L5000,860', 6) + `<rect x="-3000" y="960" width="8000" height="1400" fill="#8C8478"/>`;
   return s;
 }
-function SALESIGN(zeros = 6, k = 1) { // «شقة للبيع» sign with a long number whose zeros run off the sign onto the wall
+function SALESIGN(k = 1) { // «شقة للبيع» sign: the price pops in, «٩ مليون» written as a word
   let s = Rc('#FFFFFF', -260, -160, 520, 320, 12) + Rc(RED, -260, -160, 520, 100, 12) + `<rect x="-260" y="-76" width="520" height="16" fill="${RED}"/>` + TXa('شقة للبيع', 0, -88, 58, '#FFFFFF');
+  if (k > 0) s += G(0, 50, ob(k), TXa('٩ مليون', 0, 10, 100, INK) + TXa('جنيه', 0, 74, 40, '#6E4A2E'));
+  return s;
+}
+function SALESIGN_OLD(zeros = 6, k = 1) {
+  let s = '';
   const n = Math.round(zeros * k); let str = '9'; for (let i = 0; i < n; i++) str += '0';
   s += `<text x="200" y="70" font-family="Inter Display" font-weight="900" font-size="96" fill="${INK}" text-anchor="end" direction="ltr" style="letter-spacing:-4px">${str.split('').reverse().join('')}</text>`.replace(/>([0-9]+)</, (m, d) => '>' + d.split('').reverse().join('') + '<');
   return s;
 }
-function CALC(txt = '0', err = 0) { return Rc('#3A3A44', -110, -170, 220, 340, 22) + Rc(err ? '#F7C6C0' : '#CFE7C8', -86, -146, 172, 80, 8) + `<text x="70" y="-86" font-family="Inter Display" font-weight="800" font-size="${err ? 52 : Math.min(56, Math.round(150 / (String(txt).length * 0.62)))}" text-anchor="end" fill="${err ? RED : INK}">${txt}</text>` + [0, 1, 2, 3].map(r => [0, 1, 2].map(c => Rc(r === 3 && c === 2 ? '#F2994A' : '#5A5A66', -82 + c * 58, -46 + r * 52, 48, 40, 8)).join('')).join(''); }
+function CALC(txt = '0', err = 0) { return Rc('#3A3A44', -110, -170, 220, 340, 22) + Rc(err ? '#F7C6C0' : '#CFE7C8', -86, -146, 172, 80, 8) + (err ? `<text x="0" y="-86" font-family="Inter Display" font-weight="800" font-size="52" text-anchor="middle" fill="${RED}">${txt}</text>` : TXa(txt, 0, -88, 44, INK)) + [0, 1, 2, 3].map(r => [0, 1, 2].map(c => Rc(r === 3 && c === 2 ? '#F2994A' : '#5A5A66', -82 + c * 58, -46 + r * 52, 48, 40, 8)).join('')).join(''); }
 // ---------- marry (cactus) ----------
 function RELATIVE(x, y, s, col, turn = 0, q = 0, t = 0) { // a seated aunt/uncle silhouette that turns to look, with «؟»
   let g = Rc(col, -40, -10, 80, 110, 26) + E('#E8C29A', 0, -50, 42, 44) + E(INK, -12 + turn * 14, -54, 5, 7, 'stroke="none"') + E(INK, 12 + turn * 14, -54, 5, 7, 'stroke="none"') + L(`M${-10 + turn * 14},-30 q10,6 20,0`, 4);
@@ -124,7 +129,7 @@ function CASSETTE(t, wind = 0, tangle = 0, pencil = 0) { // cassette with spinni
 }
 function NOTEBOOK(k = 1, txt = 'دليلي أنا') { return Rc('#5E9A4E', -230, -300, 460, 600, 18) + Rc('#4A7E3C', -230, -300, 40, 600, 10) + Rc('#F4F1EA', -150, -130, 330, 150, 12) + TXa(txt, 16, -54, 60, INK) + TXa('الطبعة الأولى', 16, 0, 34, '#6E4A2E'); }
 function NBPAGE(n, title, o = {}) { // notebook page with the tip number
-  return Rc('#FFFDF6', -320, -220, 640, 440, 12) + [...Array(6)].map((_, j) => L(`M-290,${-120 + j * 60} L290,${-120 + j * 60}`, 3, '#BFD7EA')).join('') + L('M-250,-210 L-250,210', 3, '#E8A0A0') + TXa('صفحة ' + n, 0, -150, 56, '#5E9A4E') + TXa(title, 0, 20, o.size || 50, INK);
+  return Rc('#FFFDF6', -320, -220, 640, 440, 12) + [...Array(6)].map((_, j) => L(`M-290,${-120 + j * 60} L290,${-120 + j * 60}`, 3, '#BFD7EA')).join('') + L('M-250,-210 L-250,210', 3, '#E8A0A0') + TXa('صفحة ' + ['', '١', '٢', '٣', '٤'][n], 0, -140, 64, '#5E9A4E') + TXa(title, 0, 30, o.size || 60, INK);
 }
 const RULER = () => Rc('#F2D45A', -20, -200, 40, 400, 6) + [...Array(9)].map((_, j) => L(`M-20,${-180 + j * 45} l14,0`, 4)).join('');
 const HEADSET = `<g><path d="M-30,-186 Q0,-232 30,-186" fill="none" stroke="#2B2B33" stroke-width="5"/><rect x="-36" y="-192" width="12" height="20" rx="5" fill="#2B2B33"/><rect x="24" y="-192" width="12" height="20" rx="5" fill="#2B2B33"/></g>`;

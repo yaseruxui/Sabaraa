@@ -42,13 +42,14 @@ Object.assign(SC, {
     let w = LIV(t);
     const open = sm(lin(t, i1 + 0.4, i1 + 1.2));
     // the catalog on the coffee table; it opens on the first page «اتبع الخطوات بالترتيب...»
-    if (open < 0.5) w += G(1040, 722, 0.42, CATALOG({ dusty: 1 }), 0, 1);
-    else w += G(1040, 722, 0.42, Rc('#F7EBD2', -470, -300, 940, 600, 12) + L('M0,-300 L0,300', 5, '#D9C49A') + TXa('اتبع الخطوات بالترتيب', -235, -60, 54, INK) + TXa('وهتعيش مبسوط', -235, 30, 54, INK) + TXa('1', 235, -20, 160, '#E8DCC4'), 0);
+    if (open < 0.5) w += G(1080, 722, 0.42, CATALOG({ dusty: 1 }), 0, 1);
+    else w += G(1080, 700, 0.5, Rc('#F7EBD2', -500, -300, 1000, 600, 12) + L('M0,-300 L0,-180 M0,180 L0,300', 5, '#D9C49A') + TXa('اتبع الخطوات بالترتيب', 0, -30, 88, INK) + TXa('وهتعيش مبسوط', 0, 100, 88, INK), 0);
     w += DUST(t, lin(t, i1 - 0.2, i1 + 0.9), 1040, 640, 160);
     const close = t > i2 - 0.2;
     w += RG('cactus', { x: 720, y: 1000, s: 1.25, arms: { l: [14, 8], r: close ? [30, 10] : [70, 10, 44] }, head: { face: close ? 'fSkep' : 'fSmug', talk: talk(), rot: Math.sin(t * 1.7) * 2 } });
-    const z = close ? lerp(1.15, 1.6, sm(lin(t, i2 - 0.2, i2 + 0.4))) : 1.15;
-    return camAt(w, close ? 760 : 900, close ? 560 : 640, z);
+    const zin = sm(lin(t, i1 + 1.2, i1 + 1.8));
+    const z = close ? lerp(1.15, 1.6, sm(lin(t, i2 - 0.2, i2 + 0.4))) : lerp(1.15, 1.5, zin);
+    return camAt(w, close ? 760 : lerp(900, 1000, zin), close ? 560 : lerp(640, 660, zin), z);
   },
 });
 function TITLECARD(T) {

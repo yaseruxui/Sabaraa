@@ -13,7 +13,7 @@ Object.assign(SC, {
   truth(t) {
     if (t < AT('t2') - 0.2) { // the cactus on the couch, the four stamped pages pinned on the wall behind her
       let w = LIV(t, { noTable: 1 });
-      [1, 2, 3, 4].forEach((n, j) => w += G(380 + j * 390, 260, 0.46, PAGE(n, STEPS[n].title, { stamp: STEPS[n].stamp, k: 1, sz: STEPS[n].stamp.length > 16 ? 34 : 44 }), -4 + j * 3));
+      [1, 2, 3, 4].forEach((n, j) => w += G(330 + j * 420, 250, 0.58, PAGE(n, STEPS[n].title, { stamp: STEPS[n].stamp, k: 1, sz: STEPS[n].stamp.length > 16 ? 34 : 44 }), -4 + j * 3));
       w += RG('cactus', { x: 960, y: 900, s: 1.2, sit: 30, arms: { l: [20, 8], r: [20, 8] }, head: { face: FR(t, 't1') < 0.15 ? 'fLaugh' : 'fSmug', talk: talk() } });
       return camAt(w, 960, 520, lerp(1.0, 1.12, FR(t, 't1')));
     }

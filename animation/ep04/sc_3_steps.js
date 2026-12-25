@@ -5,15 +5,14 @@ Object.assign(SC, {
     if (t < AT('a3') - 0.2) { // the street: the sale sign whose zeros run off onto the wall
       const k = FR(t, 'a2');
       let w = STREET(t);
-      w += G(820, 520, 1, SALESIGN(Math.round(lerp(3, 11, sm(lin(k, 0.3, 1)))), 1));
+      w += G(800, 500, 1.15, SALESIGN(lin(k, 0.35, 0.55)));
       w += RG('falafel', { x: 1480, y: 1000, s: 1.25, flip: 1, arms: { l: [20, 8], r: [20, 8] }, head: { face: k < 0.5 ? 'fRest' : 'fShock', over: SHADES, rot: -4 } });
       return camAt(w, 960, 560, 1.05);
     }
     if (t < AT('a4') - 0.2) { // the calculator fills up and says Error
       const k = FR(t, 'a3');
       let w = STREET(t) + `<rect x="-3000" y="-2000" width="8000" height="5000" fill="#1C1B22" opacity="0.25"/>`;
-      const digits = '9' + '0'.repeat(Math.min(7, Math.floor(k * 12)));
-      w += RG('falafel', { x: 1100, y: 1010, s: 1.4, flip: 1, arms: { l: [30, 10], r: [70, 20, 36] }, hold: { r: `<g transform="scale(-1,1)">${CALC(k < 0.62 ? digits : 'Error', k >= 0.62)}</g>` }, holdS: 0.34, holdRot: { r: -8 }, head: { face: k < 0.55 ? 'fNerv' : k < 0.8 ? 'fShock' : 'fSad', over: SHADES } });
+      w += RG('falafel', { x: 1100, y: 1010, s: 1.4, flip: 1, arms: { l: [30, 10], r: [70, 20, 36] }, hold: { r: `<g transform="scale(-1,1)">${CALC(k < 0.62 ? (k < 0.2 ? 'مرتبك' : '٩ مليون') : 'Error', k >= 0.62)}</g>` }, holdS: 0.34, holdRot: { r: -8 }, head: { face: k < 0.55 ? 'fNerv' : k < 0.8 ? 'fShock' : 'fSad', over: SHADES } });
       if (k > 0.8) w += G(1460, 300, ob(lin(k, 0.8, 0.88)), TXa('٨٠ سنة', 0, 0, 90, RED, 12, '#FFFFFF'), 6);
       return camAt(w, 940, 560, lerp(1.05, 1.15, k));
     }

@@ -19,7 +19,7 @@ function STEPCARD(t, n, a) {
 function STAMPINSET(t, n, a) {
   const S = STEPS[n], k = sm(lin(t, a, a + 0.35));
   if (k <= 0) return '';
-  return G(lerp(2400, 1480, k), 280, 0.78, PAGE(n, S.title, { stamp: S.stamp, k: lin(t, a + 0.45, a + 0.75), sz: 48 }), 4);
+  return G(lerp(2400, 1470, k), 300, 0.95, PAGE(n, S.title, { stamp: S.stamp, k: lin(t, a + 0.45, a + 0.75), sz: 48 }), 4);
 }
 // the cactus on the couch talking to the camera (📷 lines)
 const CAM = (t, o = {}) => TALK(t, Object.assign({ room: LIV, roomO: { noTable: 1 } }, o));

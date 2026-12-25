@@ -1,9 +1,9 @@
-// Joins voices/ep03/ep03_part{1..4}_Veda.wav into narr.wav (1s silence between parts) and finds each line
+// Joins voices/ep04/part{1..4}.wav into narr.wav (1s silence between parts) and finds each line
 // inside its own part by the pauses (silencedetect), then writes narr_times.json. Usage: node align_parts.js
 const fs = require('fs'), path = require('path'), { spawnSync, execFileSync } = require('child_process');
 const { LINES } = require('./lines.js');
-const V = f => path.join(__dirname, '..', '..', 'voices', 'ep03', f);
-const SPLIT = [17, 20, 15, 13], GAP = 1.0;
+const V = f => path.join(__dirname, '..', '..', 'voices', 'ep04', f);
+const SPLIT = [10, 9, 11, 12], GAP = 1.0;
 const ASR = fs.existsSync(V('asr_match.json')) ? JSON.parse(fs.readFileSync(V('asr_match.json'))) : null;
 const dur = f => +execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString();
 function segs(f, nz, mp) {
@@ -16,7 +16,7 @@ function segs(f, nz, mp) {
 }
 const times = {}; let off = 0, li = 0; const files = [];
 SPLIT.forEach((n, p) => {
-  const f = V(`ep03_part${p + 1}_Veda.wav`); files.push(f);
+  const f = V(`part${p + 1}.wav`); files.push(f);
   let best = null;
   { // pick the n-1 pauses that best fit the expected line lengths (long pauses preferred)
     const s = segs(f, -35, 0.25), gaps = [];
@@ -24,7 +24,7 @@ SPLIT.forEach((n, p) => {
     const est = LINES.slice(li, li + n).map(l => { const w = l[2].split(/\s+/).length; return w * 0.36 + (l[2].match(/\.\.\./g) || []).length * 0.35 + (l[2].match(/[،,.:؟?!]/g) || []).length * 0.12; });
     const T0 = s[0][0], T1 = s[s.length - 1][1], tot = est.reduce((a, b) => a + b, 0);
     const exp = []; let c = 0; for (let k = 0; k < n - 1; k++) { c += est[k]; exp.push(T0 + (T1 - T0) * c / tot); }
-    // speech-recognition hints (voices/ep03/asr_match.json, made with faster-whisper) beat the length guess
+    // speech-recognition hints (voices/ep04/asr_match.json, made with faster-whisper) beat the length guess
     if (ASR) for (let k = 0; k < n - 1; k++) { const A = ASR[LINES[li + k][0]], B = ASR[LINES[li + k + 1][0]];
       if (A && B && A.e != null && B.s != null) exp[k] = (A.last && B.first) ? (A.e + B.s) / 2 : A.last ? A.e + 0.3 : B.first ? B.s - 0.3 : exp[k]; }
     // DP over gaps: choose increasing gaps g_1..g_{n-1}
@@ -56,6 +56,6 @@ const pre = files.slice(0, -1).map((_, i) => `[${sil}]acopy[s${i}]`);
 const sargs = []; files.slice(0, -1).forEach(() => sargs.push('-f', 'lavfi', '-t', String(GAP), '-i', 'anullsrc=r=24000:cl=mono'));
 const inputs = files.flatMap(f => ['-i', f]).concat(sargs);
 const order = []; files.forEach((_, i) => { order.push(`[${i}]`); if (i < files.length - 1) order.push(`[${files.length + i}]`); });
-execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...inputs, '-filter_complex', `${order.join('')}concat=n=${order.length}:v=0:a=1`, '-ar', '24000', '-ac', '1', V('narr.wav')]);
-fs.writeFileSync(V('narr_times.json'), JSON.stringify(times, null, 1));
-console.log('narr.wav', dur(V('narr.wav')).toFixed(2), 's; wrote narr_times.json for', li, 'lines');
+execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...inputs, '-filter_complex', `${order.join('')}concat=n=${order.length}:v=0:a=1`, '-ar', '24000', '-ac', '1', V('narr_full.wav')]);
+fs.writeFileSync(V('narr_times_full.json'), JSON.stringify(times, null, 1));
+console.log('narr.wav', dur(V('narr_full.wav')).toFixed(2), 's; wrote narr_times.json for', li, 'lines');

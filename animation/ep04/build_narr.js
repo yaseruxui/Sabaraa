@@ -1,10 +1,10 @@
-// Builds voices/ep03/narr.wav + narr_times.json from the full recording (narr_full.wav + narr_times_full.json, made by align_parts.js):
-//  - a line re-recorded alone goes in voices/ep03/fix/<id>.wav and replaces the old take
+// Builds voices/ep04/narr.wav + narr_times.json from the full recording (narr_full.wav + narr_times_full.json, made by align_parts.js):
+//  - a line re-recorded alone goes in voices/ep04/fix/<id>.wav and replaces the old take
 //  - pauses inside a line longer than 0.28s are cut to 0.28s (0.45s for the longest pause of a line with «...»)
 // Usage: node build_narr.js
 const fs = require('fs'), path = require('path'), { execFileSync, spawnSync } = require('child_process');
 const { LINES } = require('./lines.js');
-const V = f => path.join(__dirname, '..', '..', 'voices', 'ep03', f);
+const V = f => path.join(__dirname, '..', '..', 'voices', 'ep04', f);
 const FULL = JSON.parse(fs.readFileSync(V('narr_times_full.json'))), tmp = path.join(__dirname, 'clips', 'narr'); fs.mkdirSync(tmp, { recursive: true });
 const ff = a => execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...a]);
 const KEEP = 0.28, KEEP_DOTS = 0.45, GAP = 0.6, SR = 24000;

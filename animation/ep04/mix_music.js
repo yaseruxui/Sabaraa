@@ -1,5 +1,5 @@
-// Adds licensed music (Mixkit Stock Music Free License, no credit needed) under ep03_audio.wav -> ep03_final_audio.wav at -14 LUFS.
-// Hook: epic drums until the dry "للمرة التلتاشر" line cuts it; then a light jazz bed ducked under the voice; louder on the end card.
+// Adds licensed music (Mixkit Stock Music Free License, no credit needed) under ep04_audio.wav -> ep04_final_audio.wav at -14 LUFS.
+// Hook: epic drums until the dry «وأنا كمان» line cuts it; then a light jazz bed ducked under the voice; louder on the end card.
 const path = require('path'), { execFileSync } = require('child_process');
 const T = require('./timeline.js'), M = f => path.join(__dirname, '..', '..', 'music', f);
 const cut = T.CLIPS.find(c => c.id === 'h3').at, bedIn = 5.5, last = T.CLIPS[T.CLIPS.length - 1], endIn = last.at + (last.b - last.a) + 0.2, D = T.DUR;
@@ -10,6 +10,6 @@ const fc = [
   `[bed][sc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[bedd]`,
   `[v][epic][bedd]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[out]`,
 ];
-execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(__dirname, 'ep03_audio.wav'), '-i', M('mixkit-epical-drums-01-676.mp3'), '-stream_loop', '1', '-i', M('mixkit-minimalist-jazz-651.mp3'),
-  '-filter_complex', fc.join(';'), '-map', '[out]', '-ar', '48000', '-ac', '2', '-t', String(D), path.join(__dirname, 'ep03_final_audio.wav')]);
+execFileSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(__dirname, 'ep04_audio.wav'), '-i', M('mixkit-epical-drums-01-676.mp3'), '-stream_loop', '1', '-i', M('mixkit-minimalist-jazz-651.mp3'),
+  '-filter_complex', fc.join(';'), '-map', '[out]', '-ar', '48000', '-ac', '2', '-t', String(D), path.join(__dirname, 'ep04_final_audio.wav')]);
 console.log('music mixed: epic 0-' + cut.toFixed(2) + 's, bed from ' + bedIn + 's, end card from ' + endIn.toFixed(1) + 's');

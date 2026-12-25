@@ -85,6 +85,22 @@ SC.office = t => {
   const z = 0.78 + (t - a) * 0.012 + (after ? 0.04 : 0);
   return camAt(w, 975 + shake(t, hit, 0.35, 14), 470, z) + FLASH(t, hit, 0.18, '#FFFFFF', 0.5);
 };
+// new year's eve: everyone celebrates outside the window, she watches alone
+const R_BURST = (x, y, r, k, col) => k <= 0 || k >= 1 ? '' : [...Array(12)].map((_, i) => { const an = i * Math.PI / 6, r1 = r * ob(k) * 0.35, r2 = r * ob(k); return `<line x1="${f2(x + Math.cos(an) * r1)}" y1="${f2(y + Math.sin(an) * r1)}" x2="${f2(x + Math.cos(an) * r2)}" y2="${f2(y + Math.sin(an) * r2)}" stroke="${col}" stroke-width="9" stroke-linecap="round" opacity="${f2(1 - k)}"/>`; }).join('');
+SC.newyear = t => {
+  const a = AT('l1b'), T = t - a;
+  let w = PL.living(t, { night: 1, noCal: 1, noWin: 1, noTable: 1 });
+  // big window: night sky, fireworks, «2027»
+  w += Rc('#8FCBEA', 560, -160, 800, 700, 14) + `<rect x="568" y="-152" width="784" height="684" fill="#1D2346"/>`;
+  for (let i = 0; i < 4; i++) { const p = ((T * 0.55 + i / 4) % 1); w += R_BURST(650 + (i * 197) % 620, -40 + (i * 131) % 260, 130, p, ['#FFD45A', '#E86A9A', '#6FE0D0', '#FF7A3A'][i]); }
+  w += TXa('2027', 820, 330, 140, '#FFD45A', 12, INK);
+  for (let i = 0; i < 4; i++) w += `<rect x="${600 + i * 200}" y="452" width="${120 + (i % 2) * 40}" height="80" fill="#2E3560"/>`; // rooftops
+  w += L('M960,-160 L960,540 M560,190 L1360,190', 10) + Rc('#C98E5A', 530, 530, 860, 36, 8);
+  // her, in front, small party hat askew, looking at the sky
+  const hat = `<g transform="translate(14 -232) rotate(18)"><path d="M-14,0 L0,-40 L14,0Z" fill="#E86A9A" stroke="${OL}" stroke-width="1.6"/><circle cy="-42" r="4" fill="#FFD45A" stroke="${OL}" stroke-width="1.4"/></g>`;
+  w += RG('cactus', { x: 1150, y: 1010, s: 1.1, flip: 1, lean: Math.sin(t * 1.1) * 1, arms: { l: [10, 6], r: [10, 6] }, head: { face: 'fDroop', talk: 0, rot: -8 + Math.sin(t * 1.3) * 1.5, over: hat } });
+  return camAt(w, 960, 480, 0.85 + T * 0.012);
+};
 SC.street = t => {
   const a = AT('l2'), T = t - a + 0.3, ph = T * 5.2, wl = walkLegs(ph, 0.8);
   let w = PL.street(t);

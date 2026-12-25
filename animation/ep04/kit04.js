@@ -47,7 +47,7 @@ const ICO = {
 function BOARD(o = {}) { // centred, 1120x420 frame
   const dk = o.dad || [0, 0, 0, 0], yk = o.you || [0, 0, 0];
   let s = `<rect x="-560" y="-210" width="1120" height="420" rx="34" fill="#1C1B22"/>`;
-  if (o.pole !== false) s += `<rect x="-24" y="190" width="48" height="160" fill="#1C1B22"/><rect x="-110" y="338" width="220" height="28" rx="12" fill="#1C1B22"/>`;
+  if (o.pole !== false) { const fl = o.floor || 366; s += `<ellipse cx="0" cy="${fl + 2}" rx="190" ry="14" fill="#000" opacity="0.18"/><rect x="-26" y="190" width="52" height="${fl - 220}" fill="#1C1B22"/><path d="M-26,${fl - 90} L-150,${fl - 22} M26,${fl - 90} L150,${fl - 22}" stroke="#1C1B22" stroke-width="22" stroke-linecap="round"/><rect x="-170" y="${fl - 32}" width="340" height="34" rx="12" fill="#1C1B22"/>`; }
   s += Rc(SEPIA, 20, -180, 510, 360, 22) + `<rect x="34" y="-166" width="482" height="332" rx="16" fill="none" stroke="#E7C79A" stroke-width="5" stroke-dasharray="14 10"/>`;
   s += TXa('أبوك في سنك', 275, -110, 64, '#FFF3DC', 12, INK);
   s += Rc('#3D7FD6', -530, -180, 510, 360, 22) + TXa('إنت', -275, -110, 72, '#FFFFFF', 12, INK);

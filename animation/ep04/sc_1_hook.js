@@ -4,13 +4,13 @@ const DAD_T = [0.6, 1.0, 1.4, 1.8], YOU_T = [0.8, 1.2, 1.6];
 function boardAt(t, o = {}) {
   const dad = DAD_T.map(a => lin(t, a, a + 0.25)), you = YOU_T.map(a => lin(t, a, a + 0.25));
   const ds = DAD_T.filter(a => t >= a).length;
-  return G(BD.x, BD.y, BD.s, BOARD({ dad, you, ds, ys: 0, strike: o.strike || 0 }), -2);
+  return G(BD.x, BD.y, BD.s, BOARD({ dad, you, ds, ys: 0, strike: o.strike || 0, floor: (860 - BD.y) / BD.s }), 0);
 }
 Object.assign(SC, {
   hook(t) {
     const h2 = AT('h2'), h2e = END('h2'), h3 = AT('h3');
     const GRAB = 3.25, FLIP = 3.55;
-    let w = LIV(t, { noTable: 1 }) + `<rect x="-3000" y="-2000" width="8000" height="5000" fill="#1C1B22" opacity="0.12"/>`;
+    let w = LIV(t, { noTable: 1, noCouch: 1 });
     w += boardAt(t, { strike: lin(t, 3.6, 3.9) });
     // spray referee runs in from the right (2.2 .. 2.8), raises the red card
     const run = sm(lin(t, 2.15, 2.75)), sx = lerp(2400, 1500, run), ph = t * 14;

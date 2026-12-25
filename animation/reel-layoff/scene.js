@@ -73,7 +73,7 @@ const R_HEART = (x, y, s, op = 1) => `<path transform="translate(${f2(x)} ${f2(y
 
 // ---------- scenes (world 1920x1080) ----------
 SC.office = t => {
-  const a = AT('l1'), hit = AT_F('l1', 0.66), dn = Math.max(0, 1 - Math.abs(t - hit) / 0.16) * (t < hit + 0.16 ? 1 : 0);
+  const a = AT('l1'), hit = AT_F('l1', 0.79), dn = Math.max(0, 1 - Math.abs(t - hit) / 0.16) * (t < hit + 0.16 ? 1 : 0);
   const after = t > hit;
   let w = PL.office(t);
   w += RG('manager', { x: 1200, y: 900, s: 1.25, flip: 1, lean: dn * -30, bob: dn * 26, arms: { l: [40, 10], r: [after ? 70 : 100, 12] }, head: { talk: 0, rot: dn * -16, squash: dn, eyes: after ? 'closed' : 'bored', look: 1 } });
@@ -154,7 +154,7 @@ SC.close = t => {
 
 // ---------- the last line: full vertical, the cactus looks at you, follow + subscribe ----------
 function R_CTA(t) {
-  const a = AT('l7'), T = t - a, fF = AT_F('l7', 0.55), fS = AT_F('l7', 0.75), pop = x => cl((t - x) / 0.3);
+  const a = AT('l7'), T = t - a, fF = AT_F('l7', 0.74), fS = AT_F('l7', 0.84), pop = x => cl((t - x) / 0.3);
   let s = `<rect width="1080" height="1920" fill="${R_BG}"/>`;
   for (let i = 0; i < 16; i++) { const an = i * 22.5 + t * 8, r1 = (an - 5) * Math.PI / 180, r2 = (an + 5) * Math.PI / 180; s += `<path d="M540,1000 L${540 + Math.cos(r1) * 2200},${1000 + Math.sin(r1) * 2200} L${540 + Math.cos(r2) * 2200},${1000 + Math.sin(r2) * 2200}Z" fill="#2E8C8C" opacity="0.55"/>`; }
   s += R_BIG('لو حاسين إن صبّارة', 300, 84, R_CREAM, pop(a)) + R_BIG('تستاهل تكمّل...', 410, 96, R_YEL, pop(a + 0.25), -2);

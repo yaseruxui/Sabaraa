@@ -189,7 +189,7 @@ function render(t) {
   }
   // the spoken line under the window (in the R_CTA: lower, over the cactus)
   const c = CLIPS.find(c => t >= c.at - 0.05 && t < c.at + c.b - c.a + 0.25);
-  if (c && c.id !== 'l7') {
+  if (c && c.id !== 'l7' && !(typeof COVER !== 'undefined' && COVER)) { // the cover has no caption (it hid her legs)
     const words = c.text.split(' '), half = Math.ceil(words.length / 2), two = c.text.length > 22;
     const k = cl((t - c.at + 0.05) / 0.2);
     if (two) s += R_BIG(words.slice(0, half).join(' '), 1490, 72, '#FFFFFF', k) + R_BIG(words.slice(half).join(' '), 1588, 72, '#FFFFFF', k);

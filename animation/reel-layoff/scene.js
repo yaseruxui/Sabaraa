@@ -1,7 +1,7 @@
-// Reel «اتعملي لاي أوف»: vertical 1080x1920. Same layout as the Sabara reels: hook on top, the scene in a 16:9 window,
-// the spoken line under it. Background colour of the reel row: teal (the colour of the current row of 3 on the grid).
+// Reel «اتعملي لاي أوف»: vertical 1080x1920, every scene full screen (Yaser 26 Dec: «بدي الريلز طولي»).
+// Hook on top and the spoken line low, both written over the scene. The last line on the reel row colour (teal).
 const R_BG = '#267D7D', R_BG2 = '#1F6868', R_YEL = '#FFD45A', R_CREAM = '#FFF4D6';
-const R_WIN = { y: 470, h: 810, cx: 240, cw: 1440 }; // window on the vertical frame, and the part of the 1920x1080 world it shows
+const R_V = 1.6; // the 1920x1080 frame each scene draws is shown at this scale around its centre (cameras below frame the vertical view)
 const R_BIG = (txt, y, size, fill, k = 1, rot = 0, x = 540) => k <= 0 ? '' : `<g transform="translate(${x} ${y}) scale(${ob(k).toFixed(3)}) rotate(${rot})">${TXa(txt, 0, 0, size, fill, 14)}</g>`;
 const R_LT = id => { const c = CLIPS[CI[id]]; return c.b - c.a; };
 const AT_F = (id, f) => AT(id) + R_LT(id) * f; // a moment inside a line (fraction of its length)
@@ -39,13 +39,13 @@ PL.street = (t, o = {}) => {
 PL.night = (t, o = {}) => {
   let s = PL.living(t, { night: 1, noCal: 1, noCouch: 1, noTable: 1, noWin: 1 });
   // window with the moon (top right)
-  s += Rc('#8FCBEA', 1320, 120, 380, 400, 12) + `<rect x="1326" y="126" width="368" height="388" fill="#1D2346"/>` + E('#F4F1EA', 1600, 230, 40, 40, 'stroke="none"') + L('M1510,120 L1510,520 M1320,320 L1700,320', 8);
-  for (let i = 0; i < 6; i++) s += `<circle cx="${1360 + (i * 67) % 300}" cy="${170 + (i * 89) % 300}" r="4" fill="#FFF4D6"/>`;
+  s += Rc('#8FCBEA', 1100, -90, 220, 280, 12) + `<rect x="1106" y="-84" width="208" height="268" fill="#1D2346"/>` + E('#F4F1EA', 1250, 0, 30, 30, 'stroke="none"') + L('M1210,-90 L1210,190 M1100,50 L1320,50', 8);
+  for (let i = 0; i < 5; i++) s += `<circle cx="${1120 + (i * 47) % 180}" cy="${-60 + (i * 89) % 220}" r="4" fill="#FFF4D6"/>`;
   // the wall clock: 3:00
-  s += `<g transform="translate(420 260)"><circle r="95" fill="#FFFFFF" stroke="${INK}" stroke-width="8"/>` + [...Array(12)].map((_, i) => L(`M${Math.sin(i * Math.PI / 6) * 72},${-Math.cos(i * Math.PI / 6) * 72} L${Math.sin(i * Math.PI / 6) * 84},${-Math.cos(i * Math.PI / 6) * 84}`, 5)).join('') +
-    L('M0,0 L0,-66', 7) + L('M0,0 L46,0', 10) + `<circle r="9" fill="${INK}"/></g>` + G(420, 420, 1, Rc('#FFFFFF', -120, -34, 240, 64, 12) + TXa('3 الفجر', 0, 16, 40, '#C8433A'));
+  s += `<g transform="translate(780 40) scale(0.8)"><circle r="95" fill="#FFFFFF" stroke="${INK}" stroke-width="8"/>` + [...Array(12)].map((_, i) => L(`M${Math.sin(i * Math.PI / 6) * 72},${-Math.cos(i * Math.PI / 6) * 72} L${Math.sin(i * Math.PI / 6) * 84},${-Math.cos(i * Math.PI / 6) * 84}`, 5)).join('') +
+    L('M0,0 L0,-66', 7) + L('M0,0 L46,0', 10) + `<circle r="9" fill="${INK}"/></g>` + G(780, 170, 1, Rc('#FFFFFF', -110, -34, 220, 64, 12) + TXa('3 الفجر', 0, 16, 40, '#C8433A'));
   // sketches pinned on the wall
-  const sk = [[700, 200, -6, 'e'], [880, 170, 4, 'f'], [1060, 210, -3, 'i']];
+  const sk = [[700, 330, -6, 'e'], [1220, 290, 4, 'f'], [1330, 330, -3, 'i']];
   for (const [x, y, r, w] of sk) s += G(x, y, 1, Rc('#FFFDF4', -70, -85, 140, 170, 6) + E('#C8433A', 0, -78, 8, 8) + (w === 'e' ? E('none', 0, 10, 34, 46) : w === 'f' ? E('none', 0, 8, 42, 42) : Rc('none', -36, -30, 72, 80, 14)) + L('M-16,0 l6,0 M10,0 l6,0 M-10,22 q10,8 20,0', 4), r);
   return s;
 };
@@ -65,7 +65,7 @@ const R_LETTER = (x, y, k, t) => {
 };
 const LAPTOP_BACK = (x, y, s = 1) => G(x, y, s, P('#3D434C', 'M-170,0 L170,0 L150,-230 L-150,-230Z') + `<g transform="translate(0 -118)"><circle r="44" fill="#5E9A4E" stroke="${INK}" stroke-width="5"/>${TXa('ص', 0, 18, 52, '#FFF4D6')}</g>` + Rc('#2B2F36', -200, -6, 400, 22, 8));
 const R_TEA = (x, y, t) => G(x, y, 1, P('#F4F1EA', 'M-30,-70 L30,-70 L24,0 L-24,0Z') + P('#B5652E', 'M-27,-50 L27,-50 L24,-4 L-24,-4Z', 'stroke="none"') + [0, 1].map(i => { const p = (t * 0.5 + i / 2) % 1; return `<path d="M${-8 + i * 16},${-80 - p * 80} q10,-14 0,-28 q-10,-14 0,-28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="${f2(0.6 * (1 - p))}"/>`; }).join(''));
-const R_RAIN = (t, a = 1) => { let s = ''; for (let i = 0; i < 70; i++) { const x = (i * 197) % 2400 - 200, y = ((t * 1300 + i * 331) % 1300) - 150; s += `<line x1="${x}" y1="${y}" x2="${x - 14}" y2="${y + 46}" stroke="#DCE8F2" stroke-width="4" stroke-linecap="round" opacity="${f2(0.55 * a)}"/>`; } return s; };
+const R_RAIN = (t, a = 1) => { let s = ''; for (let i = 0; i < 80; i++) { const x = (i * 197) % 1180, y = ((t * 1500 + i * 331) % 1950) - 40; s += `<line x1="${x}" y1="${y}" x2="${x - 14}" y2="${y + 46}" stroke="#DCE8F2" stroke-width="4" stroke-linecap="round" opacity="${f2(0.55 * a)}"/>`; } return s; };
 const R_TEAR = (x, y, k) => k <= 0 ? '' : `<path d="M${x},${y + k * 18} q-9,16 0,22 q9,-6 0,-22z" fill="#9AD8F0" stroke="${OL}" stroke-width="1.4" opacity="${f2(Math.min(1, k * 4))}"/>`;
 const R_SHINE = `<circle cx="-13" cy="-180" r="2.4" fill="#FFFFFF"/><circle cx="9" cy="-180" r="2.4" fill="#FFFFFF"/>`; // glossy eyes (cactus head-local)
 const R_BAGS = `<path d="M-19,-168 q8,5 16,0 M3,-168 q8,5 16,0" fill="none" stroke="#7A5A8A" stroke-width="1.6" stroke-linecap="round"/>`; // tired eye bags
@@ -76,36 +76,36 @@ SC.office = t => {
   const a = AT('l1'), hit = AT_F('l1', 0.66), dn = Math.max(0, 1 - Math.abs(t - hit) / 0.16) * (t < hit + 0.16 ? 1 : 0);
   const after = t > hit;
   let w = PL.office(t);
-  w += RG('manager', { x: 1260, y: 900, s: 1.25, flip: 1, lean: dn * -30, bob: dn * 26, arms: { l: [40, 10], r: [after ? 70 : 100, 12] }, head: { talk: 0, rot: dn * -16, squash: dn, eyes: after ? 'closed' : 'bored', look: 1 } });
+  w += RG('manager', { x: 1200, y: 900, s: 1.25, flip: 1, lean: dn * -30, bob: dn * 26, arms: { l: [40, 10], r: [after ? 70 : 100, 12] }, head: { talk: 0, rot: dn * -16, squash: dn, eyes: after ? 'closed' : 'bored', look: 1 } });
   w += Rc('#8A5A3A', 820, 760, 760, 46, 8) + Rc('#7A4A2E', 860, 806, 680, 280, 6) + Rc('#8A5A3A', 900, 850, 260, 90, 6) + E('#E8C25A', 1030, 895, 10, 10);
   w += R_LETTER(1050, 730, after ? (t - hit) : 0, t);
   const shock = after ? 1 : 0, jump = after ? Math.max(0, Math.sin(cl((t - hit) / 0.35) * Math.PI)) * 40 : 0;
-  w += RG('cactus', { x: 600, y: 1010, s: 1.15, bob: -jump, lean: Math.sin(t * 1.3) * 1.2, arms: shock ? { l: [150, -10, 40], r: [150, -10, 40] } : { l: [14, 8], r: [14, 8] }, head: { face: shock ? 'fShock' : 'fHappy', talk: shock ? 0 : talk(), rot: shock ? -6 : Math.sin(t * 1.7) * 2 } });
-  w += after && t < hit + 0.6 ? TXa('!', 600, 290 - jump, 110, '#C8433A', 10, INK) : '';
-  const z = 1 + (t - a) * 0.015 + (after ? 0.04 : 0);
-  return camAt(w, 960 + shake(t, hit, 0.35, 14), 560, z) + FLASH(t, hit, 0.18, '#FFFFFF', 0.5);
+  w += RG('cactus', { x: 770, y: 1010, s: 1.15, bob: -jump, lean: Math.sin(t * 1.3) * 1.2, arms: shock ? { l: [150, -10, 40], r: [150, -10, 40] } : { l: [14, 8], r: [14, 8] }, head: { face: shock ? 'fShock' : 'fHappy', talk: shock ? 0 : talk(), rot: shock ? -6 : Math.sin(t * 1.7) * 2 } });
+  w += after && t < hit + 0.6 ? TXa('!', 770, 290 - jump, 110, '#C8433A', 10, INK) : '';
+  const z = 0.78 + (t - a) * 0.012 + (after ? 0.04 : 0);
+  return camAt(w, 975 + shake(t, hit, 0.35, 14), 470, z) + FLASH(t, hit, 0.18, '#FFFFFF', 0.5);
 };
 SC.street = t => {
   const a = AT('l2'), T = t - a + 0.3, ph = T * 5.2, wl = walkLegs(ph, 0.8);
   let w = PL.street(t);
   const x = 380 + T * 120;
   w += RG('cactus', { x, y: 1000, s: 1.05, legs: wl.legs, bob: wl.bob, lean: 4, arms: { l: [62, 14, 34], r: [62, 14, 34] }, front: R_BOX(), head: { face: 'fDroop', talk: 0, rot: 6 + Math.sin(ph) * 1.5 } });
-  return camAt(w, x + 40, 640, 1.35) + R_RAIN(t) + `<rect width="1920" height="1080" fill="#30405A" opacity="0.18"/>`;
+  return camAt(w, x + 20, 640, 1.1) + `<rect width="1920" height="1080" fill="#30405A" opacity="0.18"/>`;
 };
 SC.dream = t => {
   const a = AT('l3'), k = cl((t - AT_F('l3', 0.25)) / 0.4), k2 = cl((t - AT_F('l3', 0.62)) / 0.35);
   let w = PL.living(t, { night: 1, noCal: 1 });
   // the thought bubble: trail of dots, then the dream (channel logo + play button)
-  [[1060, 430, 16, 0], [1120, 370, 24, 0.08], [1190, 300, 32, 0.16]].forEach(([x, y, r, d]) => { const kk = cl((t - AT_F('l3', 0.15) - d) / 0.25); if (kk > 0) w += `<circle cx="${x}" cy="${y}" r="${f2(r * ob(kk))}" fill="#FFFFFF" stroke="${INK}" stroke-width="6"/>`; });
+  [[840, 360, 14, 0], [870, 300, 20, 0.08], [890, 235, 26, 0.16]].forEach(([x, y, r, d]) => { const kk = cl((t - AT_F('l3', 0.15) - d) / 0.25); if (kk > 0) w += `<circle cx="${x}" cy="${y}" r="${f2(r * ob(kk))}" fill="#FFFFFF" stroke="${INK}" stroke-width="6"/>`; });
   if (k > 0) {
     let b = `<path d="M-250,-40 Q-270,-150 -150,-160 Q-110,-240 0,-210 Q100,-260 170,-180 Q290,-170 270,-60 Q320,40 220,90 Q190,170 70,150 Q0,200 -90,150 Q-220,170 -240,70 Q-320,20 -250,-40Z" fill="#FFFFFF" stroke="${INK}" stroke-width="8"/>`;
     b += `<defs><clipPath id="dlogo"><circle cx="-70" cy="-10" r="95"/></clipPath></defs><circle cx="-70" cy="-10" r="101" fill="#FFF4D6" stroke="${INK}" stroke-width="6"/><image href="${LOGO_PNG}" x="-165" y="-105" width="190" height="190" clip-path="url(#dlogo)"/>`;
     b += G(130, -40, ob(k2) * 0.8, Rc('#FF0000', -100, -70, 200, 140, 40) + `<path d="M-24,-36 L38,0 L-24,36Z" fill="#FFF"/>`);
     b += k2 > 0 ? TXa('قناة صبّارة', 20, 128, 38, INK).replace('<text', `<text opacity="${f2(k2)}"`) : '';
-    w += G(1420, 230, ob(k) * 0.95, b);
+    w += G(860, 20, ob(k) * 0.85, b);
   }
-  w += RG('cactus', { x: 760, y: 1000, s: 1.2, lean: Math.sin(t * 1.3) * 1.2, arms: { l: [24, -14, 32], r: [24, -14, 32] }, head: { face: k > 0 ? 'fHappy' : 'fThink', talk: k > 0 ? 0 : talk(), rot: -10 + Math.sin(t * 1.4) * 2 } });
-  return camAt(w, 1080, 560, 1.0 + (t - a) * 0.01);
+  w += RG('cactus', { x: 800, y: 1000, s: 1.05, lean: Math.sin(t * 1.3) * 1.2, arms: { l: [24, -14, 32], r: [24, -14, 32] }, head: { face: k > 0 ? 'fHappy' : 'fThink', talk: k > 0 ? 0 : talk(), rot: -10 + Math.sin(t * 1.4) * 2 } });
+  return camAt(w, 830, 470, 0.88 + (t - a) * 0.01);
 };
 SC.night = t => {
   const a = AT('l4'), T = t - a;
@@ -115,24 +115,24 @@ SC.night = t => {
   w += Rc('#8A5A3A', 300, 900, 1320, 60, 8) + Rc('#7A4A2E', 340, 960, 1240, 200, 0); // desk
   w += LAPTOP_BACK(960, 906, 0.72) + R_TEA(1380, 900, t);
   w += `<rect x="560" y="760" width="800" height="150" fill="#6FB7E0" opacity="0.12"/>`; // screen glow on her
-  return camAt(w, 960, 560, 1.0 + T * 0.012);
+  return camAt(w, 960, 470, 0.95 + T * 0.012);
 };
 SC.gang = t => {
   const a = AT('l5'), T = t - a, k = cl(T / 0.5), warm = cl((T - R_LT('l5') * 0.5) / 0.6);
   let w = PL.living(t, { night: 1, noCal: 1, noTable: 1 });
   const bob = i => Math.sin(t * 2 + i) * 3;
-  w += RG('ice', { x: 1470, y: 1000, s: 0.95, flip: 1, bob: bob(3), arms: { l: [20, 8], r: [20, 8] }, head: { face: warm ? 'fLove' : 'fSad', side: 0 } });
-  w += RG('egg', { x: 620 + (1 - k) * -200, y: 1000, s: 1.0, bob: bob(1), lean: 6 * k, arms: { l: [20, 8], r: [100 * k, 10, 44] }, head: { face: warm ? 'fLove' : 'fSad' } });
-  w += RG('cactus', { x: 900, y: 1000, s: 1.12, bob: bob(0), arms: { l: [18, 8], r: [18, 8] }, head: { face: warm ? 'fHappy' : 'fDroop', talk: 0, rot: Math.sin(t * 1.4) * 2 } });
-  w += RG('falafel', { x: 1190 + (1 - k) * 220, y: 1000, s: 1.0, flip: 1, bob: bob(2), lean: -5 * k, arms: { l: [20, 8], r: [100 * k, 10, 44] }, head: { face: 'fProud', over: SHADES } });
-  if (warm > 0) for (let i = 0; i < 6; i++) { const p = ((t - a) * 0.4 + i / 6) % 1; w += R_HEART(700 + i * 130, 520 - p * 300, 1.1, warm * (1 - p)); }
-  return camAt(w, 1040, 600, 1.02 + T * 0.01);
+  w += RG('ice', { x: 1230, y: 1000, s: 0.9, flip: 1, bob: bob(3), arms: { l: [20, 8], r: [20, 8] }, head: { face: warm ? 'fLove' : 'fSad', side: 0 } });
+  w += RG('egg', { x: 700 + (1 - k) * -200, y: 1000, s: 0.95, bob: bob(1), lean: 6 * k, arms: { l: [20, 8], r: [100 * k, 10, 44] }, head: { face: warm ? 'fLove' : 'fSad' } });
+  w += RG('cactus', { x: 870, y: 1000, s: 1.05, bob: bob(0), arms: { l: [18, 8], r: [18, 8] }, head: { face: warm ? 'fHappy' : 'fDroop', talk: 0, rot: Math.sin(t * 1.4) * 2 } });
+  w += RG('falafel', { x: 1050 + (1 - k) * 220, y: 1000, s: 0.95, flip: 1, bob: bob(2), lean: -5 * k, arms: { l: [20, 8], r: [100 * k, 10, 44] }, head: { face: 'fProud', over: SHADES } });
+  if (warm > 0) for (let i = 0; i < 6; i++) { const p = ((t - a) * 0.4 + i / 6) % 1; w += R_HEART(700 + i * 110, 420 - p * 300, 1.1, warm * (1 - p)); }
+  return camAt(w, 965, 560, 0.8 + T * 0.008);
 };
 SC.close = t => {
   const a = AT('l6'), T = t - a, tk = cl((T - R_LT('l6') * 0.35) / (R_LT('l6') * 0.9));
   let w = PL.living(t, { night: 1, noCal: 1, noTable: 1 });
   w += RG('cactus', { x: 960, y: 1000, s: 1.2, lean: Math.sin(t * 0.9) * 1, arms: { l: [14, 8], r: [14, 8] }, head: { face: 'fDroop', talk: 0, rot: Math.sin(t * 1.1) * 1.5, over: R_SHINE + R_TEAR(-12, -172, tk) } });
-  const z = 1.95 + T * 0.05;
+  const z = 1.45 + T * 0.04;
   return camAt(w, 960, 1000 - 190 * 2.88, z) + `<rect width="1920" height="1080" fill="url(#vig)"/>` + `<rect width="1920" height="1080" fill="#0B1024" opacity="0.18"/>`;
 };
 
@@ -153,7 +153,7 @@ function R_CTA(t) {
   const hk = pop(fS + 1.0); if (hk > 0) s += `<g transform="translate(540 940) scale(${f2(ob(hk))})"><text x="0" y="0" font-family="GS" font-weight="900" font-size="80" fill="#FFFFFF" text-anchor="middle" direction="ltr" stroke="${INK}" stroke-width="12" paint-order="stroke" stroke-linejoin="round">@sabbaraa</text></g>`;
   // the cactus, big, from the bottom: hopeful smile, a small wave at the end
   const wave = t > fS + 0.9 ? [150 + Math.sin(t * 7) * 14, 10] : [24, -10, 32];
-  s += RG('cactus', { x: 540, y: 2330, s: 1.95, lean: Math.sin(t * 1.2) * 1.5, arms: { l: [24, -10, 32], r: wave }, head: { face: t < fF ? 'fDroop' : 'fHappy', talk: talk(), rot: -6 + Math.sin(t * 1.6) * 3, over: t < fF ? R_SHINE : '' } });
+  s += RG('cactus', { x: 540, y: 2420, s: 2.3, lean: Math.sin(t * 1.2) * 1.5, arms: { l: [24, -10, 32], r: wave }, head: { face: t < fF ? 'fDroop' : 'fHappy', talk: talk(), rot: -6 + Math.sin(t * 1.6) * 3, over: t < fF ? R_SHINE : '' } });
   if (t > fS + 0.9) for (let i = 0; i < 18; i++) { const x = (i * 263) % 1080, y = ((t * 200 + i * 173) % 2100) - 100, c = [R_YEL, '#FF7A3A', '#FFFFFF', '#E86A9A'][i % 4]; s += `<rect x="${x}" y="${y}" width="18" height="28" fill="${c}" transform="rotate(${(t * 200 + i * 40) % 360} ${x + 9} ${y + 14})"/>`; }
   return s;
 }
@@ -165,23 +165,19 @@ function render(t) {
   let s;
   if (id === 'cta') s = R_CTA(t);
   else {
-    s = `<rect width="1080" height="1920" fill="${R_BG}"/>`;
+    s = `<rect width="1080" height="1920" fill="#000"/>`;
     const inner = VIG + '<defs><clipPath id="eyeClip"><rect x="-80" y="-280" width="160" height="103"/></clipPath></defs>' + SC[id](t);
-    const k = 1080 / R_WIN.cw, oy = R_WIN.y + (R_WIN.h - 1080 * k) / 2; // the 1440x1080 part of the world, fitted to the window
-    s += `<g transform="translate(${f2(-R_WIN.cx * k)} ${f2(oy)}) scale(${k.toFixed(4)})">${inner}</g>`;
-    s += `<rect y="-200" width="1080" height="${R_WIN.y + 200}" fill="${R_BG}"/><rect y="${R_WIN.y + R_WIN.h}" width="1080" height="${1920 - R_WIN.y - R_WIN.h + 200}" fill="${R_BG}"/>`; // the reel colour around the window (instead of a clip)
-    s += `<rect y="${R_WIN.y + R_WIN.h}" width="1080" height="12" fill="${INK}"/><rect y="${R_WIN.y - 12}" width="1080" height="12" fill="${INK}"/>`;
-    // hook (stays the whole reel until the last line)
-    s += R_BIG('صبّارة', 150, 50, R_CREAM, 1);
-    s += R_BIG('اتعملي لاي أوف...', 280, 96, R_YEL, cl(t / 0.3), -2) + R_BIG('ودي آخر فرصة ليّا', 395, 76, '#FFFFFF', cl((t - 0.2) / 0.3));
+    s += `<g transform="translate(540 960) scale(${R_V}) translate(-960 -540)">${inner}</g>`;
+    if (id === 'street') s += R_RAIN(t); // screen space (1080x1920)
+    if (id === 'office') s += R_BIG('اتعملي لاي أوف...', 250, 100, R_YEL, cl(t / 0.3), -2) + R_BIG('ودي آخر فرصة ليّا', 370, 80, '#FFFFFF', cl((t - 0.2) / 0.3)); // hook: first scene only (vertical: it would cover the drawings later)
   }
   // the spoken line under the window (in the R_CTA: lower, over the cactus)
   const c = CLIPS.find(c => t >= c.at - 0.05 && t < c.at + c.b - c.a + 0.25);
   if (c && c.id !== 'l7') {
     const words = c.text.split(' '), half = Math.ceil(words.length / 2), two = c.text.length > 22;
     const k = cl((t - c.at + 0.05) / 0.2);
-    if (two) s += R_BIG(words.slice(0, half).join(' '), 1430, 66, '#FFFFFF', k) + R_BIG(words.slice(half).join(' '), 1520, 66, '#FFFFFF', k);
-    else s += R_BIG(c.text, 1460, 70, '#FFFFFF', k);
+    if (two) s += R_BIG(words.slice(0, half).join(' '), 1490, 72, '#FFFFFF', k) + R_BIG(words.slice(half).join(' '), 1588, 72, '#FFFFFF', k);
+    else s += R_BIG(c.text, 1530, 76, '#FFFFFF', k);
   }
   // white flash on every cut
   for (const [ct] of SCENES.slice(1)) if (t > ct && t < ct + 0.15) s += `<rect width="1080" height="1920" fill="#FFF" opacity="${f2((1 - (t - ct) / 0.15) * 0.6)}"/>`;

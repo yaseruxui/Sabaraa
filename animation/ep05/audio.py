@@ -72,7 +72,23 @@ for a,b,m in J['mus']:
     if b>=J['DUR']-.1:q=int(3*SR);x[-q:]*=np.linspace(1,0,q)
     add(mu,a,x)
 def rms(x):return np.sqrt(np.mean(x**2))
-mu*=.05/rms(mu);mix=mu+fx*.8;mix=np.tanh(mix*1.15)/1.05
-for n,x in(('mix',mix),('music',mu),('sfx',fx*.8)):
-    x=np.clip(x[:int(J['DUR']*SR)],-1,1);wavfile.write(f'ep05_{n}.wav',SR,(np.stack([x,x],1)*32000).astype('int16'))
-print(np.abs(mix).max(),rms(mu),rms(fx))
+from scipy.signal import resample_poly
+Z=np.load('/tmp/clips.npz');vo=np.zeros(N)
+for c in J['CLIPS']:
+    y=resample_poly(Z[c['id']],147,80)
+    if c['who']=='spr': # whisper from behind the glass: a little room
+        t=np.zeros(len(y)+SR);t[:len(y)]+=y
+        for d,g in((.061,.28),(.127,.18),(.211,.11)):k=int(d*SR);t[k:k+len(y)]+=y*g
+        y=t
+    add(vo,c['at'],y)
+B,A=butter(2,75/(SR/2),'high');vo=lfilter(B,A,vo)
+# duck music and effects under the voice
+k=int(.05*SR);env=np.sqrt(np.convolve(vo**2,np.ones(k)/k,'same'));g=np.minimum(1,env/.05);a=np.exp(-1/(.22*SR));s=np.maximum.accumulate(g[::-1][:1]);sm=np.zeros(N);v=0
+g2=g[::64];a=np.exp(-64/(.28*SR));o=np.zeros(len(g2))
+for i,x in enumerate(g2):v=max(x,v*a);o[i]=v
+duck=np.interp(np.arange(N),np.arange(len(g2))*64,o)
+mu*=.042/rms(mu)
+mix=vo*1.25+mu*(1-.5*duck)+fx*.62*(1-.35*duck);mix=np.tanh(mix*1.05)/1.02
+for n,x in(('mix',mix),('voice',vo),('music',mu),('sfx',fx*.62)):
+    x=np.clip(x[:int(J['DUR']*SR)],-1,1);wavfile.write(f'/tmp/ep05_{n}.wav',SR,(np.stack([x,x],1)*32000).astype('int16'))
+act=np.abs(vo)>.01;print('dur',J['DUR'],'voice',rms(vo[act]),'music under',rms((mu*(1-.5*duck))[act]),'sfx peak',np.abs(fx*.62).max(),'mix peak',np.abs(mix).max())

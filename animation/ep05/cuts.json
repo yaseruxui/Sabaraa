@@ -1,0 +1,297 @@
+{
+"hook1": [
+"narr1_Veda",
+0,
+3.65
+],
+"hook2": [
+"narr1_Veda",
+4.38,
+7.32
+],
+"hook3": [
+"narr1_Veda",
+7.83,
+9.78
+],
+"pay1": [
+"narr1_Veda",
+10.69,
+15.03
+],
+"pay2": [
+"narr1_Veda",
+15.55,
+20.09
+],
+"pay3": [
+"narr1_Veda",
+20.81,
+22.94
+],
+"pay5": [
+"narr1_Veda",
+23.81,
+24.91
+],
+"pay6": [
+"narr1_Veda",
+25.76,
+30.57
+],
+"case1": [
+"narr1_Veda",
+31.27,
+38.1
+],
+"case2": [
+"narr1_Veda",
+38.95,
+42.06
+],
+"case3": [
+"narr1_Veda",
+42.97,
+48.16
+],
+"fal1": [
+"narr2_Veda",
+0,
+1.92
+],
+"fal3": [
+"narr2_Veda",
+2.21,
+6.3
+],
+"fal5": [
+"narr2_Veda",
+6.78,
+7.81
+],
+"fal7": [
+"narr2_Veda",
+8.16,
+10.62
+],
+"egg1": [
+"narr2_Veda",
+11.08,
+14.85
+],
+"egg3": [
+"narr2_Veda",
+15.16,
+16.71
+],
+"egg5": [
+"narr2_Veda",
+17.14,
+19.62
+],
+"ice1": [
+"narr2_Veda",
+20.1,
+24.98
+],
+"ice3": [
+"narr2_Veda",
+25.48,
+26.26
+],
+"ice5": [
+"narr2_Veda",
+26.72,
+29.03
+],
+"cam1": [
+"narr2_Veda",
+29.58,
+34.62
+],
+"cam2": [
+"narr2_Veda",
+35.23,
+38.11
+],
+"cam3": [
+"narr2_Veda",
+38.84,
+43.12
+],
+"cam4": [
+"narr2_Veda",
+43.64,
+48.05
+],
+"cam5": [
+"narr2_Veda",
+48.73,
+50.36
+],
+"turn1": [
+"narr2_Veda",
+51.32,
+52.17
+],
+"conf2": [
+"narr3_Veda",
+0,
+4.3
+],
+"conf4": [
+"narr3_Veda",
+4.83,
+9.52
+],
+"law1": [
+"narr3_Veda",
+10.14,
+14.72
+],
+"law2": [
+"narr3_Veda",
+15.35,
+21.27
+],
+"truth1": [
+"narr3_Veda",
+21.84,
+29.93
+],
+"truth2": [
+"narr3_Veda",
+30.51,
+35.14
+],
+"truth3": [
+"narr3_Veda",
+35.76,
+41.08
+],
+"verdict1": [
+"narr3_Veda",
+41.76,
+48.57
+],
+"verdict3": [
+"narr3_Veda",
+49.21,
+53.75
+],
+"verdict4": [
+"narr3_Veda",
+54.32,
+58.35
+],
+"verdict5": [
+"narr3_Veda",
+59.06,
+65.61
+],
+"end1": [
+"narr3_Veda",
+66.22,
+69.81
+],
+"end3": [
+"narr3_Veda",
+70.35,
+70.8
+],
+"bye1": [
+"narr3_Veda",
+71.51,
+76.81
+],
+"bye2": [
+"narr3_Veda",
+77.37,
+81.7
+],
+"fal2": [
+"falafel_Finn",
+0.02,
+0.6
+],
+"fal4": [
+"falafel_Finn",
+1.74,
+4.59
+],
+"fal6": [
+"falafel_Finn",
+5.6,
+6.64
+],
+"turn2": [
+"falafel_Finn",
+7.77,
+8.92
+],
+"law3": [
+"falafel_Finn",
+10.06,
+11.13
+],
+"verdict2": [
+"falafel_Finn",
+12.2,
+13.3
+],
+"egg2": [
+"egg_Sola",
+0,
+2.75
+],
+"egg4": [
+"egg_Sola",
+3.37,
+6.63
+],
+"conf1": [
+"egg_Sola",
+7.24,
+8.85
+],
+"ice2": [
+"ice_Lumi",
+0,
+1.94
+],
+"ice4": [
+"ice_Lumi",
+4.0,
+12.58
+],
+"conf3": [
+"spray_Bodi",
+0,
+3.01
+],
+"conf5": [
+"spray_Bodi",
+4.75,
+9.5
+],
+"end4": [
+"spray_Bodi",
+10.52,
+13.01
+],
+"pay4": [
+"salary_Koda",
+0,
+1.35
+],
+"end2": [
+"salary_Koda",
+2.01,
+5.21
+],
+"end5": [
+"salary_Koda",
+5.75,
+6.78
+]
+}

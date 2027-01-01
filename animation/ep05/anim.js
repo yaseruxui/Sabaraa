@@ -1,6 +1,6 @@
 // ===== ep05 «نزل ولم يعد»: animated scenes (needs scene.js helpers above it) =====
 let LT=0; const wt=()=>NOW;
-const tk=who=>{for(const c of CLIPS)if(c.who===who&&NOW>=c.at&&NOW<c.at+c.b-.07){const v=Math.abs(Math.sin(NOW*11+c.at))*.75+.25*Math.sin(NOW*29);return v<.12?0:Math.min(1,v)}return 0};
+const tk=who=>{for(const c of CLIPS)if(c.who===who&&NOW>=c.at&&NOW<c.at+c.b){const m=MOUTH[c.id],i=(NOW-c.at)*30;if(!m)return 0;const p=m[Math.floor(i)]||0,q=m[Math.floor(i)+1]||0,v=p+(q-p)*(i%1);return v<.07?0:Math.min(1,v*.95)}return 0};
 const on=(id,o=0)=>NOW>=AT(id)+o; const mid=(id,f)=>lerp(AT(id),END(id),f);
 const KIND={cactus:'narr',falafel:'fal',egg:'egg',ice:'ice',spray:'spr'};
 const LID=`<path d="M-20,-178 Q-20,-187 -10,-187 Q0,-187 0,-178Z M2,-178 Q2,-187 12,-187 Q22,-187 22,-178Z" fill="#C9622F" stroke="${OL}" stroke-width="1.5" stroke-linejoin="round"/>`;
@@ -175,11 +175,11 @@ conf(t){
  if(t<c2-.05){let w=room()+LIGHT(1300,150,0,420).back+C('egg',{x:560,y:1180,s:1.55,arms:{l:[14,8],r:[92+Math.sin(t*16)*6,-8,46]},head:{face:'fAngry'}})+Rc('#8A5230',1300,640,34,440,6)+Rc('#A8673A',1300,850,260,34,6)+C('cactus',{x:1410,y:1050,s:1.25,sit:14,arms:{l:[20,8],r:[20,8]},head:{face:'fDroop'}});
   w+=G(1000,300,ob(lin(t,AT('conf1')+.4,AT('conf1')+.65)),Rc('#8FCBEA',-170,-160,340,300,10)+`<rect x="-120" y="0" width="240" height="135" fill="#F2B84B" stroke="${INK}" stroke-width="6"/>`+Rc('#fff',-110,-20,220,56,6)+TXa('سندوتشات',0,22,40,RD)+L('M0,-160 V-24 M-170,-60 H170',7));return camAt(w,960,540,lerp(1,1.06,lin(t,AT('conf1'),c2)))}
  const sp=sm(lin(t,mid('conf2',.45),c3));const big=on('conf5',-.1)?sm(lin(t,AT('conf5')-.1,AT('conf5')+.3)):0;
- const words=['هي','جت','على','دي؟'],pos=[[930,250],[850,340],[955,425],[870,530]];let n=0;words.forEach((_,i)=>{if(t>c3+i*.7+.05)n=i+1});
+ const words=['هي','جت','على','دي؟'],pos=[[930,250],[850,340],[955,425],[870,530]];let n=0;words.forEach((_,i)=>{if(t>c3+CW[i])n=i+1});
  let w=room()+MIR(.82*sp,C('spray',{x:lerp(1180,1060,big),y:lerp(1075,1240,big),s:lerp(1.55,1.95,big),noShadow:1,arms:{l:[120+Math.sin(t*3)*5,-22,40],r:[big?70:14,8]},head:{face:'fSmug'}}));
  w+=cone(560,-40,560,420,1);
  w+=C('cactus',{x:lerp(560,470,big),y:1300,s:1.8,noShadow:1,arms:on('conf2')&&t<END('conf2')?{l:[110,-14,38],r:[110,-14,38]}:{l:[20,8],r:[20,8]},head:{face:t<c3?'fShock':'fDroop',rot:-n*3.2}});
- if(t<AT('conf5')-.1)words.forEach((x,i)=>{const a=c3+i*.7+.05,k=lin(t,a,a+.22);if(k<=0)return;const fl=Math.sin(t*2+i)*8;w+=PUFF(pos[i][0],pos[i][1],lin(t,a,a+.5),'#C9A6FF')+G(lerp(1090,pos[i][0],sm(k)),pos[i][1]+fl,ob(k),TXa(x,0,0,76+i*8,'#C9A6FF',12,INK),-6+i*4)});
+ if(t<AT('conf5')-.1)words.forEach((x,i)=>{const a=c3+CW[i],k=lin(t,a,a+.22);if(k<=0)return;const fl=Math.sin(t*2+i)*8;w+=PUFF(pos[i][0],pos[i][1],lin(t,a,a+.5),'#C9A6FF')+G(lerp(1090,pos[i][0],sm(k)),pos[i][1]+fl,ob(k),TXa(x,0,0,76+i*8,'#C9A6FF',12,INK),-6+i*4)});
  if(on('conf4'))w+=SHOUT(lin(t,mid('conf4',.62),mid('conf4',.7))*(1-big),1240,880,'4 كلمات = 3,000 جنيه',74,RD,'#fff',-3);
  return camAt(w,lerp(960,1080,big),540,lerp(1,1.12,big)+.04*lin(t,c2,END('conf4')));
 },

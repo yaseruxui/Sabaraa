@@ -1,4 +1,4 @@
-const {CLIPS,SCENES,DUR,CI}=require('./lines5.js');const A=i=>CLIPS[CI[i]].at,E=i=>CLIPS[CI[i]].at+CLIPS[CI[i]].b,M=(i,f)=>A(i)+(E(i)-A(i))*f;const e=[];const a=(k,...t)=>t.forEach(x=>e.push([k,+x.toFixed(3)]));
+const {CLIPS,SCENES,DUR,CI,CW}=require('./lines5.js');const A=i=>CLIPS[CI[i]].at,E=i=>CLIPS[CI[i]].at+CLIPS[CI[i]].b,M=(i,f)=>A(i)+(E(i)-A(i))*f;const e=[];const a=(k,...t)=>t.forEach(x=>e.push([k,+x.toFixed(3)]));
 a('whoosh',.05,.45,E('hook3')+.5);a('stamp',E('hook3')-.25);a('hit',E('hook3')+1.0);
 a('buzz',M('pay1',.62),M('pay1',.62)+.7,M('end1',.6),M('end1',.6)+.6);a('ding',A('pay2'),M('end1',.62));a('fanfare',A('pay3')+.1,A('end2')-.8);a('pop',M('pay3',.5));a('scratch',A('pay5')-.02);
 a('creak',A('pay6'));a('coin',M('pay6',.38)+.35,M('pay6',.38)+.75);a('clink',M('pay6',.62)+.35);
@@ -8,7 +8,7 @@ a('hit',A('fal1')+.4,A('egg1')+.4,A('ice1')+.2);for(let t=A('fal3')+.25;t<M('fal
 for(let i=0;i<6;i++)a('pop',M('egg1',.45)+i*.1);for(let t=A('egg2');t<E('egg2');t+=.4)a('alarm',t);a('ting',A('egg4')-.5);a('ding',M('egg4',.35));
 [0,1,2,3].forEach(i=>a('pop',M('ice1',.25)+(M('ice1',.8)-M('ice1',.25))*i/3));a('sad',M('ice4',.2));for(let t=A('ice2');t<E('ice4');t+=1.1)a('drip',t);
 a('hit',M('cam1',.62));a('static',A('cam2')+.5);[.18,.48,.7].forEach(f=>a('beep',M('cam3',f)));for(let i=0;i<11;i++)a('tick',A('cam4')+i*.055);a('zoom',M('cam4',.62),M('cam4',.86),A('cam5')-.1);a('lock',M('cam5',.6));
-a('lamp',SCENES[7][0]+.15);a('hit',SCENES[7][0]+.7);a('creak',A('turn2')+.15);a('ding',A('conf1')+.4);a('ghost',M('conf2',.45));[0,1,2,3].forEach(i=>a('puff',A('conf3')+i*.7+.05));a('hit',M('conf4',.62));
+a('lamp',SCENES[7][0]+.15);a('hit',SCENES[7][0]+.7);a('creak',A('turn2')+.15);a('ding',A('conf1')+.4);a('ghost',M('conf2',.45));[0,1,2,3].forEach(i=>a('puff',A('conf3')+CW[i]));a('hit',M('conf4',.62));
 a('ding',A('law1'));for(let i=0;i<9;i++)a('coin',M('law1',.7)+i*.13);for(let t=M('law2',.52);t<E('law2');t+=.14)a('coin',t);
 for(let i=0;i<14;i++)a('switch',A('truth1')+1.2+i*(E('truth1')-A('truth1')-1.2)/14);
 a('stamp',A('verdict1')+.5);a('twist',M('verdict1',.72));a('fanfare',M('verdict1',.9));[0,1,2,3].forEach(i=>a('zoom',M('verdict4',.2)+(M('verdict4',.66)-M('verdict4',.2))*(i+1)/4.99));for(let t=M('verdict5',.33);t<M('verdict5',.72);t+=.21)a('step',t);a('pop',M('verdict5',.8),M('verdict5',.92));

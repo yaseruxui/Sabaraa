@@ -10,7 +10,7 @@ def LET(s):
         s,k=re.subn(r'(^|\n)const '+n+'=',lambda m:m.group(1)+'let '+n+'=',s); assert k==1 or n=='Fa',(n,k)
     return s
 sc1=h.index('// 1. hook «صباح السبت'); 
-page=h[:ls]+lines+rd('lines5.js')+h[envi:sc1]+LET(rd('scene_base.js')+rd('anim.js'))+endcard+rd('depth.js')+"\nif(!location.search.includes('render')){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%DUR);requestAnimationFrame(f)})()}\n</script></body></html>"
+page=h[:ls]+lines+rd('voice.js')+rd('lines5.js')+h[envi:sc1]+LET(rd('scene_base.js')+rd('anim.js'))+endcard+rd('depth.js')+"\nif(!location.search.includes('render')){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%DUR);requestAnimationFrame(f)})()}\n</script></body></html>"
 page=page.replace('const camAt =','let camAt =').replace("NV='#1B2036',NV2='#262D4A',NV3='#12162A'","NV='#222872',NV2='#2C358A',NV3='#1A1650'")
 for a,c in (("full('#141830')","full('#1E2468')"),("fill=\"#0D1022\"","fill=\"#171450\""),("'#4A3328',300","'#9A4A20',300"),("'#33406A',430","'#3A55A8',430"),("'#435285'","'#5A7ACB'"),("full('#24463A')","full('#14705A')"),("full('#3B4A78')","full('#3350B0')"),("full('#4A3550')","full('#7A2E8A')"),("fill=\"#3A2A30\"","fill=\"#4A1F52\""),("full('#5A2E3A')","full('#8A2446')"),("fill=\"#66364A\"","fill=\"#A03058\""),("fill=\"#3E2028\"","fill=\"#56162E\""),("full('#161B38')","full('#1C2266')"),("['#2A3160','#333B70','#252B55']","['#2C3690','#3A46A8','#242C78']"),("full('#8FCBEA')+","full('#6CC4F2')+")):
     assert a in page,a; page=page.replace(a,c)

@@ -21,6 +21,7 @@ def load(f):
 sr,x=load('narr3_Veda');a=int(66.2*sr);b=int(70.85*sr);r=[(p/sr+66.2,q/sr+66.2) for p,q in runs(x[a:b],sr)];print('end runs',[(round(p,2),round(q,2)) for p,q in r])
 g=2
 C['end1']=['narr3_Veda',r[0][0]-.04,r[g-1][1]+.08];C['end3']=['narr3_Veda',r[g][0]-.04,r[-1][1]+.08];print('split',C['end1'],C['end3'])
+C['case3']=['narr1_fix_Veda',11.69,17.14] # re-take: والتلاتة
 CAP={'hook3':.45,'egg3':.5,'cam5':.55,'conf3':.45,'ice4':.5,'truth1':.45,'truth2':.5,'truth3':.5,'end2':.45,'fal4':.4,'verdict5':.4,'end3':.35,'bye2':.38}
 OUT={};NAR={};ENV={};W4=None;SR=24000
 lev={}
